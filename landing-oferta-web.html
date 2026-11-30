@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitio web B2B listo en 21 días | Chacón Marketing</title>
+  <meta name="description"
+    content="Diseño sitios web B2B en WordPress para empresas de Santiago: textos, diseño en Figma, SEO y GEO incluidos. Tú solo apruebas. Reserva una revisión de 20 minutos sin costo.">
+  <meta name="author" content="Christian Chacón Páez - Chacón Marketing">
+  <!-- Landing de campaña (Meta Ads): noindex para no competir con servicios-diseno-web.html.
+       Si prefieres que Google la indexe, cambia a "index, follow". -->
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://chaconmarketing.cl/sitio-web-b2b-21-dias.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Chacón Marketing">
+  <meta property="og:title" content="Tu sitio web B2B listo en 21 días. Tú solo apruebas.">
+  <meta property="og:description"
+    content="Textos, diseño en Figma, WordPress y SEO/GEO incluidos. Reserva una revisión gratuita de 20 minutos.">
+  <meta property="og:url" content="https://chaconmarketing.cl/sitio-web-b2b-21-dias.html">
+  <link rel="icon" type="image/svg+xml" href="img/favicon-chacon-marketing-blanco.svg">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Estilos propios de esta landing. Usan las variables de style.css; no tocan nada del resto del sitio.
+       Cuando la landing esté aprobada, puedes mover este bloque al final de css/style.css. -->
+  <style>
+    /* Marca de "completar": todo lo que está en amarillo es un dato que debes confirmar antes de publicar */
+    .ph {
+      background: var(--amarillo);
+      color: var(--negro);
+      padding: 0 .3em;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    .hero-landing h1 {
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+    }
+
+    .hero-landing h1 span {
+      font-size: inherit;
+    }
+
+    .offer-card {
+      background: var(--negro);
+      color: #fff;
+      border-radius: var(--radio-card);
+      padding: 32px;
+    }
+
+    .offer-card .offer-label {
+      font-size: .85rem;
+      font-weight: 700;
+      color: #ffb59a;
+      margin: 0 0 4px;
+    }
+
+    .offer-card .price {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      margin: 0;
+    }
+
+    .offer-card .price-note {
+      color: #bbb;
+      font-size: .9rem;
+      margin: 6px 0 20px;
+    }
+
+    .offer-card .cupos {
+      border-top: 1px solid #333;
+      margin-top: 20px;
+      padding-top: 14px;
+      font-size: .9rem;
+      color: #ddd;
+    }
+
+    .price-big {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: -.02em;
+      line-height: 1.1;
+      margin: 4px 0 4px;
+    }
+
+    .check-list,
+    .no-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.2rem;
+    }
+
+    .check-list li,
+    .no-list li {
+      position: relative;
+      padding-left: 1.7rem;
+      margin-bottom: .55rem;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--naranja);
+      font-weight: 900;
+    }
+
+    .no-list li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      color: #8a8a8a;
+      font-weight: 900;
+    }
+
+    .offer-card .check-list li::before {
+      color: #ffb59a;
+    }
+
+    /* Tarjetas de semana (sección oscura) */
+    .step-week {
+      background: #fff;
+      color: var(--negro);
+    }
+
+    .step-week h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin: 6px 0 14px;
+    }
+
+    .step-week p {
+      margin-bottom: .6rem;
+    }
+
+    .step-week p:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-week .who {
+      font-weight: 800;
+      color: var(--naranja);
+    }
+
+    .nota-plazo {
+      color: #bbb;
+      font-size: .9rem;
+      margin: 24px 0 0;
+    }
+
+    /* Acordeón de preguntas frecuentes */
+    .accordion-item {
+      border: 1px solid var(--borde);
+      border-radius: var(--radio-card) !important;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .accordion-button {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background: var(--gris-claro);
+      color: var(--negro);
+      box-shadow: none;
+    }
+
+    .accordion-button:focus {
+      border-color: var(--naranja);
+      box-shadow: 0 0 0 .2rem rgba(232, 93, 42, .35);
+    }
+
+    /* Formulario */
+    .contact-form .form-control,
+    .contact-form .form-select {
+      margin-bottom: 0;
+    }
+
+    .contact-form .form-check-label {
+      font-weight: 500;
+      font-size: .9rem;
+      margin: 0;
+    }
+
+    #consentimiento {
+      width: 20px;
+      height: 20px;
+      accent-color: #333;
+      cursor: pointer;
+    }
+
+    .form-msg {
+      font-weight: 600;
+    }
+
+    /* Footer mínimo */
+    .footer-landing {
+      background: #000;
+      color: #fff;
+      padding: 40px 0 24px;
+    }
+
+    .footer-landing a {
+      color: #fff;
+      text-decoration: none;
+    }
+  </style>
+
+  <!-- META PIXEL: pégalo aquí SOLO cuando tengas el banner de consentimiento (CMP) funcionando,
+       y cárgalo únicamente después de que el usuario acepte las cookies de publicidad.
+       Evento de conversión sugerido: "Lead" al enviar el formulario (ver comentario en el script del final). -->
+</head>
+
+<body>
+
+  <!-- HEADER mínimo: sin menú, para que nadie se escape de la oferta -->
+  <header class="header sticky-top">
+    <nav class="navbar">
+      <div class="container">
+        <a class="navbar-brand logo" href="index.html">CHACÓN <span>MARKETING</span></a>
+        <a class="btn btn-dark btn-pill" href="#contacto">Reservar revisión</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero hero-landing">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <p class="eyebrow">Diseño web B2B en Santiago</p>
+            <h1>Tu sitio web B2B listo en 21 días.<br><span>Tú solo apruebas.</span></h1>
+            <p class="lead hero-sub">Soy Christian Chacón, publicista y diseñador con más de 25 años en marketing B2B.
+              Escribo los textos, diseño en Figma, programo en WordPress y publico tu sitio. Tú dedicas una entrevista
+              y dos aprobaciones.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#contacto" class="btn btn-dark btn-pill btn-lg">Reservar revisión de 20 min</a>
+              <a href="#proyectos" class="btn btn-outline-dark btn-pill btn-lg">Ver proyectos</a>
+            </div>
+            <div class="hero-proof">
+              <strong>Sitios diseñados para</strong> Hidrosistemas <i>/</i> Emgesa <i>/</i> Safe Smart Access <i>/</i>
+              Clínica Tamaya
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <aside class="offer-card" aria-label="Resumen de la oferta">
+              <p class="offer-label">Sitio corporativo B2B</p>
+              <p class="price">Desde <mark class="ph">USD [X]</mark> + IVA</p>
+              <p class="price-note">Pago único. Alcance cerrado y plazo definido.</p>
+              <ul class="check-list">
+                <li>Hasta 6 páginas en WordPress, autoadministrable</li>
+                <li>Textos, diseño en Figma, SEO y GEO incluidos</li>
+                <li>Capacitación y 30 días de soporte</li>
+              </ul>
+              <a href="#contacto" class="btn btn-dark btn-pill btn-lg w-100">Reservar revisión sin costo</a>
+              <p class="cupos">Este mes tomo <mark class="ph">[3]</mark> proyectos nuevos.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">¿Te suena?</p>
+        <h2 class="section-title">Tu empresa es buena.<br><span class="text-orange">Tu web no lo demuestra.</span></h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card-dolor">
+              <h3>Se ve antigua</h3>
+              <p class="p-bottom">Quien evalúa un proveedor B2B suele mirar su web antes de llamar. Si se ve
+                improvisada, el trato se enfría antes de empezar.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-dolor">
+              <h3>Hay visitas, pero nadie escribe</h3>
+              <p class="p-bottom">El sitio informa, pero no guía al visitante hacia la consulta.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-dolor">
+              <h3>No tienes tiempo para dirigir un proyecto web</h3>
+              <p class="p-bottom">Coordinar diseñador, programador y redactor termina en reuniones y atrasos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS: 3 semanas, tú / yo -->
+    <section class="section section-dark">
+      <div class="container">
+        <p class="eyebrow">Cómo trabajamos</p>
+        <h2 class="section-title text-white">Tres semanas.<br><span class="text-orange">Tú apruebas, yo hago el resto.</span>
+        </h2>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="step step-week"><span>Semana 1</span>
+              <h3>Descubrimiento y textos</h3>
+              <p><span class="who">Tú:</span> una entrevista de 45 minutos y tus accesos (logo, fotos, dominio).</p>
+              <p><span class="who">Yo:</span> ordeno tu oferta, defino la estructura y redacto los textos de cada
+                página.</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="step step-week"><span>Semana 2</span>
+              <h3>Diseño en Figma</h3>
+              <p><span class="who">Tú:</span> apruebas el prototipo, con hasta 2 rondas de ajustes.</p>
+              <p><span class="who">Yo:</span> diseño cada pantalla en versión escritorio y móvil, antes de programar.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="step step-week"><span>Semana 3</span>
+              <h3>WordPress y lanzamiento</h3>
+              <p><span class="who">Tú:</span> revisas y apruebas el sitio terminado.</p>
+              <p><span class="who">Yo:</span> programo, optimizo velocidad y SEO/GEO, configuro formularios y
+                privacidad, publico y te capacito.</p>
+            </div>
+          </div>
+        </div>
+        <p class="nota-plazo">Los 21 días se cuentan desde que recibo los insumos de la semana 1.</p>
+      </div>
+    </section>
+
+    <!-- INVERSIÓN -->
+    <section id="precio" class="section">
+      <div class="container">
+        <p class="eyebrow">Inversión</p>
+        <h2 class="section-title">Precio claro,<br><span class="text-orange">alcance cerrado.</span></h2>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <article class="service-card">
+              <span class="number">Pago único</span>
+              <h3>Sitio corporativo B2B</h3>
+              <p class="price-big">Desde <mark class="ph">USD [X]</mark> + IVA</p>
+              <p>50% al iniciar y 50% al publicar.</p>
+              <ul class="check-list">
+                <li>Hasta 6 páginas en WordPress, autoadministrable</li>
+                <li>Prototipo en Figma aprobado antes de programar</li>
+                <li>Textos redactados por mí</li>
+                <li>SEO base, GEO y datos estructurados</li>
+                <li>Formularios, política de privacidad y consentimientos (Ley 21.719)</li>
+                <li>Google Analytics y Search Console configurados</li>
+                <li>Capacitación de 1 hora y 30 días de soporte</li>
+              </ul>
+              <p class="small">Incluye 2 rondas de revisión. Páginas o funciones extra se cotizan aparte.</p>
+              <a href="#contacto" class="btn btn-dark btn-pill">Reservar revisión</a>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="service-card">
+              <span class="number">Mensual</span>
+              <h3>Plan de cuidado (opcional)</h3>
+              <p class="price-big">Desde <mark class="ph">USD [Y]</mark> al mes</p>
+              <p>Para que tu sitio siga rápido, seguro y actualizado después del lanzamiento.</p>
+              <ul class="check-list">
+                <li>Hosting, respaldos, actualizaciones y seguridad</li>
+                <li>Hasta 2 horas de cambios al mes</li>
+                <li>Reporte mensual de consultas y tráfico</li>
+                <li>Prioridad de atención</li>
+              </ul>
+              <p class="small">Plan anual con <mark class="ph">[2 meses de descuento]</mark>.</p>
+              <a href="#contacto" class="btn btn-dark btn-pill">Consultar por el plan</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTAFOLIO -->
+    <section id="proyectos" class="section section-light">
+      <div class="container">
+        <p class="eyebrow">Proyectos</p>
+        <h2 class="section-title">Trabajos que muestran<br><span class="text-orange">qué y cómo</span> lo hago.</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="case-card portafolio-card" style="--portafolio-bg: url('img/portfolio/truckshop-13.webp')">
+              <span class="tag">Ingeniería minera</span>
+              <h3>Emgesa</h3>
+              <p>Rediseño web con contenidos SEO + GEO para posicionar un nicho de alto ticket.</p>
+              <p class="small"><mark class="ph">Resultado: [dato real]</mark></p>
+              <a href="portafolio-emgesa.html" class="btn btn-outline-dark btn-pill">Ver proyecto</a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="case-card portafolio-card"
+              style="--portafolio-bg: url('img/portfolio/hidrosistemas-500px.jpg')">
+              <span class="tag">Monitoreo hídrico</span>
+              <h3>Hidrosistemas Chile</h3>
+              <p>Marca Soluciones Zeus, web y SEO para minería y energía.</p>
+              <p class="small"><mark class="ph">Resultado: [dato real]</mark></p>
+              <a href="portafolio-hidrosistemas.html" class="btn btn-outline-dark btn-pill">Ver proyecto</a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="case-card portafolio-card"
+              style="--portafolio-bg: url('img/portfolio/enfermera-con-nino-h-03.webp')">
+              <span class="tag">Salud</span>
+              <h3>Clínica Tamaya</h3>
+              <p>Landing pages para agendamiento de horas y studio de pilates.</p>
+              <p class="small"><mark class="ph">Resultado: [dato real]</mark></p>
+              <a href="portafolio-clinica-tamaya.html" class="btn btn-outline-dark btn-pill">Ver proyecto</a>
+            </article>
+          </div>
+        </div>
+        <p class="mt-4 mb-0"><a href="servicios-diseno-web.html#portafolio" class="btn btn-outline-dark btn-pill">Ver
+            todos los proyectos</a></p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Testimonios</p>
+        <h2 class="section-title">Lo que dicen quienes<br><span class="text-orange">han trabajado conmigo.</span></h2>
+        <!-- TODO: reemplazar o sumar 2 o 3 testimonios de clientes de sitios web (Emgesa, Tamaya, Avante IT, Safe Smart) -->
+        <div class="row g-4">
+          <div class="col-md-4">
+            <blockquote class="testi border">
+              <p>"El trabajo de marketing que Christian Chacón realizó con nosotros fue siempre notable. Su dedicación
+                se tradujo en resultados de alta calidad."</p>
+              <footer><strong>Vinko Cikutovic Madariaga</strong><br>Gerente General, Cikbus Elite</footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4">
+            <blockquote class="testi border">
+              <p>"Recomiendo ampliamente a Christian como un publicista excepcional. Sus estrategias han sido clave
+                para fortalecer nuestra marca."</p>
+              <footer><strong>Juan Carlos Espinoza</strong><br>Gerente General, Hidrosistemas Chile</footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4">
+            <blockquote class="testi border">
+              <p>"Excelente profesional muy detallista y creativo. Su gran activo es la calidad de sus trabajos y el
+                compromiso que coloca en todo."</p>
+              <footer><strong>Eduardo Peña M.</strong><br>Director Creativo, Agencia Bireal</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUIÉN ES / NO ES -->
+    <section class="section section-light">
+      <div class="container">
+        <p class="eyebrow">Antes de escribirme</p>
+        <h2 class="section-title">Esto funciona<br><span class="text-orange">si te calza.</span></h2>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="card-dolor card-dolor-dark">
+              <h3>Es para ti si…</h3>
+              <ul class="check-list mt-3 mb-0">
+                <li>Tu empresa vende servicios o productos técnicos a otras empresas.</li>
+                <li>Quieres delegar el proyecto completo y revisar solo en los hitos.</li>
+                <li>Decides tú, o con un socio, y puedes aprobar a tiempo.</li>
+                <li>Prefieres un sitio bien hecho antes que el más barato.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="service-card">
+              <h3>No es para ti si…</h3>
+              <ul class="no-list mt-3 mb-0">
+                <li>Buscas el precio más bajo del mercado o una plantilla.</li>
+                <li>Quieres dirigir cada detalle del diseño.</li>
+                <li>Necesitas el sitio publicado en pocos días.</li>
+                <li>Tu proyecto es una tienda online con muchas funciones a medida.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Preguntas frecuentes</p>
+        <h2 class="section-title">Antes de cotizar.</h2>
+        <div class="row">
+          <div class="col-lg-9">
+            <div class="accordion" id="faq">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+                    aria-expanded="true" aria-controls="faq1">¿Cuánto cuesta y cómo se paga?</button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                  <div class="accordion-body">El sitio corporativo parte desde <mark class="ph">USD [X]</mark> + IVA, con
+                    alcance cerrado. Se paga 50% al iniciar y 50% al publicar. Si tu proyecto requiere más páginas o
+                    funciones, lo cotizo antes de empezar.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Qué tengo que entregar y cuánto
+                    tiempo me toma?</button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body">Una entrevista de 45 minutos, tu logo, fotos y accesos al dominio, y dos
+                    aprobaciones: el prototipo y el sitio terminado. Los textos los escribo yo.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Puedo editar el sitio yo
+                    mismo?</button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body">Sí. Queda autoadministrable en WordPress y te capacito durante 1 hora para
+                    que tu equipo actualice textos, imágenes y servicios sin programar.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">¿Qué pasa después del
+                    lanzamiento?</button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body">Tienes 30 días de soporte incluidos. Después puedes contratar el plan de
+                    cuidado mensual o anual, o seguir por tu cuenta sin compromiso.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">¿Mi sitio cumplirá la Ley
+                    21.719?</button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body">Adapto el sitio en lo que le corresponde: política de privacidad,
+                    consentimiento en formularios y banner de cookies. No reemplaza la asesoría de un abogado, que
+                    recomiendo para tu caso particular.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO + FORMULARIO CALIFICADOR -->
+    <section id="contacto" class="section bg-orange">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow-white">Reserva tu revisión</p>
+            <h2 class="section-title">Revisemos tu web en 20 minutos, sin costo.</h2>
+            <p class="lead">Completa el formulario y elige tu hora en el calendario. Antes de la reunión reviso tu sitio
+              actual, y te digo qué cambiaría y cuánto tomaría.</p>
+            <p><strong>Email:</strong> hola@chaconmarketing.cl<br><strong>WhatsApp:</strong> +56 9 4783
+              9131<br><strong>Ubicación:</strong> Santiago de Chile - atención remota a todo el país</p>
+          </div>
+
+          <div class="col-lg-7">
+            <form class="contact-form" id="form-lead" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre">Nombre *</label>
+                  <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Tu nombre"
+                    autocomplete="given-name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="apellido">Apellido *</label>
+                  <input type="text" id="apellido" name="apellido" class="form-control" placeholder="Tu apellido"
+                    autocomplete="family-name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="cargo">Cargo *</label>
+                  <input type="text" id="cargo" name="cargo" class="form-control"
+                    placeholder="Gerente general, dueño, gerente comercial..." required>
+                </div>
+                <div class="col-md-6">
+                  <label for="empresa">Empresa *</label>
+                  <input type="text" id="empresa" name="empresa" class="form-control" placeholder="Nombre de tu empresa"
+                    autocomplete="organization" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="telefono">Teléfono *</label>
+                  <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="+56 9 1234 5678"
+                    autocomplete="tel" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="correo">Correo *</label>
+                  <input type="email" id="correo" name="correo" class="form-control" placeholder="tu@empresa.cl"
+                    autocomplete="email" required>
+                </div>
+                <div class="col-12">
+                  <label for="web">Web actual (si tienes)</label>
+                  <input type="text" id="web" name="web" class="form-control" placeholder="tuempresa.cl"
+                    inputmode="url" autocomplete="url">
+                </div>
+                <div class="col-md-6">
+                  <label for="equipo">Tamaño del equipo *</label>
+                  <select id="equipo" name="equipo" class="form-select" required>
+                    <option value="" selected disabled>Selecciona</option>
+                    <option>1 a 9 personas</option>
+                    <option>10 a 49 personas</option>
+                    <option>50 personas o más</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="presupuesto">Presupuesto para el sitio *</label>
+                  <select id="presupuesto" name="presupuesto" class="form-select" required>
+                    <option value="" selected disabled>Selecciona</option>
+                    <option>Menos de USD 1.000</option>
+                    <option>USD 1.000 a 2.500</option>
+                    <option>Más de USD 2.500</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="plazo">¿Cuándo quieres tener el sitio publicado? *</label>
+                  <select id="plazo" name="plazo" class="form-select" required>
+                    <option value="" selected disabled>Selecciona</option>
+                    <option>Lo antes posible</option>
+                    <option>En 1 a 2 meses</option>
+                    <option>Más adelante, estoy evaluando</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-check mt-4">
+                <input class="form-check-input" type="checkbox" id="consentimiento" name="consentimiento" required>
+                <label class="form-check-label" for="consentimiento">
+                  Acepto que me contactes para responder a esta solicitud, conforme a la Ley N° 21.719.
+                </label>
+              </div>
+              <!-- TODO: enlazar aquí la política de privacidad cuando esté publicada -->
+
+              <button type="submit" id="btn-enviar" class="btn btn-dark btn-pill btn-lg w-100 mt-3">Reservar mi
+                revisión</button>
+              <div id="form-msg" class="form-msg" role="status" aria-live="polite"></div>
+              <small>Te respondo en menos de 24 horas. Tus datos se tratan conforme a la Ley N° 21.719.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER mínimo -->
+  <footer class="footer-landing">
+    <div class="container text-center">
+      <p class="mb-2"><a href="index.html" style="font-size:24px;letter-spacing:1px;">CHACON<strong>MARKETING</strong></a>
+      </p>
+      <p class="mb-2" style="font-size:14px;">
+        <a href="mailto:hola@chaconmarketing.cl">hola@chaconmarketing.cl</a> &nbsp;|&nbsp;
+        <a href="https://wa.me/56947839131?text=Hola%2C%20quiero%20una%20revisi%C3%B3n%20de%20mi%20web."
+          target="_blank" rel="noopener">WhatsApp +56 9 4783 9131</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/christian-chacon-paez/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+      <small style="color:#999;">© 2026 Chacón Marketing · Santiago de Chile · Tus datos se tratan conforme a la Ley
+        N° 21.719</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    (function () {
+      var URL_SCRIPT = "https://script.google.com/macros/s/AKfycbwbhfEsL_R0wwYCIZD4l_mK0yb6z35tBL6QyH4bwdxMfsKtwuoIfczwz5lQcQSQLPLgmw/exec";
+      var URL_CALENDAR = "https://calendar.app.google/Gyuwu4YgdzC3TCHa6";
+      // Si eligen esta opción NO se abre el calendario (filtro de presupuesto).
+      // Para dejar pasar a todos, cambia el valor por "" (vacío).
+      var PRESUPUESTO_BAJO = "Menos de USD 1.000";
+
+      var form = document.getElementById("form-lead");
+      var msg = document.getElementById("form-msg");
+      var btn = document.getElementById("btn-enviar");
+      var params = new URLSearchParams(window.location.search);
+
+      function val(id) { return document.getElementById(id).value.trim(); }
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        msg.textContent = "";
+
+        // Validación nativa de Bootstrap/HTML5
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        var presupuesto = val("presupuesto");
+        var calificado = presupuesto !== PRESUPUESTO_BAJO;
+
+        // Normaliza la web: chaconmarketing.cl -> https://chaconmarketing.cl
+        var webValor = val("web");
+        if (webValor && !/^https?:\/\//i.test(webValor)) { webValor = "https://" + webValor; }
+
+        var pagina = window.location.pathname.split("/").pop() || "sitio-web-b2b-21-dias.html";
+
+        var datos = {
+          nombre: val("nombre"),
+          apellido: val("apellido"),
+          cargo: val("cargo"),
+          empresa: val("empresa"),
+          telefono: val("telefono"),
+          correo: val("correo"),
+          web: webValor,
+          equipo: val("equipo"),
+          presupuesto: presupuesto,
+          plazo: val("plazo"),
+          servicio: "Quiero cotizar una web nueva",
+          consentimiento: document.getElementById("consentimiento").checked ? "SÍ" : "NO",
+          pagina: pagina,
+          // Origen de la campaña (los avisos de Meta deben llevar estos parámetros en la URL)
+          utm_source: params.get("utm_source") || "",
+          utm_medium: params.get("utm_medium") || "",
+          utm_campaign: params.get("utm_campaign") || "",
+          utm_content: params.get("utm_content") || "",
+          fbclid: params.get("fbclid") || ""
+        };
+
+        // Abrimos la pestaña al tiro para que el navegador no la bloquee como popup
+        var pestana = calificado ? window.open("", "_blank") : null;
+        btn.disabled = true;
+
+        try {
+          await fetch(URL_SCRIPT, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams(datos).toString()
+          });
+
+          // META PIXEL: aquí va el evento de conversión, solo si el usuario aceptó cookies de publicidad:
+          // if (window.fbq) { fbq('track', 'Lead'); }
+
+          if (calificado) {
+            if (pestana) { pestana.location.href = URL_CALENDAR; } else { window.location.href = URL_CALENDAR; }
+            msg.textContent = "¡Listo! Te abrimos el calendario en otra pestaña para que reserves tu hora.";
+          } else {
+            msg.textContent = "Gracias, recibí tu solicitud. Con ese presupuesto el sitio corporativo no calza, pero puedo proponerte una alternativa más acotada. Te escribo en menos de 24 horas.";
+          }
+          form.reset();
+        } catch (error) {
+          if (pestana) { pestana.close(); }
+          msg.textContent = "No pudimos enviar el formulario. Escríbeme por WhatsApp al +56 9 4783 9131 y lo resolvemos ahí.";
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>
