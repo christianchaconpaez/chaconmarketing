@@ -50,9 +50,16 @@
             line-height: 1.08
         }
 
-        .navbar .nav-link{font-weight:500;color:#4a3a3e}
-.navbar .nav-link:hover{color:var(--color)}
-.navbar-brand {
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #4a3a3e
+        }
+
+        .navbar .nav-link:hover {
+            color: var(--color)
+        }
+
+        .navbar-brand {
             font-family: "Fraunces", Georgia, serif;
             font-weight: 700;
             font-size: 1.5rem;
@@ -134,8 +141,12 @@
             color: #fff
         }
 
-        .btn-instagram{font-family:"Fraunces",Georgia,serif;font-weight:600}
-.btn-claro {
+        .btn-instagram {
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 600
+        }
+
+        .btn-claro {
             background: #fff;
             color: #2F4A38;
             font-weight: 700;
@@ -175,11 +186,34 @@
             font-size: 1.2rem
         }
 
-        .ubicacion-card{background:#fff;border:1px solid #ead9cc;border-radius:1.25rem;overflow:hidden;transition:.25s}
-.ubicacion-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(47,74,56,.14)}
-.ubicacion-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-.ubicacion-card .ubi-nombre{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.15rem;line-height:1.2}
-.chip {
+        .ubicacion-card {
+            background: #fff;
+            border: 1px solid #ead9cc;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            transition: .25s
+        }
+
+        .ubicacion-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(47, 74, 56, .14)
+        }
+
+        .ubicacion-card img {
+            width: 100%;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+            display: block
+        }
+
+        .ubicacion-card .ubi-nombre {
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 600;
+            font-size: 1.15rem;
+            line-height: 1.2
+        }
+
+        .chip {
             background: #fff;
             border: 1px solid #ead9cc;
             border-radius: 50rem;
@@ -198,9 +232,22 @@
             padding: .85rem 1.3rem
         }
 
-        .logo-ig{width:170px;height:170px;object-fit:cover;border-radius:50%;border:4px solid #F2EFE6;box-shadow:0 10px 28px rgba(47,74,56,.22)}
-.ig-handle{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.1rem}
-.qr {
+        .logo-ig {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #F2EFE6;
+            box-shadow: 0 10px 28px rgba(47, 74, 56, .22)
+        }
+
+        .ig-handle {
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 600;
+            font-size: 1.1rem
+        }
+
+        .qr {
             width: 180px;
             height: 180px;
             object-fit: cover;
@@ -237,21 +284,22 @@
 </head>
 
 <body>
-    <script>
-        const CONFIG = { nombre: "Velas del Sur", eslogan: "Velas Artesanales de Soja, hechas a mano en Santiago", descripcion: "Velas aromáticas de soja: lavanda, vainilla, mini velas y velas en taza. Ideales para regalar, para tu hogar y para crear un ambiente cálido. Nos encuentras en distintos malls de Santiago.", colorPrincipal: "#2F4A38", colorSuave: "#F2EFE6", whatsapp: "56912345678", mensajeWhatsapp: "Hola, vi tu carrito y quiero consultar por", instagram: "velasdelsur", ubicacion: { lugar: "Mall Plaza Vespucio, 1er piso", comuna: "La Florida", desde: "1 dic", hasta: "15 dic", mapa: "https://www.google.com/maps/search/?api=1&query=Mall+Plaza+Vespucio" }, proximos: [ /* Para cambiar la foto de una ubicación: 1) deja que se elija sola por el nombre (costanera, egaña, vespucio...) en fotosUbicaciones, o 2) agrega foto:"img/ubicaciones/tu-foto.webp" en esa ubicación */ { lugar: "Costanera Center", fechas: "16 dic al 31 dic" }, { lugar: "Mall Plaza Egaña", fechas: "2 ene al 15 ene" }], fotosUbicaciones: {"costanera":"img/ubicaciones/costanera-center.webp","egana":"img/ubicaciones/mall-plaza-egana.webp","vespucio":"img/ubicaciones/mall-plaza-vespucio.webp","plaza":"img/ubicaciones/mall-plaza-egana.webp","arauco":"img/ubicaciones/mall-plaza-egana.webp","alto":"img/ubicaciones/costanera-center.webp","default":"img/velas/hero.webp"}, productos: [{ nombre: "Vela lavanda", precio: "$6.990", foto: "img/velas/vela-lavanda.webp", etiqueta: "Más pedida", desc: "Vela artesanal de soja con aroma a lavanda. Relajante, ideal para dormitorio y para regalar." }, { nombre: "Vela vainilla", precio: "$6.990", foto: "img/velas/vela-vainilla.webp", etiqueta: "Clásica", desc: "Vela aromática de soja con vainilla cálida. Aroma suave y acogedor para living y cocina." }, { nombre: "Pack 3 mini velas", precio: "$9.990", foto: "img/velas/vela-triple.webp", etiqueta: "Para regalar", desc: "Pack de 3 mini velas artesanales de soja. Perfecto para regalar, probar aromas y decorar." }, { nombre: "Vela en taza", precio: "$8.490", foto: "img/velas/vela-taza.webp", etiqueta: "Edición cozy", desc: "Vela de soja en taza de cerámica, reutilizable. Aroma cálido para tardes de lectura y relajo." }], logoInstagram: "img/velas/logo-instagram.webp", qr: "img/velas/qr.webp" };
-    </script>
-    
+
     <!--Navbar-->
     <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
         <div class="container">
-            <span class="navbar-brand mb-0" id="marca"></span>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+            <span class="navbar-brand mb-0">Velas del Sur</span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span
+                    class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="menuPrincipal">
                 <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
                     <li class="nav-item"><a class="nav-link" href="#productos">Nuestros Productos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#donde">Dónde encontrarnos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#proximos">Próximas ubicaciones</a></li>
-                    <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-wsp" id="wspNav" href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Escríbenos</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-wsp"
+                            href="https://wa.me/56912345678?text=Hola%2C%20vi%20tu%20carrito%20y%20quiero%20consultar%20por"
+                            target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Escríbenos</a></li>
                 </ul>
             </div>
         </div>
@@ -267,20 +315,26 @@
                     <!--Row: título-->
                     <div class="row g-0">
                         <div class="col-12">
-                            <h1 id="eslogan" class="mt-3 mb-3"></h1>
+                            <h1 class="mt-3 mb-3">Velas Artesanales de Soja, hechas a mano en Santiago</h1>
                         </div>
                     </div>
                     <!--Row: descripción-->
                     <div class="row g-0">
                         <div class="col-12">
-                            <p class="lead mb-4" id="descripcion"></p>
+                            <p class="lead mb-4">Velas aromáticas de soja: lavanda, vainilla, mini velas y velas en
+                                taza. Ideales para regalar, para tu hogar y para crear un ambiente cálido. Nos
+                                encuentras en distintos malls de Santiago.</p>
                         </div>
                     </div>
                     <!--Row: botones-->
                     <div class="row g-0">
                         <div class="col-12">
-                            <div class="d-flex flex-wrap gap-2"><a class="btn btn-claro" href="#productos"><i class="bi bi-bag-heart me-1"></i>Ver productos</a><a
-                                    class="btn btn-wsp" id="btnWspHero" href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Pregunta por WhatsApp</a></div>
+                            <div class="d-flex flex-wrap gap-2"><a class="btn btn-claro" href="#productos"><i
+                                        class="bi bi-bag-heart me-1"></i>Ver productos</a>
+                                <!-- <a
+                                    class="btn btn-wsp" href="https://wa.me/56912345678?text=Hola%2C%20vi%20tu%20carrito%20y%20quiero%20consultar%20por" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Pregunta por WhatsApp</a> 
+                                    -->
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -293,32 +347,35 @@
                                 <!--Row: título de la tarjeta-->
                                 <div class="row g-0">
                                     <div class="col-12">
-                                        <p class="h4 mb-3 fw-semibold"><i class="bi bi-geo-alt-fill me-1"></i>Hoy encuéntranos en:</p>
-                                    </div>
-                                </div>
-                                <!--Row: imagen Mall Plaza Vespucio | Para cambiarla: cambia el src. Para quitarla: borra este row completo.-->
-                                <div class="row g-0">
-                                    <div class="col-12">
-                                        <img src="img/ubicaciones/mall-plaza-vespucio.webp" class="img-fluid w-100 rounded-3 mb-3" style="aspect-ratio:16/9;object-fit:cover" alt="Mall Plaza Vespucio, La Florida" loading="lazy">
+                                        <p class="lead mb-3 fw-semibold"><i class="bi bi-geo-alt-fill me-1"></i>Hoy
+                                            encuéntranos en:</p>
+                                        <img src="img/ubicaciones/mall-plaza-vespucio.webp"
+                                            class="img-fluid w-100 rounded-3 mb-3"
+                                            style="aspect-ratio:16/9;object-fit:cover"
+                                            alt="Mall Plaza Vespucio, La Florida" loading="lazy">
                                     </div>
                                 </div>
                                 <!--Row: lugar-->
                                 <div class="row g-0">
                                     <div class="col-12">
-                                        <p class="lugar mb-2" id="lugar"></p>
+                                        <p class="lugar mb-2">Mall Plaza Vespucio, 1er piso</p>
                                     </div>
                                 </div>
                                 <!--Row: fechas / comuna-->
                                 <div class="row g-0">
                                     <div class="col-12">
-                                        <p class="mb-4 text-secondary" id="fechas"></p>
+                                        <p class="mb-4 text-secondary"><i class="bi bi-geo-alt me-1"></i>La Florida
+                                            &nbsp;·&nbsp; <i class="bi bi-calendar-event me-1"></i>del 1 dic al 15 dic
+                                        </p>
                                     </div>
                                 </div>
                                 <!--Row: botón Cómo llegar-->
                                 <div class="row g-0">
                                     <div class="col-12">
-                                        <div class="d-grid gap-2"><a class="btn btn-marca btn-lg" id="btnMapa" href="#"
-                                                target="_blank" rel="noopener"><i class="bi bi-geo-alt me-1"></i>Cómo llegar</a></div>
+                                        <div class="d-grid gap-2"><a class="btn btn-marca btn-lg"
+                                                href="https://www.google.com/maps/search/?api=1&query=Mall+Plaza+Vespucio"
+                                                target="_blank" rel="noopener"><i class="bi bi-geo-alt me-1"></i>Cómo
+                                                llegar</a></div>
                                     </div>
                                 </div>
                             </div>
@@ -342,41 +399,53 @@
             <div class="container py-5">
                 <h2 class="mb-1">Nuestros productos</h2>
                 <p class="text-secondary mb-4">Precios referenciales. Consulta stock por WhatsApp.</p>
-                <div class="row g-3 g-md-4 my-1" id="listaProductos">
+                <div class="row g-3 g-md-4 my-1">
                     <!-- Para editar un producto: cambia el texto, precio, foto (src) o descripción dentro de su <article>. Para agregar uno: copia un <div class="col-12..."> completo y pégalo debajo. Para quitarlo: borra ese bloque. -->
                     <div class="col-12 col-md-6 col-lg-3">
                         <article class="card producto h-100 border-0">
-                            <img src="img/velas/vela-lavanda.webp" class="card-img-top" alt="Vela lavanda" loading="lazy">
+                            <img src="img/velas/vela-lavanda.webp" class="card-img-top" alt="Vela lavanda"
+                                loading="lazy">
                             <div class="card-body p-3">
                                 <div class="small fw-semibold text-secondary mb-1">Más pedida</div>
                                 <h3 class="card-title h6 mb-1">Vela lavanda</h3>
                                 <p class="card-text precio mb-1">$6.990</p>
-                                <p class="card-text small text-secondary mb-2">Vela artesanal de soja con aroma a lavanda. Relajante, ideal para dormitorio y para regalar.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20lavanda" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Vela artesanal de soja con aroma a
+                                    lavanda. Relajante, ideal para dormitorio y para regalar.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20lavanda"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
                         <article class="card producto h-100 border-0">
-                            <img src="img/velas/vela-vainilla.webp" class="card-img-top" alt="Vela vainilla" loading="lazy">
+                            <img src="img/velas/vela-vainilla.webp" class="card-img-top" alt="Vela vainilla"
+                                loading="lazy">
                             <div class="card-body p-3">
                                 <div class="small fw-semibold text-secondary mb-1">Clásica</div>
                                 <h3 class="card-title h6 mb-1">Vela vainilla</h3>
                                 <p class="card-text precio mb-1">$6.990</p>
-                                <p class="card-text small text-secondary mb-2">Vela aromática de soja con vainilla cálida. Aroma suave y acogedor para living y cocina.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20vainilla" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Vela aromática de soja con vainilla
+                                    cálida. Aroma suave y acogedor para living y cocina.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20vainilla"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
                         <article class="card producto h-100 border-0">
-                            <img src="img/velas/vela-triple.webp" class="card-img-top" alt="Pack 3 mini velas" loading="lazy">
+                            <img src="img/velas/vela-triple.webp" class="card-img-top" alt="Pack 3 mini velas"
+                                loading="lazy">
                             <div class="card-body p-3">
                                 <div class="small fw-semibold text-secondary mb-1">Para regalar</div>
                                 <h3 class="card-title h6 mb-1">Pack 3 mini velas</h3>
                                 <p class="card-text precio mb-1">$9.990</p>
-                                <p class="card-text small text-secondary mb-2">Pack de 3 mini velas artesanales de soja. Perfecto para regalar, probar aromas y decorar.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Pack%203%20mini%20velas" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Pack de 3 mini velas artesanales de soja.
+                                    Perfecto para regalar, probar aromas y decorar.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Pack%203%20mini%20velas"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
@@ -387,48 +456,63 @@
                                 <div class="small fw-semibold text-secondary mb-1">Edición cozy</div>
                                 <h3 class="card-title h6 mb-1">Vela en taza</h3>
                                 <p class="card-text precio mb-1">$8.490</p>
-                                <p class="card-text small text-secondary mb-2">Vela de soja en taza de cerámica, reutilizable. Aroma cálido para tardes de lectura y relajo.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20en%20taza" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Vela de soja en taza de cerámica,
+                                    reutilizable. Aroma cálido para tardes de lectura y relajo.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20en%20taza"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
                 </div>
 
-                <div class="row g-3 g-md-4 my-1" id="listaProductos">
+                <div class="row g-3 g-md-4 my-1">
                     <!-- Para editar un producto: cambia el texto, precio, foto (src) o descripción dentro de su <article>. Para agregar uno: copia un <div class="col-12..."> completo y pégalo debajo. Para quitarlo: borra ese bloque. -->
                     <div class="col-12 col-md-6 col-lg-3">
                         <article class="card producto h-100 border-0">
-                            <img src="img/velas/vela-lavanda.webp" class="card-img-top" alt="Vela lavanda" loading="lazy">
+                            <img src="img/velas/vela-lavanda.webp" class="card-img-top" alt="Vela lavanda"
+                                loading="lazy">
                             <div class="card-body p-3">
                                 <div class="small fw-semibold text-secondary mb-1">Más pedida</div>
                                 <h3 class="card-title h6 mb-1">Vela lavanda</h3>
                                 <p class="card-text precio mb-1">$6.990</p>
-                                <p class="card-text small text-secondary mb-2">Vela artesanal de soja con aroma a lavanda. Relajante, ideal para dormitorio y para regalar.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20lavanda" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Vela artesanal de soja con aroma a
+                                    lavanda. Relajante, ideal para dormitorio y para regalar.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20lavanda"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
                         <article class="card producto h-100 border-0">
-                            <img src="img/velas/vela-vainilla.webp" class="card-img-top" alt="Vela vainilla" loading="lazy">
+                            <img src="img/velas/vela-vainilla.webp" class="card-img-top" alt="Vela vainilla"
+                                loading="lazy">
                             <div class="card-body p-3">
                                 <div class="small fw-semibold text-secondary mb-1">Clásica</div>
                                 <h3 class="card-title h6 mb-1">Vela vainilla</h3>
                                 <p class="card-text precio mb-1">$6.990</p>
-                                <p class="card-text small text-secondary mb-2">Vela aromática de soja con vainilla cálida. Aroma suave y acogedor para living y cocina.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20vainilla" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Vela aromática de soja con vainilla
+                                    cálida. Aroma suave y acogedor para living y cocina.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20vainilla"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
                         <article class="card producto h-100 border-0">
-                            <img src="img/velas/vela-triple.webp" class="card-img-top" alt="Pack 3 mini velas" loading="lazy">
+                            <img src="img/velas/vela-triple.webp" class="card-img-top" alt="Pack 3 mini velas"
+                                loading="lazy">
                             <div class="card-body p-3">
                                 <div class="small fw-semibold text-secondary mb-1">Para regalar</div>
                                 <h3 class="card-title h6 mb-1">Pack 3 mini velas</h3>
                                 <p class="card-text precio mb-1">$9.990</p>
-                                <p class="card-text small text-secondary mb-2">Pack de 3 mini velas artesanales de soja. Perfecto para regalar, probar aromas y decorar.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Pack%203%20mini%20velas" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Pack de 3 mini velas artesanales de soja.
+                                    Perfecto para regalar, probar aromas y decorar.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Pack%203%20mini%20velas"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
@@ -439,8 +523,11 @@
                                 <div class="small fw-semibold text-secondary mb-1">Edición cozy</div>
                                 <h3 class="card-title h6 mb-1">Vela en taza</h3>
                                 <p class="card-text precio mb-1">$8.490</p>
-                                <p class="card-text small text-secondary mb-2">Vela de soja en taza de cerámica, reutilizable. Aroma cálido para tardes de lectura y relajo.</p>
-                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20en%20taza" target="_blank" rel="noopener">Consultar</a>
+                                <p class="card-text small text-secondary mb-2">Vela de soja en taza de cerámica,
+                                    reutilizable. Aroma cálido para tardes de lectura y relajo.</p>
+                                <a class="btn btn-sm btn-outline-secondary rounded-pill w-100"
+                                    href="https://wa.me/56912345678?text=Hola%2C%20quiero%20consultar%20por%3A%20Vela%20en%20taza"
+                                    target="_blank" rel="noopener">Consultar</a>
                             </div>
                         </article>
                     </div>
@@ -452,24 +539,31 @@
         <section class="py-5 bg-light" id="proximos">
             <div class="container py-5">
                 <h2 class="mb-1">Próximas ubicaciones</h2>
-                <p class="text-secondary mb-4">Nos vamos moviendo de mall en mall. Guarda esta página para saber dónde encontrarnos.</p>
-                <div class="row g-3 g-md-4" id="listaProximos">
+                <p class="text-secondary mb-4">Nos vamos moviendo de mall en mall. Guarda esta página para saber dónde
+                    encontrarnos.</p>
+                <div class="row g-3 g-md-4">
                     <!-- Para editar una ubicación: cambia el lugar, las fechas o la foto (src). Para agregar una: copia un <div class="col-12..."> completo. -->
                     <div class="col-6 col-md-6 col-lg-3">
                         <article class="card ubicacion-card h-100 border-0">
-                            <img src="img/ubicaciones/costanera-center.webp" class="card-img-top" alt="Carrito en Costanera Center" loading="lazy">
+                            <img src="img/ubicaciones/costanera-center.webp" class="card-img-top"
+                                alt="Carrito en Costanera Center" loading="lazy">
                             <div class="card-body p-3 p-md-4">
-                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Costanera Center</h3>
-                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>16 dic al 31 dic</p>
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Costanera
+                                    Center</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>16 dic
+                                    al 31 dic</p>
                             </div>
                         </article>
                     </div>
                     <div class="col-6 col-md-6 col-lg-3">
                         <article class="card ubicacion-card h-100 border-0">
-                            <img src="img/ubicaciones/mall-plaza-egana.webp" class="card-img-top" alt="Carrito en Mall Plaza Egaña" loading="lazy">
+                            <img src="img/ubicaciones/mall-plaza-egana.webp" class="card-img-top"
+                                alt="Carrito en Mall Plaza Egaña" loading="lazy">
                             <div class="card-body p-3 p-md-4">
-                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Mall Plaza Egaña</h3>
-                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>2 ene al 15 ene</p>
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Mall Plaza
+                                    Egaña</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>2 ene
+                                    al 15 ene</p>
                             </div>
                         </article>
                     </div>
@@ -479,20 +573,24 @@
 
         <!--Síguenos-->
         <section class="py-5" id="redes">
-            <div class="container py-5">
+            <div class="container">
                 <div class="row justify-content-center g-4 text-center">
                     <div class="col-12">
-                        <a id="linkLogoIg" href="https://instagram.com/velasdelsur" target="_blank" rel="noopener" aria-label="Ver Instagram de Velas del Sur"><img class="logo-ig mx-auto d-block" id="logoIg" src="img/velas/logo-instagram.webp" alt="Logo de Instagram de Velas del Sur"></a>
-                        <p class="ig-handle mt-2 mb-0" id="igHandle">@velasdelsur</p>
+                        <a href="https://instagram.com/velasdelsur" target="_blank" rel="noopener"
+                            aria-label="Ver Instagram de Velas del Sur"><img class="logo-ig mx-auto d-block"
+                                src="img/velas/logo-instagram.webp" alt="Logo de Instagram de Velas del Sur"></a>
+                        <p class="ig-handle mt-2 mb-0">@velasdelsur</p>
                         <p class="small text-secondary mb-0">Velas artesanales de soja</p>
                     </div>
                     <div class="col-12 col-md-8 col-lg-6">
                         <h2 class="mb-2">Síguenos para saber dónde estaremos</h2>
-                        <p class="mb-3 mx-auto" style="max-width:520px">Guarda esta página o escanea el código: <b>siempre te mostrará el lugar</b> donde estamos.</p>
-                        <a class="btn btn-marca btn-instagram" id="btnIg" href="https://instagram.com/velasdelsur" target="_blank" rel="noopener"><i class="bi bi-instagram me-2"></i>Ver en Instagram</a>
+                        <p class="mb-3 mx-auto" style="max-width:520px">Guarda esta página o escanea el código:
+                            <b>siempre te mostrará el lugar</b> donde estamos.</p>
+                        <a class="btn btn-marca btn-instagram" href="https://instagram.com/velasdelsur" target="_blank"
+                            rel="noopener"><i class="bi bi-instagram me-2"></i>Ver en Instagram</a>
                     </div>
                     <div class="col-12">
-                        <img class="qr mx-auto d-block" id="qr" src="img/velas/qr.webp" alt="Código QR de este sitio">
+                        <img class="qr mx-auto d-block" src="img/velas/qr.webp" alt="Código QR de este sitio">
                         <p class="small text-secondary mt-2 mb-0">Escanea y guarda esta página</p>
                     </div>
                 </div>
@@ -519,10 +617,10 @@
                         <div class="p-5 rounded-4" style="background:#F2EFE6">
                             <h3 class="h3 pb-2">¿Por qué elegir velas de soja?</h3>
                             <ul class="mb-0">
-                                <li class="lead">Quema más lento que la parafina y dura más.</li>
-                                <li class="lead">Aroma suave, no invasivo.</li>
-                                <li class="lead">Hecha a mano, en pequeños lotes.</li>
-                                
+                                <li>Quema más lento y dura más.</li>
+                                <li>Aroma suave, no invasivo.</li>
+                                <li>Hecha a mano, en pequeños lotes.</li>
+                                <li>Envase reutilizable en vela en taza.</li>
                             </ul>
                         </div>
                     </div>
@@ -562,13 +660,14 @@
 
     <!--Footer-->
     <footer class="py-4">
-        <div class="container small"><span id="pie"></span></div>
+        <div class="container small"><span>Velas del Sur · 2026</span></div>
     </footer>
 
-    <a class="btn btn-wsp flotante" id="wspFlotante" href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
-    <script>(function () { var c = CONFIG, $ = function (id) { return document.getElementById(id) }; document.documentElement.style.setProperty("--color", c.colorPrincipal); document.title = c.nombre + " | " + c.eslogan; $("marca").textContent = c.nombre; $("eslogan").textContent = c.eslogan; $("descripcion").textContent = c.descripcion; var wsp = function (t) { return "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent(t) };["wspNav", "wspFlotante", "btnWspHero"].forEach(function (id) { $(id).href = wsp(c.mensajeWhatsapp) }); var u = c.ubicacion; $("lugar").textContent = u.lugar; $("fechas").innerHTML = '<i class="bi bi-geo-alt me-1"></i>' + u.comuna + ' &nbsp;·&nbsp; <i class="bi bi-calendar-event me-1"></i>del ' + u.desde + " al " + u.hasta; $("btnMapa").href = u.mapa; if (c.instagram) { $("btnIg").href = "https://instagram.com/" + c.instagram; $("linkLogoIg").href = "https://instagram.com/" + c.instagram; $("igHandle").textContent = "@" + c.instagram; } if (c.logoInstagram) { $("logoIg").src = c.logoInstagram; } if (c.qr) { $("qr").src = c.qr } $("pie").textContent = c.nombre + " · " + new Date().getFullYear(); })();</script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>document.querySelectorAll('#menuPrincipal .nav-link').forEach(function(a){a.addEventListener('click',function(){var m=document.getElementById('menuPrincipal');if(m && m.classList.contains('show')){var b=document.querySelector('[data-bs-target="#menuPrincipal"]');if(b) b.click();}})});</script>
+    <a class="btn btn-wsp flotante"
+        href="https://wa.me/56912345678?text=Hola%2C%20vi%20tu%20carrito%20y%20quiero%20consultar%20por" target="_blank"
+        rel="noopener"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>document.querySelectorAll('#menuPrincipal .nav-link').forEach(function (a) { a.addEventListener('click', function () { var m = document.getElementById('menuPrincipal'); if (m && m.classList.contains('show')) { var b = document.querySelector('[data-bs-target="#menuPrincipal"]'); if (b) b.click(); } }) });</script>
 </body>
 
 </html>
