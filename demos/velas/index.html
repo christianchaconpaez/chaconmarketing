@@ -257,28 +257,77 @@
         </div>
     </nav>
 
-    <!--Hero Section-->
-    <header class="hero">
+    <!--Hero Section | Estructura: section > container > rows. Cada row es independiente: edita, mueve o borra una sin tocar las demás. Sin cambios visuales: mismos IDs, clases, textos y estilos.-->
+    <section class="hero" id="hero">
         <div class="container">
-            <div class="row align-items-center g-4">
+            <!--Row principal: texto (izquierda) + tarjeta "Hoy estamos en" (derecha)-->
+            <div class="row align-items-center g-4" id="hero-row-principal">
+                <!--Columna izquierda-->
                 <div class="col-lg-7">
-                    <h1 id="eslogan" class="mt-3 mb-3"></h1>
-                    <p class="lead mb-4" id="descripcion"></p>
-                    <div class="d-flex flex-wrap gap-2"><a class="btn btn-claro" href="#productos"><i class="bi bi-bag-heart me-1"></i>Ver productos</a><a
-                            class="btn btn-wsp" id="btnWspHero" href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Pregunta por WhatsApp</a></div>
+                    <!--Row: título-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <h1 id="eslogan" class="mt-3 mb-3"></h1>
+                        </div>
+                    </div>
+                    <!--Row: descripción-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <p class="lead mb-4" id="descripcion"></p>
+                        </div>
+                    </div>
+                    <!--Row: botones-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="d-flex flex-wrap gap-2"><a class="btn btn-claro" href="#productos"><i class="bi bi-bag-heart me-1"></i>Ver productos</a><a
+                                    class="btn btn-wsp" id="btnWspHero" href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Pregunta por WhatsApp</a></div>
+                        </div>
+                    </div>
                 </div>
+                <!--Columna derecha-->
                 <div class="col-lg-5">
-                    <div class="donde" id="donde">
-                        <p class="lead mb-3 fw-semibold"><i class="bi bi-geo-alt-fill me-1"></i>Hoy encuéntranos en:</p>
-                        <p class="lugar mb-2" id="lugar"></p>
-                        <p class="mb-4 text-secondary" id="fechas"></p>
-                        <div class="d-grid gap-2"><a class="btn btn-marca btn-lg" id="btnMapa" href="#"
-                                target="_blank" rel="noopener"><i class="bi bi-geo-alt me-1"></i>Cómo llegar</a></div>
+                    <!--Row: tarjeta "Hoy estamos en"-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="donde" id="donde">
+                                <!--Row: título de la tarjeta-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="h4 mb-3 fw-semibold"><i class="bi bi-geo-alt-fill me-1"></i>Hoy encuéntranos en:</p>
+                                    </div>
+                                </div>
+                                <!--Row: imagen Mall Plaza Vespucio | Para cambiarla: cambia el src. Para quitarla: borra este row completo.-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <img src="img/ubicaciones/mall-plaza-vespucio.webp" class="img-fluid w-100 rounded-3 mb-3" style="aspect-ratio:16/9;object-fit:cover" alt="Mall Plaza Vespucio, La Florida" loading="lazy">
+                                    </div>
+                                </div>
+                                <!--Row: lugar-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="lugar mb-2" id="lugar"></p>
+                                    </div>
+                                </div>
+                                <!--Row: fechas / comuna-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="mb-4 text-secondary" id="fechas"></p>
+                                    </div>
+                                </div>
+                                <!--Row: botón Cómo llegar-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <div class="d-grid gap-2"><a class="btn btn-marca btn-lg" id="btnMapa" href="#"
+                                                target="_blank" rel="noopener"><i class="bi bi-geo-alt me-1"></i>Cómo llegar</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </header>
+    </section>
 
     <!--Franja Beige-->
     <!--
@@ -430,7 +479,7 @@
 
         <!--Síguenos-->
         <section class="py-5" id="redes">
-            <div class="container">
+            <div class="container py-5">
                 <div class="row justify-content-center g-4 text-center">
                     <div class="col-12">
                         <a id="linkLogoIg" href="https://instagram.com/velasdelsur" target="_blank" rel="noopener" aria-label="Ver Instagram de Velas del Sur"><img class="logo-ig mx-auto d-block" id="logoIg" src="img/velas/logo-instagram.webp" alt="Logo de Instagram de Velas del Sur"></a>
@@ -470,10 +519,10 @@
                         <div class="p-5 rounded-4" style="background:#F2EFE6">
                             <h3 class="h3 pb-2">¿Por qué elegir velas de soja?</h3>
                             <ul class="mb-0">
-                                <li>Quema más lento y dura más.</li>
-                                <li>Aroma suave, no invasivo.</li>
-                                <li>Hecha a mano, en pequeños lotes.</li>
-                                <li>Envase reutilizable en vela en taza.</li>
+                                <li class="lead">Quema más lento que la parafina y dura más.</li>
+                                <li class="lead">Aroma suave, no invasivo.</li>
+                                <li class="lead">Hecha a mano, en pequeños lotes.</li>
+                                
                             </ul>
                         </div>
                     </div>
