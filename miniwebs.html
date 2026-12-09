@@ -10,41 +10,14 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-/* SOLO PARA ESTA LANDING - no toca tu style.css */
-.mini-hero{padding:72px 0 44px}
-.mini-hero h1{font-size:clamp(2.2rem,6vw,4.6rem);font-weight:900;line-height:1.02;letter-spacing:-.02em}
-.mini-hero h1 span{color:var(--naranja)}
-.mock{border-radius:20px;overflow:hidden;border:1px solid var(--borde);box-shadow:0 24px 48px -18px rgba(0,0,0,.28);background:#fff}
-.mock-top{background:#111;color:#fff;padding:14px 18px;font-weight:800}
-.mock-top small{display:block;font-weight:400;color:#ffb59a}
-.mock-body{padding:20px}
-.mock-pill{background:#111;color:#fff;border-radius:999px;padding:8px 14px;font-size:.85rem;display:inline-block}
-.mock-wa{background:#25D366;color:#fff;border-radius:999px;padding:12px 18px;font-weight:800;display:block;text-align:center;text-decoration:none}
-.mock-prod{border:1px solid var(--borde);border-radius:12px;padding:14px}
-.mock-prod b{font-size:1.05rem}
-.price-card{background:#fff;border:1px solid var(--borde);border-radius:16px;padding:32px;height:100%;position:relative}
-.price-card.featured{background:var(--negro);color:#fff;border-color:var(--negro);transform:scale(1.02);box-shadow:0 24px 44px -16px rgba(0,0,0,.35)}
-.price-card.featured .text-muted{color:#ccc!important}
-.price{font-size:3rem;font-weight:900;letter-spacing:-.03em;line-height:1}
-.price small{font-size:1rem;font-weight:500;color:#777}
-.price-card.featured .price small{color:#ccc}
-.check{list-style:none;padding:0;margin:0}
-.check li{padding:8px 0 8px 28px;position:relative;border-bottom:1px solid #f0ece6}
-.price-card.featured .check li{border-color:#333}
-.check li:before{content:"✓";position:absolute;left:0;top:8px;width:20px;height:20px;border-radius:50%;background:var(--naranja);color:#fff;text-align:center;font-size:.8rem;font-weight:800;line-height:20px}
-.check li.muted{color:#999}
-.calculator{background:#fff;border-radius:16px;padding:28px}
-.sticky-cta{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:999;box-shadow:0 12px 30px rgba(0,0,0,.25);white-space:nowrap}
-@media(max-width:576px){.sticky-cta{font-size:.9rem;padding:10px 16px}}
-</style>
+<!-- Todo el diseño de esta landing vive en css/style.css (clases que empiezan con "mw-"). -->
 </head>
-<body>
+<body class="mw-page">
 
-<!-- HEADER - Edita solo los <a> -->
+<!-- HEADER -->
 <header class="header sticky-top"><nav class="navbar navbar-expand-lg"><div class="container">
 <a class="navbar-brand logo" href="index.html">CHACÓN <span>MARKETING</span></a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
 <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
 <li class="nav-item"><a class="nav-link" href="#problema">¿Te pasa?</a></li>
 <li class="nav-item"><a class="nav-link" href="#como-funciona">Cómo funciona</a></li>
@@ -54,169 +27,444 @@
 </ul></div></div></nav></header>
 
 <main>
-<!-- HERO - Edita el <h1> y el párrafo -->
-<section class="mini-hero"><div class="container"><div class="row align-items-center g-5">
-<div class="col-lg-6">
-<p class="eyebrow">MINI WEB · PARA CARRITOS Y MICRO PYMES</p>
-<h1>Aunque tu carrito cambie a otro mall,<span>tus clientes siempre te podrán encontrar.</span></h1>
-<p class="lead my-4">Tu <strong>Mini Web</strong>  es tu lugar fijo en internet: dice <strong>en qué lugar estás hoy</strong>, muestra tus productos y conecta a tus clientes por WhatsApp en un clic. Sin apps, sin enredos, sin pagar de más.</p>
-<p class="mb-4"><strong>Lista en 1 día. Desde $49.000.</strong> Tú solo me mandas las fotos, yo hago todo lo demás.</p>
-<div class="d-flex flex-wrap gap-3">
-<a href="#precios" class="btn btn-dark btn-pill btn-lg">Ver precios y elegir la mía</a>
-<a href="https://wa.me/56947839131?text=Hola%20Christian%2C%20vi%20Tu%20Mini%20Web%20y%20quiero%20que%20mis%20clientes%20me%20encuentren%20siempre" target="_blank" class="btn btn-outline-dark btn-pill btn-lg">Preguntar por WhatsApp</a>
-</div>
-<div class="hero-proof"><span>✔ Sin saber tecnología</span><i>·</i><span>✔ Se ve perfecto en celular</span><i>·</i><span>✔ Con QR para tu carrito</span></div>
-</div>
-<div class="col-lg-6">
-<img src="img/img-miniweb-celular.webp" alt="Celular con una Mini Web de Velas Aurora: dónde está hoy, catálogo y botón de WhatsApp" class="img-fluid" style="border-radius:20px;box-shadow:0 24px 48px -18px rgba(0,0,0,.28)">
-<p class="text-center mt-3 text-muted"><small>Así se verá tu Mini Web. Con tus colores, tu nombre y tus productos.</small></p>
-</div></div></div></section>
 
-<!-- BARRA INDUSTRIAS -->
-<section class="bg-dark py-4"><div class="container d-flex flex-wrap gap-2 justify-content-center">
-<span class="pill-orange">Velas y artesanía</span><span class="pill-orange">Ropa</span><span class="pill-orange">Tazones y peluches</span><span class="pill-orange">Libretas y lápices</span><span class="pill-orange">Artículos de bebé</span><span class="pill-orange">Plantas y decoración</span><span class="pill-orange">Tecnología y accesorios</span>
+<!-- ============ 1. HERO ============ -->
+<section class="mw-hero"><div class="container"><div class="mw-split">
+  <div>
+    <span class="mw-tag">Mini Web para carritos y micro pymes</span>
+    <h1>Tu carrito cambia de mall.<span class="mw-accent">Tus clientes no te pierden.</span></h1>
+    <p class="mw-hero-lead">Con Instagram te ven. Con tu <strong>Mini Web</strong>, además, <strong>te encuentran hoy, te escriben por WhatsApp y te vuelven a comprar</strong>. Un solo link para tu carrito, tu bio y tu WhatsApp.</p>
+    <div class="mw-hero-actions">
+      <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Quiero que me encuentren</a>
+      <a href="#precios" class="mw-link">Ver precios</a>
+    </div>
+    <ul class="mw-ticks"><li>Sin saber de tecnología</li><li>Perfecta en celular</li><li>Con QR para tu carrito</li></ul>
+  </div>
+  <div class="mw-hero-visual">
+    <img src="img/img-miniweb-celular.webp" alt="Celular con una Mini Web de Velas Aurora: dónde está hoy, catálogo y botón de WhatsApp" class="mw-img">
+    <span class="mw-chip mw-chip-1">📍 Hoy estoy en Mall Plaza</span>
+    <span class="mw-chip mw-chip-2">💬 Pedido por WhatsApp</span>
+  </div>
+</div></div></section>
+
+<!-- ============ 2. FRANJA DE DATOS ============ -->
+<section class="mw-stats"><div class="container"><div class="mw-stats-box">
+  <div class="mw-stat"><b>3 días</b><span>para tenerla lista y publicada</span></div>
+  <div class="mw-stat"><b>$49.000</b><span>desde, pago único el primer año</span></div>
+  <div class="mw-stat"><b>Cero</b><span>tecnología que tengas que aprender</span></div>
+  <div class="mw-stat"><b>1 link</b><span>con dónde estás, qué vendes y cómo pedirte</span></div>
+</div></div></section>
+
+<!-- ============ 3. PROBLEMA ============ -->
+<section class="mw-section mw-bg-white" id="problema"><div class="container"><div class="mw-split">
+  <div>
+    <!-- Celular con mensajes (hecho en HTML, no necesita imagen) -->
+    <div class="mw-phone" aria-hidden="true">
+      <div class="mw-phone-top">Mensajes</div>
+      <div class="mw-bub">Hola! ¿Dónde estás ahora? 🙂</div>
+      <div class="mw-bub me">Estoy en Plaza Oeste hasta el domingo</div>
+      <div class="mw-bub">¿Y cuánto cuesta el bowl?</div>
+      <div class="mw-bub">¿Lo tienes en otro color?</div>
+      <div class="mw-bub">Te vi en el mall pero no alcancé a comprar 😔</div>
+    </div>
+    <p class="mw-phone-note">Los mismos mensajes, todas las semanas.</p>
+  </div>
+  <div>
+    <h2 class="mw-title">Vendes bien.<br>Pero cada semana respondes lo mismo.</h2>
+    <ul class="mw-pains">
+      <li><span class="mw-ico">🛒</span><div><h3>Te cambias cada 2 semanas</h3><p>El cliente vuelve al mall y tu carrito ya no está. Se pierde la venta y se pierde el cliente.</p></div></li>
+      <li><span class="mw-ico">📱</span><div><h3>Solo te encuentran por Instagram</h3><p>Si no te siguen, no te ven. Y ahí no queda claro dónde estás hoy.</p></div></li>
+      <li><span class="mw-ico">🔎</span><div><h3>En Google no apareces</h3><p>Quien busca “velas hechas a mano” o “tazones en Santiago” encuentra a otros, no a ti.</p></div></li>
+      <li><span class="mw-ico">💬</span><div><h3>Te escriben y se enfría la venta</h3><p>Sin productos ni precios a la vista, la conversación se alarga y el cliente se va.</p></div></li>
+    </ul>
+    <p class="mw-lead-left" style="margin:0 0 24px"><strong>Tu Mini Web lo ordena:</strong> un solo link con dónde estás, qué vendes y cómo pedirte.</p>
+    <a href="#contacto" class="mw-btn mw-btn-primary">Quiero ordenarlo</a>
+  </div>
+</div></div></section>
+
+<!-- ============ 4. INSTAGRAM + MINI WEB ============ -->
+<section class="mw-section mw-bg-dark"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">No es Instagram o una web.<br><span class="mw-accent">Es Instagram y una web.</span></h2>
+    <p class="mw-sub">Tu Instagram sigue siendo tu vitrina. Tu Mini Web es tu local fijo: ahí llegan los que ya quieren comprar.</p>
+  </div>
+  <div class="mw-versus">
+    <div class="mw-vs mw-vs-ig">
+      <h3>Tu Instagram</h3>
+      <p class="mw-vs-sub">Tu vitrina</p>
+      <ul>
+        <li>Muestra tus fotos y tu estilo</li>
+        <li>Te ven quienes ya te siguen</li>
+        <li>El cliente pregunta “¿precio?” por mensaje</li>
+        <li>Si te cambias de mall, avisas uno por uno</li>
+        <li>Tu información se pierde entre publicaciones</li>
+      </ul>
+    </div>
+    <div class="mw-vs mw-vs-mw">
+      <h3>Tu Mini Web</h3>
+      <p class="mw-vs-sub">Tu local fijo</p>
+      <ul>
+        <li>Dice dónde estás hoy, con mall y fechas</li>
+        <li>Productos y precios a la vista, con botón de pedido</li>
+        <li>Cambias una línea y todos se enteran</li>
+        <li>Un link fijo para tu bio, tu QR y tu WhatsApp</li>
+        <li>Con el plan Full, también te encuentra quien busca en Google</li>
+      </ul>
+    </div>
+  </div>
+  <p class="mw-vs-close">Tu Instagram queda enlazado dentro de tu Mini Web. <strong>No pierdes nada, ganas un lugar fijo.</strong></p>
+  <div class="mw-center"><a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Quiero mi Mini Web</a></div>
 </div></section>
 
-<!-- PROBLEMA -->
-<section class="section" id="problema"><div class="container">
-<p class="eyebrow">¿TE PASA ESTO?</p>
-<h2 class="section-title">Vendes bien tus productos.<br>Pero después <span class="text-orange">nadie sabe dónde encontrarte.</span></h2>
-<div class="row g-4">
-<div class="col-md-4"><div class="card-dolor"><h3>Te cambias cada 2 semanas</h3><p>El cliente vuelve al mall y tu carrito ya no está. Se pierde la venta, y se pierde el cliente.</p></div></div>
-<div class="col-md-4"><div class="card-dolor"><h3>Solo te encuentran por Instagram</h3><p>Si no te siguen, no te ven. Y en Instagram no queda claro dónde estás hoy ni cómo pedirte.</p></div></div>
-<div class="col-md-4"><div class="card-dolor"><h3>En Google no apareces</h3><p>Quien busca “velas hechas a mano” o “tazones en Santiago” encuentra a otros, no a ti.</p></div></div>
-<div class="col-md-4"><div class="card-dolor"><h3>Te escriben y se enfría la venta</h3><p>Sin un lugar claro con productos y precios, la conversación se alarga y el cliente se va.</p></div></div>
-<div class="col-md-4"><div class="card-dolor"><h3>Tu trabajo se ve más chico de lo que es</h3><p>Haces un producto hermoso, pero sin una página que lo muestre bien, parece improvisado.</p></div></div>
-<div class="col-md-4"><div class="card-dolor card-dolor-dark"><h3>Tu Mini Web lo ordena</h3><p>Un solo link: dónde estás, qué vendes y cómo pedirte. Eso es todo lo que tu cliente necesita.</p><a href="#precios" class="btn btn-dark btn-pill mt-2">Quiero ordenarlo</a></div></div>
-</div></div></section>
+<!-- ============ 5. TRES COSAS QUE VENDEN ============ -->
+<section class="mw-section mw-bg-crema"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">Un link.<br><span class="mw-accent">Tres cosas que venden.</span></h2>
+    <p class="mw-sub">Tu cliente no tiene que buscarte, adivinar ni esperar.</p>
+  </div>
 
-<!-- BENEFICIOS -->
-<section class="section section-dark"><div class="container">
-<p class="eyebrow eyebrow-light">QUÉ GANA TU NEGOCIO</p>
-<h2 class="section-title">No es “una página bonita”.<br><span class="text-orange">Es una herramienta para vender más.</span></h2>
-<div class="row g-4">
-<div class="col-md-6 col-lg-4"><div class="service-card"><span class="number">01</span><h3>Que te encuentren siempre</h3><p>Sección “¿Dónde estamos ahora?” con mall actual y fechas. Cambias de lugar, tu sitio sigue siendo el mismo.</p><div class="result"><strong>Resultado:</strong> el cliente que te conoció en un mall te vuelve a comprar en el siguiente.</div></div></div>
-<div class="col-md-6 col-lg-4"><div class="service-card"><span class="number">02</span><h3>Consultas por WhatsApp, listas para vender</h3><p>Botón visible en todo el sitio, con mensaje prellenado y el producto ya elegido. El cliente no tiene que pensar qué escribir.</p><div class="result"><strong>Resultado:</strong> menos preguntas en el aire, más pedidos concretos.</div></div></div>
-<div class="col-md-6 col-lg-4"><div class="service-card"><span class="number">03</span><h3>Tu catálogo que vende por ti</h3><p>Fotos, precios referenciales y botón de consulta por producto. Sin carrito ni pagos complicados, para que sea barato y rápido.</p><div class="result"><strong>Resultado:</strong> te preguntan por lo que sí vendes, no por “¿qué tienes?”.</div></div></div>
-<div class="col-md-6 col-lg-4"><div class="service-card"><span class="number">04</span><h3>Del carrito al celular en 1 segundo</h3><p>Código QR para pegar en tu carrito. El que pasa, escanea y se lleva tu tienda en el bolsillo.</p><div class="result"><strong>Resultado:</strong> cada persona que pasa es un cliente futuro, no solo una mirada.</div></div></div>
-<div class="col-md-6 col-lg-4"><div class="service-card"><span class="number">05</span><h3>Que Google te empiece a mostrar</h3><p>En el plan Full, estructura SEO para que tu emprendimiento aparezca cuando buscan lo que vendes.</p><div class="result"><strong>Resultado:</strong> te encuentran personas que nunca pasaron por tu carrito.</div></div></div>
-<div class="col-md-6 col-lg-4"><div class="service-card"><span class="number">06</span><h3>Rápida, segura y en celular</h3><p>Hecha en HTML + Bootstrap, sin WordPress pesado: carga rápido incluso con internet lento en el mall, y casi no tiene qué hackear.</p><div class="result"><strong>Resultado:</strong> nadie se va porque “la página no cargó”.</div></div></div>
-</div></div></section>
+  <div class="mw-intro-img">
+    <img src="img/img-miniweb-todo-en-uno.webp" alt="Del celular salen ubicación, WhatsApp y productos: todo lo que hace tu Mini Web" class="mw-img" loading="lazy">
+  </div>
 
-<!-- TODO EN UNO - Imagen generada: ubicación + WhatsApp + productos -->
-<section class="section"><div class="container"><div class="row align-items-center g-5">
-<div class="col-lg-6"><img src="img/img-miniweb-todo-en-uno.webp" alt="Del celular salen ubicación, WhatsApp y productos: todo lo que hace tu Mini Web" class="img-fluid" style="border-radius:20px;box-shadow:0 24px 48px -18px rgba(0,0,0,.18)"></div>
-<div class="col-lg-6"><p class="eyebrow">TODO EN UN SOLO LINK</p><h2 class="section-title">Un celular.<br><span class="text-orange">Tres cosas que venden.</span></h2>
-<p class="lead">Tu cliente no tiene que buscarte, adivinar ni esperar. Desde tu Mini Web:</p>
-<ul class="fs-5" style="line-height:1.9"><li><strong>📍 Te encuentra:</strong> ve dónde estás hoy y cómo llegar con Google Maps.</li><li><strong>💬 Te escribe:</strong> botón de WhatsApp con el mensaje y el producto ya elegido.</li><li><strong>🛍️ Te compra:</strong> ve tus productos, precios y te pide sin vueltas.</li></ul>
-<a href="#precios" class="btn btn-dark btn-pill btn-lg mt-3">Quiero que me encuentren así</a></div>
-</div></div></section>
+  <div class="mw-zig">
 
-<!-- CÓMO FUNCIONA -->
-<section class="section section-light" id="como-funciona"><div class="container">
-<p class="eyebrow">CÓMO FUNCIONA</p>
-<h2 class="section-title">Tú vendes. Yo hago todo lo demás.<br><span class="text-orange">En 3 pasos.</span></h2>
-<div class="row g-4">
-<div class="col-md-4"><div class="step"><span>01</span><h3 class="mt-2">Me mandas fotos por WhatsApp</h3><p>Tu logo (si tienes), fotos de tus productos y dónde estás esta semana. No necesitas saber nada de tecnología.</p></div></div>
-<div class="col-md-4"><div class="step"><span>02</span><h3 class="mt-2">Yo la armo con tu marca</h3><p>Tus colores, tu nombre, tus productos y tu WhatsApp. Te la muestro antes de publicarla para que la apruebes.</p></div></div>
-<div class="col-md-4"><div class="step"><span>03</span><h3 class="mt-2">La publicamos y pegas tu QR</h3><p>En 3 días está lista. Pegas el QR en tu carrito y empiezas a recibir consultas ese mismo día.</p></div></div>
-</div>
-<div class="bg-white p-4 rounded-4 mt-4 border"><strong>El gancho que lo resume todo:</strong> “Tu carrito cambia de mall cada 2 semanas; tu sitio es el lugar fijo donde tus clientes te encuentran siempre.”</div>
+    <!-- Te encuentra -->
+    <div class="mw-zig-row">
+      <div class="mw-zig-media">
+        <!-- IMAGEN POR CREAR. Cuando la tengas, reemplaza todo el <div class="mw-ph"> por:
+             <img src="img/mw-donde-estamos.webp" alt="Celular mostrando la sección Dónde estamos ahora de una Mini Web, con el mall actual y las fechas" class="mw-img" loading="lazy"> -->
+        <div class="mw-ph">
+          <strong>Imagen por crear · mw-donde-estamos.webp (formato 4:5)</strong>
+          <span>Celular en primer plano sobre fondo crema suave. En la pantalla, la sección “¿Dónde estamos ahora?” de una Mini Web de velas: pin naranja, nombre de un mall, fechas (“Hasta el domingo 14”) y botón “Cómo llegar”. Detrás, desenfocado, un carrito de velas en un pasillo de mall. Foto realista, luz cálida, colores naranja, negro y crema.</span>
+        </div>
+      </div>
+      <div>
+        <span class="mw-tag">📍 Te encuentra</span>
+        <h3>Aunque te cambies de mall, tu link sigue siendo el mismo.</h3>
+        <p>Tu sección “¿Dónde estamos ahora?” muestra el mall actual y las fechas. Tu cliente entra, ve dónde estás y te va a buscar.</p>
+        <p class="mw-result">El cliente que te conoció en un mall te vuelve a comprar en el siguiente.</p>
+        <p class="mw-note">Con el plan Full, además ve cómo llegar con Google Maps.</p>
+      </div>
+    </div>
+
+    <!-- Te escribe -->
+    <div class="mw-zig-row is-reverse">
+      <div class="mw-zig-media">
+        <!-- IMAGEN POR CREAR. Reemplazar por:
+             <img src="img/mw-whatsapp-prellenado.webp" alt="WhatsApp con el mensaje del pedido ya escrito, listo para enviar" class="mw-img" loading="lazy"> -->
+        <div class="mw-ph">
+          <strong>Imagen por crear · mw-whatsapp-prellenado.webp (formato 4:5)</strong>
+          <span>Mano sosteniendo un celular con WhatsApp abierto. El mensaje ya viene escrito: “Hola, quiero la vela de lavanda 🕯️ ¿La tienes hoy?”, con el botón verde de enviar resaltado. En una esquina, pequeña, la Mini Web mostrando ese mismo producto. Fondo neutro, estilo foto realista, luz suave.</span>
+        </div>
+      </div>
+      <div>
+        <span class="mw-tag">💬 Te escribe</span>
+        <h3>Te llegan pedidos, no preguntas sueltas.</h3>
+        <p>El botón de WhatsApp está en toda la página y lleva el mensaje listo con el producto ya elegido. Tu cliente no tiene que pensar qué escribir.</p>
+        <p class="mw-result">Menos “¿precio?” en el aire, más pedidos concretos.</p>
+        <p class="mw-note">El mensaje prellenado viene desde el plan Estándar.</p>
+      </div>
+    </div>
+
+    <!-- Te compra -->
+    <div class="mw-zig-row">
+      <div class="mw-zig-media">
+        <!-- IMAGEN POR CREAR. Reemplazar por:
+             <img src="img/mw-catalogo.webp" alt="Catálogo de una Mini Web con fotos, precios y botón Consultar en cada producto" class="mw-img" loading="lazy"> -->
+        <div class="mw-ph">
+          <strong>Imagen por crear · mw-catalogo.webp (formato 4:5)</strong>
+          <span>Celular mostrando el catálogo de una Mini Web: grilla de 4 productos (velas) con foto, precio referencial (por ejemplo $7.990) y un botón “Consultar” en cada uno. Sobre una mesa de madera clara con velas reales desenfocadas al fondo. Foto realista, colores cálidos.</span>
+        </div>
+      </div>
+      <div>
+        <span class="mw-tag">🛍️ Te compra</span>
+        <h3>Tu catálogo atiende mientras tú vendes.</h3>
+        <p>Fotos, precios referenciales y botón de consulta por cada producto. Sin carrito de compras ni pagos complicados: por eso es rápido y barato.</p>
+        <p class="mw-result">Te preguntan por lo que sí vendes, no por “¿qué tienes?”.</p>
+      </div>
+    </div>
+
+  </div>
 </div></section>
 
-<!-- PRECIOS - Edita precios y listas aquí -->
-<section class="section" id="precios"><div class="container">
-<p class="eyebrow">PRECIOS · PAGO ÚNICO EL PRIMER AÑO</p>
-<h2 class="section-title">Elige tu Mini Web.<br><span class="text-orange">Sin letra chica.</span></h2>
-<p class="lead mb-5" style="max-width:760px">Todos los planes incluyen sitio one page adaptado a tu marca, botón de WhatsApp y sección “Dónde estamos ahora”. La diferencia es cuántos productos muestras y si quieres dominio propio y QR impreso.</p>
-<div class="row g-4 align-items-stretch">
-<!-- BÁSICO -->
-<div class="col-lg-4"><div class="price-card"><span class="badge-alert">PARA PARTIR</span><h3 class="mt-3">Básico</h3><p class="text-muted">Para probar y empezar a que te encuentren.</p><div class="price mt-3">$49.000 <small>primer año</small></div><p class="text-muted"><small>≈ $4.083 al mes, si lo ves en el año.</small></p>
-<ul class="check"><li>Sitio one page, adaptado a tu marca (logo, colores, fotos)</li><li>Botón de WhatsApp</li><li>Sección “Dónde estamos ahora”</li><li>Catálogo de <strong>8 productos</strong></li><li>Enlace a Instagram</li><li>Código QR listo para imprimir</li><li>Hosting el primer año con subdominio</li><li class="muted">Dominio propio — no incluido</li><li class="muted">QR adhesivo impreso — no incluido</li></ul>
-<a href="#contacto" class="btn btn-dark btn-pill w-100 mt-4">Quiero el Básico</a><p class="text-center mt-3"><small>Reserva con $24.500 · resto al entregar</small></p></div></div>
-<!-- ESTÁNDAR -->
-<div class="col-lg-4"><div class="price-card featured"><span class="badge-alert">MÁS ELEGIDO · EL EQUILIBRIO PERFECTO</span><h3 class="mt-3">Estándar</h3><p class="text-muted">Para vender en serio, con tu propio nombre en internet.</p><div class="price mt-3">$69.000 <small>primer año</small></div><p class="text-muted"><small>≈ $5.750 al mes. Menos que una vela de las que vendes.</small></p>
-<ul class="check"><li>Sitio one page adaptado a tu marca</li><li>Botón de WhatsApp <strong>con mensaje prellenado</strong></li><li>Sección “Dónde estamos ahora”</li><li>Catálogo de <strong>12 productos</strong></li><li>Enlace a Instagram</li><li><strong>Dominio propio</strong> (.cl o .com) + hosting el primer año</li><li><strong>Código QR adhesivo impreso</strong> para tu carrito</li></ul>
-<a href="#contacto" class="btn btn-dark btn-pill w-100 mt-4">Quiero el Estándar</a><p class="text-center mt-3"><small>Reserva con $34.500 · resto al entregar</small></p></div></div>
-<!-- FULL -->
-<div class="col-lg-4"><div class="price-card"><span class="badge-alert">PARA CRECER</span><h3 class="mt-3">Full</h3><p class="text-muted">Para que te encuentren también en Google, no solo en el mall.</p><div class="price mt-3">$89.000 <small>primer año</small></div><p class="text-muted"><small>≈ $7.417 al mes, con todo incluido.</small></p>
-<ul class="check"><li>Sitio one page adaptado a tu marca</li><li>Botón de WhatsApp con mensaje prellenado</li><li>Sección “Dónde estamos ahora”</li><li>Catálogo de <strong>16 productos</strong></li><li>Enlace a Instagram <strong>y mapa / Google Maps</strong></li><li><strong>Dominio propio</strong> + hosting el primer año</li><li><strong>Código QR adhesivo impreso</strong></li><li><strong>Información SEO para Google</strong></li></ul>
-<a href="#contacto" class="btn btn-dark btn-pill w-100 mt-4">Quiero el Full</a><p class="text-center mt-3"><small>Reserva con $44.500 · resto al entregar</small></p></div></div>
-</div>
-
-<!-- RENOVACIÓN + EXTRAS -->
-<div class="row g-4 mt-5"><div class="col-lg-6"><div class="calculator"><h3>¿Y después del primer año?</h3><p class="mt-2">Renovación anual: <strong style="font-size:1.6rem">$35.000</strong></p><p class="text-muted">Incluye dominio + hosting + soporte básico. Sin sorpresas. Si no quieres seguir, tu sitio queda en pausa y no pagas más.</p><hr><p class="mb-0"><strong>¿Por qué otros ofrecen “dominio y hosting gratis”?</strong><br>No es gratis: lo incluyen el primer año y cobran la renovación después. Aquí te lo digo de frente, desde el día uno.</p></div></div>
-<div class="col-lg-6"><div class="calculator"><h3>Si quieres más, sin obligarte</h3><ul class="check"><li><strong>Actualización de ubicación:</strong> $8.000 al mes. Tú me avisas “me cambié de mall” y yo lo actualizo.</li><li><strong>Agregar producto nuevo:</strong> $3.000 c/u, o pack de 8 por $16.000.</li><li><strong>Ficha en Google Business:</strong> para aparecer en Google Maps. <em>Consultar precio.</em></li><li><strong>Fotos, tarjetas y QR impresos:</strong> a cotizar según lo que necesites.</li></ul></div></div></div>
-
-<!-- COMPARADOR RÁPIDO -->
-<div class="table-responsive mt-5"><table class="table table-bordered bg-white align-middle"><thead class="table-dark"><tr><th>Qué incluye</th><th>Básico $49.000</th><th>Estándar $69.000</th><th>Full $89.000</th></tr></thead><tbody>
-<tr><td>Sitio one page con tu marca</td><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><td>WhatsApp con mensaje prellenado</td><td>Botón simple</td><td>✓</td><td>✓</td></tr>
-<tr><td>Sección “Dónde estamos ahora”</td><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><td>Catálogo</td><td>8 productos</td><td>12 productos</td><td>16 productos</td></tr>
-<tr><td>Instagram</td><td>✓</td><td>✓</td><td>✓ + Mapa</td></tr>
-<tr><td>Dominio propio</td><td>— Subdominio</td><td>✓</td><td>✓</td></tr>
-<tr><td>QR adhesivo impreso</td><td>— Solo digital</td><td>✓</td><td>✓</td></tr>
-<tr><td>SEO para Google</td><td>—</td><td>—</td><td>✓</td></tr>
-</tbody></table></div>
-<p class="text-center text-muted"><small>Precios en pesos chilenos (CLP). Incluyen dominio/hosting del primer año según plan. Renovación anual: $35.000.</small></p>
+<!-- ============ 6. Y ADEMÁS ============ -->
+<section class="mw-section mw-bg-white"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">Y además, trabaja<br><span class="mw-accent">cuando tú no estás.</span></h2>
+  </div>
+  <div class="mw-banner-img">
+    <img src="img/img-miniweb-carrito-qr.webp" alt="Clienta escaneando el código QR en un carrito en el mall para abrir su Mini Web" class="mw-img" loading="lazy">
+  </div>
+  <div class="mw-trio">
+    <div><span class="mw-ico">📲</span><h3>Tu carrito, en el bolsillo del cliente</h3><p>Pegas tu código QR en el carrito. Quien pasa lo escanea y se lleva tu tienda en el celular, aunque no compre ese día.</p></div>
+    <div><span class="mw-ico">🔎</span><h3>Google empieza a mostrarte</h3><p>En el plan Full agrego estructura SEO para que aparezcas cuando alguien busca lo que vendes y te encuentren personas que nunca pasaron por tu carrito.</p></div>
+    <div><span class="mw-ico">⚡</span><h3>Carga rápido, incluso con mala señal</h3><p>Sin WordPress pesado: se abre al tiro dentro del mall y tiene muy poco que se pueda hackear. Nadie se va porque “la página no cargó”.</p></div>
+  </div>
 </div></section>
 
-<!-- EJEMPLOS POR RUBRO -->
-<section class="section section-light" id="ejemplos"><div class="container">
-<p class="eyebrow">PARA TU RUBRO</p>
-<h2 class="section-title">Si vendes esto, <span class="text-orange">esto es para ti.</span></h2>
-<img src="img/img-miniweb-carrito-qr.webp" alt="Clienta escaneando el código QR en un carrito en el mall para abrir su Mini Web" class="img-fluid mb-2" style="border-radius:20px;box-shadow:0 24px 48px -18px rgba(0,0,0,.18)">
-<p class="text-muted mb-4"><small>Así funciona en la vida real: la persona pasa, escanea tu QR y se lleva tu tienda en el bolsillo. Aunque te cambies de mall, te sigue encontrando.</small></p>
-<div class="row g-4">
-<div class="col-md-4"><div class="case-card bg-white"><span class="tag">Velas · Artesanía</span><h3>“¿Dónde puedo volver a comprarte?”</h3><p>Tu clienta prendió la vela, le encantó y quiere otra. Con tu Mini Web, no tiene que adivinar en qué mall estás: entra, ve dónde estás y te escribe.</p></div></div>
-<div class="col-md-4"><div class="case-card bg-white"><span class="tag">Ropa · Tazones · Peluches</span><h3>“¿Tienes este modelo en otro color?”</h3><p>Tu catálogo responde antes que tú: foto, precio y botón “consultar”. Llegan preguntas con el producto ya elegido.</p></div></div>
-<div class="col-md-4"><div class="case-card bg-white"><span class="tag">Bebé · Libretas · Plantas</span><h3>“Te vi en el mall, pero no alcancé a comprar”</h3><p>Esa persona escaneó tu QR. En la noche, desde su casa, entra a tu sitio y te pide por WhatsApp. La venta no se perdió.</p></div></div>
+<!-- ============ 7. PARA TU RUBRO ============ -->
+<section class="mw-section mw-bg-durazno" id="ejemplos"><div class="container">
+  <div class="mw-head" style="margin-bottom:32px">
+    <h2 class="mw-title">Si vendes esto,<br><span class="mw-accent">esto es para ti.</span></h2>
+  </div>
+  <div class="mw-pills">
+    <span class="mw-pill">Velas y artesanía</span><span class="mw-pill">Ropa</span><span class="mw-pill">Tazones y peluches</span><span class="mw-pill">Libretas y lápices</span><span class="mw-pill">Artículos de bebé</span><span class="mw-pill">Plantas y decoración</span><span class="mw-pill">Tecnología y accesorios</span>
+  </div>
+  <div class="mw-quotes">
+    <div class="mw-quote"><span class="mw-tag">Velas · Artesanía</span><h3>“¿Dónde puedo volver a comprarte?”</h3><p>Tu clienta prendió la vela, le encantó y quiere otra. Entra a tu Mini Web, ve dónde estás y te escribe.</p></div>
+    <div class="mw-quote"><span class="mw-tag">Ropa · Tazones · Peluches</span><h3>“¿Tienes este modelo en otro color?”</h3><p>Tu catálogo responde antes que tú: foto, precio y botón “consultar”. Llegan preguntas con el producto ya elegido.</p></div>
+    <div class="mw-quote"><span class="mw-tag">Bebé · Libretas · Plantas</span><h3>“Te vi en el mall, pero no alcancé a comprar”</h3><p>Escaneó tu QR. En la noche, desde su casa, entra a tu sitio y te pide por WhatsApp. La venta no se perdió.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ 8. CÓMO FUNCIONA ============ -->
+<section class="mw-section mw-bg-white" id="como-funciona"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">Tú vendes.<br><span class="mw-accent">Yo hago todo lo demás.</span></h2>
+    <p class="mw-sub">En 3 pasos, sin que tengas que aprender nada.</p>
+  </div>
+  <div class="mw-steps">
+    <div class="mw-step"><div class="mw-step-n">1</div><h3>Me mandas fotos por WhatsApp</h3><p>Tu logo (si tienes), fotos de tus productos y dónde estás esta semana.</p></div>
+    <div class="mw-step"><div class="mw-step-n">2</div><h3>Yo la armo con tu marca</h3><p>Tus colores, tu nombre, tus productos y tu WhatsApp. Te la muestro antes de publicar para que la apruebes.</p></div>
+    <div class="mw-step"><div class="mw-step-n">3</div><h3>La publicamos y pegas tu QR</h3><p>En 3 días está lista. Pegas el QR en tu carrito y empiezas a recibir consultas ese mismo día.</p></div>
+  </div>
+  <div class="mw-center" style="margin-top:48px"><a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Quiero partir con mi Mini Web</a></div>
+</div></section>
+
+<!-- ============ 9. FRASE CLAVE ============ -->
+<section class="mw-band mw-bg-orange"><div class="container">
+  <p>Tu carrito cambia de mall cada 2 semanas. Tu Mini Web es el lugar fijo donde tus clientes te encuentran siempre.</p>
+</div></section>
+
+<!-- ============ 10. EJEMPLO REAL ============ -->
+<section class="mw-section mw-bg-crema"><div class="container"><div class="mw-split">
+  <div>
+    <h2 class="mw-title">Mira cómo se ve una <span class="mw-accent">Mini Web de verdad.</span></h2>
+    <p class="mw-sub">Esta es una Mini Web de velas de soja: dónde están hoy, el catálogo con precios y el botón de WhatsApp en cada producto. La tuya se ve igual de clara, pero con tus colores y tus productos.</p>
+    <div class="mw-hero-actions" style="margin-top:28px">
+      <!-- Reemplaza TU_LINK_EJEMPLO por el link de tu página de muestra -->
+      <a href="TU_LINK_EJEMPLO" target="_blank" rel="noopener" class="mw-btn mw-btn-primary">Ver el ejemplo en vivo</a>
+    </div>
+    <div class="mw-callout"><p><strong>Promoción de lanzamiento:</strong> los primeros 5 carritos de cada grupo tienen precio especial a cambio de poder mostrar su sitio como ejemplo. Pregunta si queda cupo.</p></div>
+  </div>
+  <div style="max-width:440px;margin:0 auto;width:100%">
+    <!-- CAPTURA REAL. Reemplazar por:
+         <img src="img/mw-ejemplo-velas.webp" alt="Mini Web de muestra de velas de soja vista en un celular" class="mw-img" loading="lazy"> -->
+    <div class="mw-ph">
+      <strong>Imagen por crear · mw-ejemplo-velas.webp (formato 4:5)</strong>
+      <span>Captura real de tu página de muestra de velas en versión celular, dentro de un marco de iPhone sobre fondo crema. Que se vea el inicio de la página, el bloque “Dónde estamos ahora” y el botón de WhatsApp. No hace falta inventarla: usa tu captura.</span>
+    </div>
+  </div>
 </div></div></section>
 
-<!-- OBJECIONES -->
-<section class="section"><div class="container">
-<p class="eyebrow">DUDAS FRECUENTES</p>
-<h2 class="section-title">Lo que me preguntan <span class="text-orange">antes de decir que sí.</span></h2>
-<div class="row g-4">
-<div class="col-md-6"><div class="card-dolor"><h3>“Ya tengo Instagram”</h3><p>Perfecto, y no lo reemplaza: lo complementa. Instagram muestra fotos, tu Mini Web dice dónde estás hoy y recibe pedidos. Además, tu Instagram queda enlazado ahí.</p></div></div>
-<div class="col-md-6"><div class="card-dolor"><h3>“¿Es caro?”</h3><p>El Estándar son $5.750 al mes en el año. Si una sola venta al mes llega por tu sitio, ya se pagó. Y puedes partir con el Básico de $49.000.</p></div></div>
-<div class="col-md-6"><div class="card-dolor"><h3>“No tengo tiempo”</h3><p>No tienes que hacer nada. Me mandas fotos por WhatsApp y yo hago todo. Y si quieres, yo actualizo tu ubicación cada vez que te muevas.</p></div></div>
-<div class="col-md-6"><div class="card-dolor"><h3>“No sé de tecnología”</h3><p>No necesitas saber. Tú me escribes “me cambié de mall” y yo lo cambio. Así de simple.</p></div></div>
+<!-- ============ 11. PRECIOS ============ -->
+<section class="mw-section mw-bg-white" id="precios"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">Elige tu Mini Web.<br><span class="mw-accent">Sin letra chica.</span></h2>
+    <p class="mw-sub">Pago único el primer año. Todos los planes incluyen sitio one page con tu marca, botón de WhatsApp y sección “Dónde estamos ahora”.</p>
+  </div>
+  <p class="mw-roi">Si una sola venta al mes llega por tu sitio, ya se pagó.</p>
+
+  <div class="mw-plans">
+    <!-- BÁSICO -->
+    <div class="mw-plan">
+      <h3>Básico</h3>
+      <p class="mw-plan-for">Para probar y empezar a que te encuentren.</p>
+      <div class="mw-plan-price">$49.000 <small>primer año</small></div>
+      <p class="mw-plan-month">≈ $4.083 al mes, si lo ves en el año.</p>
+      <ul class="mw-checks">
+        <li>Sitio one page con tu logo, colores y fotos</li>
+        <li>Botón de WhatsApp</li>
+        <li>Sección “Dónde estamos ahora”</li>
+        <li>Catálogo de <strong>8 productos</strong></li>
+        <li>Enlace a Instagram</li>
+        <li>Código QR listo para imprimir</li>
+        <li>Hosting el primer año con subdominio</li>
+        <li class="is-off">Dominio propio (no incluido)</li>
+        <li class="is-off">QR adhesivo impreso (no incluido)</li>
+      </ul>
+      <a href="#contacto" class="mw-btn mw-btn-outline mw-btn-block">Reservar con $24.500</a>
+      <p class="mw-plan-foot">El resto al entregar</p>
+    </div>
+    <!-- ESTÁNDAR -->
+    <div class="mw-plan is-featured">
+      <span class="mw-plan-badge">Más elegido</span>
+      <h3>Estándar</h3>
+      <p class="mw-plan-for">Para vender en serio, con tu propio nombre en internet.</p>
+      <div class="mw-plan-price">$69.000 <small>primer año</small></div>
+      <p class="mw-plan-month">≈ $5.750 al mes. Menos que una vela de las que vendes.</p>
+      <ul class="mw-checks">
+        <li>Sitio one page adaptado a tu marca</li>
+        <li>Botón de WhatsApp <strong>con mensaje prellenado</strong></li>
+        <li>Sección “Dónde estamos ahora”</li>
+        <li>Catálogo de <strong>12 productos</strong></li>
+        <li>Enlace a Instagram</li>
+        <li><strong>Dominio propio</strong> (.cl o .com) + hosting el primer año</li>
+        <li><strong>Código QR adhesivo impreso</strong> para tu carrito</li>
+      </ul>
+      <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-block">Reservar con $34.500</a>
+      <p class="mw-plan-foot">El resto al entregar</p>
+    </div>
+    <!-- FULL -->
+    <div class="mw-plan">
+      <h3>Full</h3>
+      <p class="mw-plan-for">Para que te encuentren también en Google, no solo en el mall.</p>
+      <div class="mw-plan-price">$89.000 <small>primer año</small></div>
+      <p class="mw-plan-month">≈ $7.417 al mes, con todo incluido.</p>
+      <ul class="mw-checks">
+        <li>Sitio one page adaptado a tu marca</li>
+        <li>Botón de WhatsApp con mensaje prellenado</li>
+        <li>Sección “Dónde estamos ahora”</li>
+        <li>Catálogo de <strong>16 productos</strong></li>
+        <li>Enlace a Instagram <strong>y mapa de Google Maps</strong></li>
+        <li><strong>Dominio propio</strong> + hosting el primer año</li>
+        <li><strong>Código QR adhesivo impreso</strong></li>
+        <li><strong>SEO para aparecer en Google</strong></li>
+      </ul>
+      <a href="#contacto" class="mw-btn mw-btn-outline mw-btn-block">Reservar con $44.500</a>
+      <p class="mw-plan-foot">El resto al entregar</p>
+    </div>
+  </div>
+
+  <div class="mw-panels">
+    <div class="mw-panel">
+      <h3>¿Y después del primer año?</h3>
+      <p class="mw-big">$35.000 <span style="font-size:1rem;font-weight:500;color:var(--tinta-suave)">al año</span></p>
+      <p>Incluye dominio, hosting y soporte básico. Si no quieres seguir, tu sitio queda en pausa y no pagas más.</p>
+      <p style="margin:0"><strong>¿Por qué otros ofrecen “dominio y hosting gratis”?</strong> Porque lo incluyen el primer año y cobran la renovación después. Aquí te lo digo de frente, desde el día uno.</p>
+    </div>
+    <div class="mw-panel">
+      <h3>Si quieres más, sin obligarte</h3>
+      <ul class="mw-checks">
+        <li><strong>Actualización de ubicación:</strong> $8.000 al mes. Me avisas “me cambié de mall” y yo lo actualizo.</li>
+        <li><strong>Agregar producto nuevo:</strong> $3.000 c/u, o pack de 8 por $16.000.</li>
+        <li><strong>Ficha en Google Business</strong> para aparecer en Google Maps: consultar precio.</li>
+        <li><strong>Fotos, tarjetas y QR impresos:</strong> a cotizar.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mw-compare-wrap">
+    <button class="mw-btn mw-btn-outline" type="button" data-bs-toggle="collapse" data-bs-target="#comparador" aria-expanded="false" aria-controls="comparador">Ver comparación completa de planes</button>
+    <div class="collapse" id="comparador">
+      <div class="mw-compare table-responsive"><table class="table table-borderless align-middle">
+        <thead><tr><th>Qué incluye</th><th>Básico $49.000</th><th>Estándar $69.000</th><th>Full $89.000</th></tr></thead>
+        <tbody>
+        <tr><td>Sitio one page con tu marca</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>WhatsApp con mensaje prellenado</td><td>Botón simple</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Sección “Dónde estamos ahora”</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Catálogo</td><td>8 productos</td><td>12 productos</td><td>16 productos</td></tr>
+        <tr><td>Instagram</td><td>✓</td><td>✓</td><td>✓ + Mapa</td></tr>
+        <tr><td>Dominio propio</td><td>Subdominio</td><td>✓</td><td>✓</td></tr>
+        <tr><td>QR adhesivo impreso</td><td>Solo digital</td><td>✓</td><td>✓</td></tr>
+        <tr><td>SEO para Google</td><td>—</td><td>—</td><td>✓</td></tr>
+        </tbody></table></div>
+    </div>
+    <p class="mw-fine">Precios en pesos chilenos (CLP). Incluyen dominio y hosting del primer año según plan. Renovación anual: $35.000.</p>
+  </div>
+</div></section>
+
+<!-- ============ 12. PREGUNTAS FRECUENTES ============ -->
+<section class="mw-section mw-bg-crema"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">Lo que me preguntan<br><span class="mw-accent">antes de decir que sí.</span></h2>
+  </div>
+  <div class="accordion mw-faq" id="faq">
+    <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">“Ya tengo Instagram”</button></h3>
+      <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Perfecto, y lo seguirás usando. Tu Mini Web no lo reemplaza: lo complementa. Instagram muestra tus fotos; tu Mini Web dice dónde estás hoy, muestra precios y recibe pedidos. Además, tu Instagram queda enlazado dentro.</div></div></div>
+    <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">“¿Es caro?”</button></h3>
+      <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">El Estándar son $5.750 al mes en el año. Si una sola venta al mes llega por tu sitio, ya se pagó. Y puedes partir con el Básico de $49.000.</div></div></div>
+    <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">“No tengo tiempo” / “No sé de tecnología”</button></h3>
+      <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">No tienes que hacer nada técnico. Me mandas fotos por WhatsApp y yo armo todo. Cuando te cambies de mall, me escribes “me cambié” y yo lo actualizo.</div></div></div>
+    <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">“¿Qué pasa si me cambio de mall?”</button></h3>
+      <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Nada: tu link sigue siendo el mismo. Solo cambia la sección “Dónde estamos ahora”. Me avisas y la actualizo ($8.000 al mes), o la actualizas tú si prefieres.</div></div></div>
+    <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5" aria-expanded="false" aria-controls="f5">“¿Y si no me gusta cómo queda?”</button></h3>
+      <div id="f5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Te muestro tu Mini Web antes de publicarla para que la apruebes. Ahí me dices qué cambiar y lo ajustamos antes de que salga al aire.</div></div></div>
+    <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f6" aria-expanded="false" aria-controls="f6">“¿Tengo que pagar todos los meses?”</button></h3>
+      <div id="f6" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">No. Pagas una vez el primer año. Después, la renovación anual es de $35.000 e incluye dominio, hosting y soporte básico. Si no quieres seguir, tu sitio queda en pausa y no pagas más.</div></div></div>
+  </div>
+</div></section>
+
+<!-- ============ 13. QUIÉN TE LO HACE ============ -->
+<section class="mw-section mw-bg-dark mw-about"><div class="container"><div class="mw-split">
+  <div class="mw-about-photo">
+    <!-- FOTO TUYA. Reemplazar por:
+         <img src="img/mw-christian.webp" alt="Christian Chacón, publicista y diseñador web" class="mw-img" loading="lazy"> -->
+    <div class="mw-ph mw-ph-dark">
+      <strong>Foto por poner · mw-christian.webp (formato 4:5)</strong>
+      <span>Tu retrato real, de medio cuerpo, sonriendo y mirando a cámara. Fondo neutro oscuro o de oficina, luz suave, ropa sin logos. Una cara visible genera confianza en quien no te conoce.</span>
+    </div>
+  </div>
+  <div>
+    <h2 class="mw-title">No es una agencia gigante.<br><span class="mw-accent">Soy yo, y te atiendo yo.</span></h2>
+    <p class="mw-strong" style="margin-top:20px">Soy Christian Chacón, publicista y diseñador web. Desde 1997 ayudo a empresas a verse bien y a vender.</p>
+    <p>Hice este sitio que estás leyendo y los sitios de mis clientes B2B. Para tu Mini Web uso la misma lógica, pero simple y barata: una plantilla en Bootstrap que adapto a tu marca en horas, no en semanas.</p>
+    <a href="christian-chacon.html" class="mw-btn mw-btn-outline" style="margin-top:8px">Conoce mi trayectoria</a>
+  </div>
 </div></div></section>
 
-<!-- SOBRE MI -->
-<section class="section section-dark"><div class="container"><div class="row align-items-center g-5">
-<div class="col-lg-5"><div class="about-photo">C<br><small>Christian Chacón Páez<br>Publicista · Diseñador Web · Consultor B2B</small></div></div>
-<div class="col-lg-7"><p class="eyebrow eyebrow-light">QUIÉN TE LO HACE</p><h2 class="section-title">No es una agencia gigante.<br><span class="text-orange">Soy yo, y te atiendo yo.</span></h2><p class="lead">Soy Christian Chacón, publicista y diseñador web. Desde 1997 ayudo a empresas a verse bien y a vender. Hice este sitio que estás leyendo y los sitios de mis clientes B2B.</p><p>Para tu Mini Web uso la misma lógica, pero simple y barata: una plantilla en Bootstrap que adapto a tu marca en horas, no en semanas.</p><a href="christian-chacon.html" class="btn btn-dark btn-pill mt-2">Conoce mi trayectoria</a></div>
-</div></div></section>
+<!-- ============ 14. CONTACTO ============ -->
+<section class="mw-section mw-bg-durazno" id="contacto"><div class="container">
+  <div class="mw-head">
+    <h2 class="mw-title">Tu carrito ya vende.<br><span class="mw-accent">Ahora que te encuentren.</span></h2>
+    <p class="mw-sub">Cuéntame qué vendes y cómo te escribo. Te respondo en menos de 24 horas con el siguiente paso.</p>
+  </div>
+  <div class="mw-contact-grid">
+    <div>
+      <ul class="mw-next">
+        <li>Te respondo en menos de 24 horas</li>
+        <li>Te envío el link para reservar tu sitio</li>
+        <li>Me mandas las fotos y yo hago el resto</li>
+      </ul>
+      <p class="mw-contact-lines"><strong>WhatsApp:</strong> +56 9 4783 9131<br><strong>Email:</strong> hola@chaconmarketing.cl<br><strong>Ubicación:</strong> Santiago de Chile · atención remota a todo Chile</p>
+    </div>
+    <div>
+      <form class="mw-form" id="miniWebForm">
+        <label for="nombre">Nombre *</label><input class="form-control" id="nombre" required placeholder="Tu nombre">
+        <label for="rubro">¿Qué vendes? *</label><input class="form-control" id="rubro" required placeholder="Ej: velas, ropa, tazones, plantas…">
+        <label for="telefono">WhatsApp *</label><input class="form-control" id="telefono" required placeholder="+56 9 1234 5678">
+        <details class="mw-more">
+          <summary>Agregar más datos (opcional)</summary>
+          <label for="instagram">Instagram</label><input class="form-control" id="instagram" placeholder="@tuemprendimiento">
+          <label for="plan">¿Qué plan te interesa?</label><select class="form-select" id="plan"><option value="Aún no sé, ayúdame a elegir">Aún no sé, ayúdame a elegir</option><option value="Estándar $69.000 — Más elegido">Estándar $69.000 — Más elegido</option><option value="Básico $49.000">Básico $49.000</option><option value="Full $89.000">Full $89.000</option></select>
+          <label for="ubicacion">¿Dónde estás esta semana?</label><input class="form-control" id="ubicacion" placeholder="Ej: Mall Plaza Vespucio, hasta el domingo">
+        </details>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="consentimiento" required><label class="form-check-label" for="consentimiento">Acepto que me contactes para responder a esta solicitud, conforme a la Ley N° 21.719.</label></div>
+        <button type="submit" class="mw-btn mw-btn-primary mw-btn-lg mw-btn-block" style="margin-top:24px">Quiero mi Mini Web</button>
+        <small>Tus datos se tratan conforme a la Ley N° 21.719.</small>
+      </form>
+    </div>
+  </div>
+  <div class="mw-wa-box">
+    <h3>¿Prefieres conversarlo?</h3>
+    <p>Escríbeme directo por WhatsApp y resolvemos tus dudas.</p>
+    <a href="https://wa.me/56947839131?text=Hola%20Christian%2C%20vi%20Tu%20Mini%20Web%20y%20quiero%20que%20mis%20clientes%20me%20encuentren%20siempre" target="_blank" rel="noopener" class="mw-btn mw-btn-wa mw-btn-lg">Escribir por WhatsApp</a>
+  </div>
+</div></section>
 
-<!-- CONTACTO / FORM - Igual que tu sitio: manda a Sheets + Calendar -->
-<section class="section section-orange" id="contacto"><div class="container"><div class="row g-5">
-<div class="col-lg-6"><p class="eyebrow eyebrow-white">EMPECEMOS</p><h2 class="section-title">¿Partimos con tu Mini Web?</h2><p class="lead">Déjame tus datos y qué vendes. Te respondo en menos de 24 horas con el siguiente paso y el link para reservar tu sitio.</p><p><strong>WhatsApp:</strong> +56 9 4783 9131<br><strong>Email:</strong> hola@chaconmarketing.cl<br><strong>Ubicación:</strong> Santiago de Chile · atención remota a todo Chile</p><p class="mt-4"><strong>Promoción de lanzamiento:</strong> los primeros 5 carritos de cada grupo tienen precio especial a cambio de poder mostrar su sitio como ejemplo. Pregunta si queda cupo.</p></div>
-<div class="col-lg-6"><form class="contact-form" id="miniWebForm">
-<label>Nombre *</label><input class="form-control" id="nombre" required placeholder="Tu nombre">
-<label>¿Qué vendes? *</label><input class="form-control" id="rubro" required placeholder="Ej: velas, ropa, tazones, plantas…">
-<label>WhatsApp *</label><input class="form-control" id="telefono" required placeholder="+56 9 1234 5678">
-<label>Instagram (si tienes)</label><input class="form-control" id="instagram" placeholder="@tuemprendimiento">
-<label>¿Qué plan te interesa? *</label><select class="form-select" id="plan" required><option value="Estándar $69.000 — Más elegido">Estándar $69.000 — Más elegido</option><option value="Básico $49.000">Básico $49.000</option><option value="Full $89.000">Full $89.000</option><option value="Aún no sé, ayúdame a elegir">Aún no sé, ayúdame a elegir</option></select>
-<label>¿Dónde estás esta semana?</label><input class="form-control" id="ubicacion" placeholder="Ej: Mall Plaza Vespucio, hasta el domingo">
-<div class="form-check mt-3"><input class="form-check-input" type="checkbox" id="consentimiento" required><label class="form-check-label" for="consentimiento">Acepto que me contactes para responder a esta solicitud, conforme a la Ley N° 21.719.</label></div>
-<button type="submit" class="btn btn-dark btn-pill w-100 mt-4 btn-lg">Quiero mi Mini Web</button>
-<small>Te respondo en menos de 24 horas. Tus datos se tratan conforme a la Ley N° 21.719.</small>
-</form></div>
-</div></div></section>
 </main>
 
 <!-- FOOTER - Igual que tu sitio -->
 <footer style="background:#000;color:#fff;padding:60px 0 30px"><div class="container"><div style="text-align:center;margin-bottom:40px"><a href="index.html" style="color:#fff;text-decoration:none;font-size:28px">CHACON<span style="font-weight:800">MARKETING</span></a></div>
-<div class="row g-5"><div class="col-md-4"><p>Transformando servicios excelentes en negocios visibles y creíbles.</p></div><div class="col-md-4"><h5 style="border-bottom:2px solid #FF6B00;display:inline-block;padding-bottom:8px">Servicios</h5><ul style="list-style:none;padding:0;line-height:2"><li><a href="index.html" style="color:#fff;text-decoration:none">Tu Mini Web</a></li><li><a href="servicios-marketing-b2b.html" style="color:#fff;text-decoration:none">Marketing B2B</a></li><li><a href="servicios-diseno-web.html" style="color:#fff;text-decoration:none">Diseño Web</a></li></ul></div><div class="col-md-4"><h5 style="border-bottom:2px solid #FF6B00;display:inline-block;padding-bottom:8px">Contacto</h5><p><small style="color:#ccc">WHATSAPP</small><br><a href="https://wa.me/56947839131" style="color:#fff;text-decoration:none">+56 9 4783 9131</a></p><p><small style="color:#ccc">EMAIL</small><br><a href="mailto:hola@chaconmarketing.cl" style="color:#fff;text-decoration:none">hola@chaconmarketing.cl</a></p></div></div>
+<div class="row g-4"><div class="col-md-4"><p>Transformando servicios excelentes en negocios visibles y creíbles.</p></div><div class="col-md-4"><h5 style="border-bottom:2px solid #FF6B00;display:inline-block;padding-bottom:8px">Servicios</h5><ul style="list-style:none;padding:0;line-height:2"><li><a href="index.html" style="color:#fff;text-decoration:none">Tu Mini Web</a></li><li><a href="servicios-marketing-b2b.html" style="color:#fff;text-decoration:none">Marketing B2B</a></li><li><a href="servicios-diseno-web.html" style="color:#fff;text-decoration:none">Diseño Web</a></li></ul></div><div class="col-md-4"><h5 style="border-bottom:2px solid #FF6B00;display:inline-block;padding-bottom:8px">Contacto</h5><p><small style="color:#ccc">WHATSAPP</small><br><a href="https://wa.me/56947839131" style="color:#fff;text-decoration:none">+56 9 4783 9131</a></p><p><small style="color:#ccc">EMAIL</small><br><a href="mailto:hola@chaconmarketing.cl" style="color:#fff;text-decoration:none">hola@chaconmarketing.cl</a></p></div></div>
 <div style="border-top:1px solid #333;margin-top:40px;padding-top:20px;text-align:center"><small style="color:#999">© 2026 Chacón Marketing · Santiago de Chile · Tus datos se tratan conforme a la Ley N° 21.719</small></div></div></footer>
 
-<a href="#contacto" class="btn btn-dark btn-pill btn-lg sticky-cta">Quiero mi Mini Web · Desde $49.000 →</a>
+<!-- Botón flotante: aparece al salir del hero y se esconde en el formulario -->
+<a href="#contacto" id="stickyCta" class="mw-btn mw-btn-primary mw-btn-lg mw-sticky">Quiero mi Mini Web · Desde $49.000</a>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
+// BOTÓN FLOTANTE
+(function(){
+  var sticky=document.getElementById('stickyCta'), hero=document.querySelector('.mw-hero'), cont=document.getElementById('contacto');
+  if(!sticky||!hero||!cont||!('IntersectionObserver' in window)) return;
+  var heroOut=false, contIn=false;
+  function update(){ sticky.classList.toggle('is-visible', heroOut && !contIn); }
+  new IntersectionObserver(function(e){ heroOut=!e[0].isIntersecting; update(); }).observe(hero);
+  new IntersectionObserver(function(e){ contIn=e[0].isIntersecting; update(); }).observe(cont);
+})();
+
 // FORMULARIO MINI WEB - Igual lógica que tu sitio: guarda en Sheets y abre Calendar.
 // PASO PARA EDITAR: reemplaza TU_URL_APPS_SCRIPT y TU_LINK_CALENDAR por los tuyos.
 document.getElementById('miniWebForm').addEventListener('submit', async function(e){
@@ -230,5 +478,5 @@ document.getElementById('miniWebForm').addEventListener('submit', async function
   }catch(err){ if(pestana) pestana.location.href='https://wa.me/56947839131?text=Hola%20Christian%2C%20quiero%20mi%20Mini%20Web'; }
 });
 </script>
-<!-- IMÁGENES: copia img-miniweb-*.webp a tu carpeta img/ y renómbralas como img-miniweb-celular.webp, etc. -->
-</body></html>
+</body>
+</html>
