@@ -443,3 +443,127 @@ html:has(body.mw-page){scroll-behavior:smooth}
 .mw-sticky.is-visible{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 @media(max-width:575px){.mw-sticky{padding:12px 20px;font-size:.95rem}}
 @media (prefers-reduced-motion:reduce){.mw-sticky{transition:none}}
+
+
+/* =====================================================================
+   HOME V5 · INDEX
+   Todas las clases nuevas empiezan con "cm-" (home Chacón Marketing).
+   Reutiliza los bloques "mw-" de Mini Web (fondos, títulos, botones, planes, formulario).
+   Cómo editar:
+   - Fondos de cada bloque: mw-bg-white / mw-bg-crema / mw-bg-durazno / mw-bg-dark / mw-bg-orange
+   - Aire entre bloques: .mw-section
+===================================================================== */
+
+/* ---------- Hero ---------- */
+.cm-hero-visual{position:relative;max-width:580px;margin:0 auto;width:100%}
+.cm-hero-visual:before{content:"";position:absolute;inset:6% -8% -4% 8%;border-radius:50%;background:radial-gradient(circle at 45% 42%,#fcd3bd 0%,#fde1d2 48%,rgba(253,225,210,0) 72%);z-index:0}
+.cm-hero-visual img{position:relative;z-index:1;display:block;width:100%;height:auto}
+.cm-btn-white{background:#fff;border-color:#fff;color:var(--naranja-osc)}
+.cm-btn-white:hover{background:var(--durazno);border-color:var(--durazno);color:var(--naranja-osc)}
+
+/* ---------- Industrias ---------- */
+.cm-industries{padding:clamp(48px,6vw,72px) 0 clamp(24px,3vw,40px);text-align:center}
+.cm-industries p{margin:0 0 18px;color:var(--tinta-suave);font-weight:600}
+.cm-industries .mw-pills{margin-bottom:0}
+.cm-industries .mw-pill{background:var(--crema)}
+
+/* ---------- Dolores ---------- */
+.cm-panel{background:#fff;border-radius:28px;padding:clamp(6px,1.5vw,12px) clamp(24px,4vw,40px);box-shadow:0 30px 60px -30px rgba(185,68,26,.4)}
+.cm-pain{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;padding:22px 0;border-top:1px solid var(--borde)}
+.cm-pain:first-child{border-top:0}
+.cm-pain h3{font-size:1.15rem;font-weight:800;margin:0 0 4px;line-height:1.25}
+.cm-pain p{margin:0;color:var(--tinta-suave)}
+.cm-left .mw-title{margin-top:0}
+
+/* ---------- Servicios (bento) ---------- */
+.cm-bento{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;max-width:1120px;margin:0 auto}
+@media(max-width:991px){.cm-bento{grid-template-columns:1fr}}
+.cm-svc{display:flex;flex-direction:column;align-items:flex-start;border-radius:28px;padding:clamp(28px,4vw,40px);background:#1c1c1c;border:1px solid #333}
+.cm-svc-main{grid-row:span 2;background:radial-gradient(520px 340px at 100% 0%,rgba(232,93,42,.38),rgba(232,93,42,0) 70%),#1c1c1c;padding:clamp(32px,5vw,56px)}
+.cm-svc-ley{background:#c94e1e;border-color:#c94e1e;box-shadow:0 40px 70px -34px rgba(232,93,42,.7)}
+.cm-svc h3{font-size:1.5rem;font-weight:800;margin:18px 0 10px;line-height:1.15}
+.cm-svc-main h3{font-size:clamp(1.8rem,3.2vw,2.5rem);letter-spacing:-.02em}
+.cm-svc p{color:#c9c4bd;margin:0 0 16px}
+.cm-svc-main p{font-size:1.1rem}
+.cm-svc .cm-result{border-left:4px solid var(--naranja);padding:2px 0 2px 16px;margin:8px 0 28px;color:#fff;font-weight:600}
+.cm-svc .mw-ico{background:rgba(232,93,42,.2)}
+.cm-svc .mw-btn{margin-top:auto}
+.cm-svc-ley p{color:#fff}
+.cm-svc-ley .cm-result{border-left-color:#fff}
+.cm-svc-ley .mw-ico{background:rgba(255,255,255,.22)}
+.cm-badge{display:inline-block;background:#fff;color:var(--naranja-osc);font-weight:700;font-size:.82rem;padding:6px 12px;border-radius:999px;margin-left:12px;vertical-align:middle}
+.cm-svc-top{display:flex;align-items:center;flex-wrap:wrap;gap:10px 0}
+
+/* ---------- Casos ---------- */
+.cm-cases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start;max-width:1120px;margin:0 auto}
+@media(max-width:991px){.cm-cases{grid-template-columns:1fr;max-width:560px}}
+.cm-case{--c:#51a9e4;display:flex;flex-direction:column;border-radius:28px;padding:32px 30px 30px}
+.cm-case.is-1{background:#e4f1fb;--c:#51a9e4}
+.cm-case.is-2{background:#fdebe2;--c:#e85d2a;margin-top:36px}
+.cm-case.is-3{background:#fbf4c2;--c:#e0c800}
+@media(max-width:991px){.cm-case.is-2{margin-top:0}}
+.cm-case-tag{align-self:flex-start;background:#fff;border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:600;margin-bottom:20px}
+.cm-case h3{font-size:1.9rem;font-weight:900;letter-spacing:-.02em;margin:0 0 10px;line-height:1.1}
+.cm-case p{color:var(--tinta-suave);margin:0}
+.cm-case .cm-case-result{margin-top:26px;padding-top:16px;border-top:3px solid var(--c);font-size:1.3rem;font-weight:900;line-height:1.2;color:var(--negro)}
+
+/* ---------- Testimonios ---------- */
+.cm-testis{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;max-width:1120px;margin:0 auto}
+@media(max-width:991px){.cm-testis{grid-template-columns:1fr}}
+.cm-testi-main{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;background:var(--negro);color:#fff;border-radius:28px;padding:clamp(32px,5vw,56px);box-shadow:0 40px 70px -34px rgba(17,17,17,.6);margin:0}
+.cm-testi-main:before{content:"\201C";display:block;height:56px;font-family:Georgia,"Times New Roman",serif;font-size:7rem;line-height:.8;font-weight:700;color:var(--naranja)}
+.cm-testi-main blockquote{margin:24px 0 36px;font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;font-weight:700;letter-spacing:-.01em}
+.cm-testi{background:#fff;border-radius:28px 28px 28px 8px;padding:30px;box-shadow:0 20px 40px -24px rgba(17,17,17,.3);margin:0}
+.cm-testi blockquote{margin:0 0 22px;font-size:1.05rem;line-height:1.55}
+.cm-who{display:flex;align-items:center;gap:14px;line-height:1.35}
+.cm-who small{display:block;color:var(--tinta-suave);font-size:.9rem}
+.cm-testi-main .cm-who small{color:#c9c4bd}
+.cm-avatar{flex:none;width:46px;height:46px;border-radius:50%;background:var(--naranja);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+
+/* ---------- Proceso ---------- */
+.cm-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;position:relative;max-width:1120px;margin:0 auto}
+.cm-steps:before{content:"";position:absolute;top:28px;left:12.5%;right:12.5%;border-top:2px dashed #e8c7b6}
+@media(max-width:991px){.cm-steps{grid-template-columns:repeat(2,1fr);gap:44px 32px}.cm-steps:before{display:none}}
+@media(max-width:575px){.cm-steps{grid-template-columns:1fr}}
+
+/* ---------- Sobre mí ---------- */
+.cm-flush{padding-bottom:0}
+.cm-about{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,88px);align-items:end}
+@media(max-width:991px){.cm-about{grid-template-columns:1fr}.cm-about-photo{order:2}}
+.cm-about-photo{width:100%;max-width:460px;margin:0 auto;border-radius:28px 28px 0 0;overflow:hidden;background:radial-gradient(380px 320px at 50% 30%,#5a3322 0%,#2a2a2a 72%)}
+.cm-about-photo img{display:block;width:100%;height:auto}
+.cm-about-copy{padding-bottom:clamp(56px,8vw,96px)}
+.cm-about-copy .mw-title{margin-bottom:18px}
+.cm-timeline{list-style:none;padding:0;margin:30px 0 34px}
+.cm-timeline li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:14px 0;border-top:1px solid #333}
+.cm-timeline li:last-child{border-bottom:1px solid #333}
+.cm-timeline time{color:#ffb59a;font-weight:700}
+.cm-timeline b{color:#fff}
+.cm-timeline span{display:block;color:#c9c4bd;font-size:.95rem}
+@media(max-width:575px){.cm-timeline li{grid-template-columns:1fr;gap:2px}}
+
+/* ---------- Oferta 21 días ---------- */
+.cm-olist{list-style:none;counter-reset:cm;padding:0;margin:0 0 20px;display:grid;gap:14px}
+.cm-olist li{counter-increment:cm;position:relative;padding-left:36px;line-height:1.4}
+.cm-olist li:before{content:counter(cm);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--naranja);color:#fff;font-size:.8rem;font-weight:800;line-height:24px;text-align:center}
+.cm-olist-note{margin:0;font-size:.95rem;color:var(--tinta-suave)}
+.cm-prices{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:0;flex:1}
+.cm-prices li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid #333;color:#c9c4bd;font-size:.95rem}
+.cm-prices li b{color:#fff;white-space:nowrap}
+.cm-subhead{text-align:center;font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.02em;margin:clamp(56px,7vw,88px) 0 0}
+.cm-panels .mw-panel{background:#fff;box-shadow:0 20px 40px -26px rgba(17,17,17,.3)}
+.cm-panels .mw-panel .mw-big{display:block;margin:0 0 12px}
+.cm-panels .mw-panel .mw-big small{font-size:1rem;font-weight:600;color:var(--tinta-suave);letter-spacing:0}
+
+/* ---------- Contacto ---------- */
+.cm-contact-lines{margin-top:8px;color:#c9c4bd;font-size:.95rem}
+.cm-contact-lines a{color:#ffb59a}
+
+/* Etiquetas dentro del servicio principal */
+.cm-tags{list-style:none;padding:0;margin:4px 0 28px;display:flex;flex-wrap:wrap;gap:10px}
+.cm-tags li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:8px 16px;font-size:.95rem;font-weight:600}
+
+/* Ajustes finos */
+.mw-form{color:var(--negro)}
+.mw-bg-durazno .mw-tag{background:#fff}
+.mw-plan.is-featured .mw-plan-price{font-size:clamp(2.2rem,3vw,2.7rem)}
