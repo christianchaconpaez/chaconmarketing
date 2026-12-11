@@ -42,14 +42,14 @@
     rel="stylesheet">
 </head>
 
-<body>
+<body class="mw-page">
 
   <!-- HEADER / MENU - Para cambiar el menu, edita solo los <a> de abajo -->
   <header class="header sticky-top">
     <nav class="navbar navbar-expand-lg">
       <div class="container">
         <a class="navbar-brand logo" href="index.html">CHACÓN <span>MARKETING</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span
             class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="menu">
           <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
@@ -68,305 +68,502 @@
   </header>
 
   <main>
-    <!-- HERO - Para cambiar el titular, edita el <h1> -->
-    <section class="hero">
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="mw-hero">
       <div class="container">
-        <div class="m-0 p-0"><p class="eyebrow">Consultoría Marketing B2B</p>
-            <h1>Tu web debe generar consultas.<br><span>No solo existir.</span></h1></div>
-        <div class="row">
-          <div class="col-lg-6">
-            
-            <p class="lead my-4">Ayudo a empresas B2B en Chile a ordenar su propuesta comercial, posicionarse en
-              Google
-              y en las IAs, y convertir su sitio web en una fuente constante de clientes que sí valen la pena.</p>
-            <div class="d-flex flex-wrap gap-3">
-              <a href="#contacto" class="btn btn-dark btn-pill btn-lg">Agenda tu diagnóstico</a>
-              <a href="#casos" class="btn btn-outline-dark btn-pill btn-lg">Ver casos reales</a>
+        <div class="mw-split">
+          <div>
+            <span class="mw-tag">Consultoría de marketing B2B</span>
+            <h1>Tu web debe generar consultas.<span class="mw-accent">No solo existir.</span></h1>
+            <p class="mw-hero-lead">Ayudo a empresas B2B en Chile a ordenar su propuesta comercial, posicionarse en
+              Google y en las IAs, y convertir su sitio web en una fuente constante de clientes que sí valen la pena.
+            </p>
+            <div class="mw-hero-actions">
+              <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Agenda tu diagnóstico</a>
+              <a href="#casos" class="mw-link">Ver casos reales</a>
             </div>
-          </div>
-
-          <div class="col-lg-6 p-0 m-0">
-            <img class="img-fluid p-0 m-0" src="img/laptop-embudo-de-marketing.webp" alt="">
-          </div>
-
-        </div>
-
-
-
-
-
-      </div>
-    </section>
-
-    <!-- INDUSTRIAS: cada <span> es una industria -->
-    <!-- Parteaguas oscuro -->
-    <section class="bg-dark py-5">
-      <div class="container d-flex flex-wrap gap-2 justify-content-center">
-        <span class="pill-orange">Minería e Industria</span><span class="pill-orange">Energía</span><span
-          class="pill-orange">Ingeniería</span><span class="pill-orange">Tecnología TI</span><span
-          class="pill-orange">Transporte y
-          Logística</span><span class="pill-orange">Salud y Servicios</span>
-      </div>
-    </section>
-
-
-
-    <!-- DOLORES: cada .card-dolor es un dolor. Duplica el bloque para agregar otro -->
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">¿Te pasa esto?</p>
-        <h2 class="section-title">Tu empresa es excelente,<br>pero el mercado <span class="text-orange">no lo ve.</span></h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
-              <h3>Tu web existe, pero nadie te escribe</h3>
-              <p>Tienes visitas, pero casi nadie te deja una consulta.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
-              <h3>Tus clientes no entienden qué haces</h3>
-              <p>Tu oferta técnica suena igual que la de tu competencia.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
-              <h3>Dependes solo del boca a boca</h3>
-              <p>No puedes prever el próximo trimestre.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
-              <h3>Tu imagen no refleja tu calidad</h3>
-              <p>Haces un trabajo excelente, pero tu marca se ve improvisada.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
-              <h3>Inviertes y no sabes el retorno</h3>
-              <p>Pagas web o Google Ads y no sabes que te devuelven.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor card-dolor-dark">
-              <h3>Yo lo ordeno contigo</h3>
-              <p>Diagnóstico, propuesta y ejecución. Sin humo.</p><a href="#contacto"
-                class="btn btn-light btn-pill mt-2">Empezar</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICIOS: 3 servicios -->
-    <section id="servicios" class="section section-dark">
-      <div class="container">
-        <p class="eyebrow eyebrow-light">Qué hago</p>
-        <h2 class="section-title text-white">Tres servicios.<br>Un solo objetivo: <span class="text-orange">más
-            consultas.</span></h2>
-        <div class="row g-4">
-          <div class="col-lg-4">
-            <article class="service-card">
-              <span class="number">01</span>
-              <h3>Posicionamiento y Propuesta Comercial B2B</h3>
-              <p>Ordeno que vendes, para quien y por qué elegirte. Incluye SEO + GEO, Google Ads y LinkedIn.</p>
-              <p class="result"><strong>Resultado:</strong> el cliente entiende en segundos por qué elegirte.</p>
-              <a href="servicios-diseno-web.html" class="btn btn-dark btn-pill">Ver servicio</a>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card">
-              <span class="number">02</span>
-              <h3>Diseño Web B2B que genera consultas</h3>
-              <p>Landing, Sitio Corporativo o Catálogo en WordPress. Autoadministrable, rápido y con SEO + GEO desde el
-                inicio.</p>
-              <p class="result"><strong>Resultado:</strong> una web que te contactan, no solo te visitan.</p>
-              <a href="servicios-marketing-b2b.html" class="btn btn-dark btn-pill">Ver servicio</a>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card">
-              <span class="badge-alert">Vigencia 1 diciembre 2026</span><span class="number">03</span>
-              <h3 id="ley">Adecuación Web Ley 21.719</h3>
-              <p>Consentimiento, cookies, formularios y canal ARCOP+. Con apoyo legal aliado + implementación técnica
-                mía.</p>
-              <p class="result"><strong>Resultado:</strong> tu sitio conforme a la ley y con más confianza.</p>
-              <a href="servicios-ley-21719-proteccion-datos.html" class="btn btn-dark btn-pill">Ver servicio</a>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CASOS REALES-->
-    <section id="casos" class="section">
-      <div class="container">
-        <p class="eyebrow">Casos reales</p>
-        <h2 class="section-title">Marketing aplicado<br>en <span class="text-orange">empresas B2B.</span></h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="case-card bg-celeste"><span class="tag">Transporte</span>
-              <h3>Cikbus</h3>
-              <p>Dirección de marketing y programa de fidelización Muévete con Cikbus.</p>
-              <p class="big-result mb-0 pb-0">Fidelización + Web + SEO</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="case-card bg-orange"><span class="tag">Monitoreo hídrico</span>
-              <h3>Hidrosistemas</h3>
-              <p>Lanzamiento de la marca Soluciones Zeus para minería y energía, rediseño web y SEO On-Page.</p>
-              <p class="big-result mb-0 pb-0">Marca + Web + SEO</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="case-card bg-amarillo"><span class="tag">Ingeniería minera</span>
-              <h3>Emgesa</h3>
-              <p>Rediseño web con contenidos SEO + GEO para posicionar un nicho de alto ticket: flushing y truck shop
-                para minería.</p>
-              <p class="big-result mb-0 pb-0">B2B high ticket</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TESTIMONIOS -->
-    <section class="section section-light">
-      <div class="container">
-        <p class="eyebrow">Testimonios</p>
-        <h2 class="section-title">La confianza de quienes<br>han <span class="text-orange">trabajado conmigo.</span>
-        </h2>
-        <div class="row g-4">
-          <div class="col-lg-4">
-            <blockquote class="testi">
-              <p>El trabajo de marketing que Christian realizo con nosotros fue siempre notable. Su dedicación se
-                tradujo en resultados de alta calidad.</p>
-              <footer><strong>Vinko Cikutovic Madariaga</strong><br>Gerente General, Cikbus Elite</footer>
-            </blockquote>
-          </div>
-          <div class="col-lg-4">
-            <blockquote class="testi">
-              <p>Recomiendo ampliamente a Christian como un publicista excepcional. Sus estrategias han sido clave para
-                fortalecer nuestra marca.</p>
-              <footer><strong>Juan Carlos Espinoza</strong><br>Gerente General, Hidrosistemas Chile</footer>
-            </blockquote>
-          </div>
-          <div class="col-lg-4">
-            <blockquote class="testi">
-              <p>Excelente profesional muy detallista y creativo. Su gran activo es la calidad de sus trabajos y el
-                compromiso que coloca en todo.</p>
-              <footer><strong>Eduardo Peña M.</strong><br>Director Creativo, Agencia Bireal</footer>
-            </blockquote>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMO TRABAJAMOS -->
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">Cómo trabajo</p>
-        <h2 class="section-title">Un proceso claro y <br><span class="text-orange">sin fricciones.</span></h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>01</span>
-              <h3>Diagnóstico</h3>
-              <p>Reviso tu oferta, tu cliente ideal, tu web y tu posicionamiento.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>02</span>
-              <h3>Propuesta</h3>
-              <p>Plan a tu medida, con entregables, plazos y precio transparente.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>03</span>
-              <h3>Implementación</h3>
-              <p>Ejecuto estrategia, contenidos, campañas y web con rigor técnico.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>04</span>
-              <h3>Medición</h3>
-              <p>Reporte de consultas, tráfico y posicionamiento para optimizar.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOBRE MI -->
-    <section id="trayectoria" class="section section-dark mb-0 pb-0">
-      <div class="container ">
-        <div class="row align-items-center g-5 ">
-          <div class="col-lg-5 ">
-            <div class="about-photo"><img class="pb-0 mb-0" width="700px" src="img/christian-chacon-camisa-blanca-short.webp" alt=""></div>
-          </div>
-          <div class="col-lg-7">
-            <p class="eyebrow eyebrow">Soy Christian Chacón Paez</p>
-            <h2 class="section-title text-white">Publicista, diseñador<br>y consultor B2B.</h2>
-            <p class="text-white-50 lead">Desde 1997 combino diseño, marketing y web para que empresas B2B se posicionen y
-              vendan. Soy un profesional que atiende, diagnostica e implementa.</p>
-            <ul class="timeline">
-              <li><strong>Cikbus</strong> - Marketing Manager, 2014-2024</li>
-              <li><strong>Hidrosistemas Chile</strong> - Consultor de Marketing, 2019–presente</li>
-              <li><strong>Agencia Bireal</strong> - Diseñador Web Freelance, 2020-2024</li>
-              <li><strong>Casagráfica </strong> - Marketing y Ventas, 2007-2013</li>
-              <li><strong>Johnson's</strong> - Diseño Gráfico, 1997-2006</li>
+            <ul class="mw-ticks">
+              <li>Diagnóstico sin costo</li>
+              <li>Respuesta en 24 a 48 h hábiles</li>
+              <li>Sin compromiso</li>
             </ul>
-            <a href="christian-chacon.html" class="btn btn-light btn-pill mb-4">Conoce mi trayectoria</a>
+          </div>
+          <div class="cm-hero-visual">
+            <img src="img/laptop-embudo-de-marketing.webp"
+              alt="Laptop con un embudo de marketing que convierte visitas en consultas de clientes B2B">
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ============ 2. FRANJA DE DATOS ============ -->
+    <section class="mw-stats">
+      <div class="container">
+        <div class="mw-stats-box">
+          <div class="mw-stat"><b>+25 años</b><span>combinando diseño, marketing y web</span></div>
+          <div class="mw-stat"><b>20 min</b><span>de diagnóstico sin costo ni compromiso</span></div>
+          <div class="mw-stat"><b>21 días</b><span>para tener tu sitio B2B publicado</span></div>
+          <div class="mw-stat"><b>3 cupos</b><span>al mes, para cuidar cada proyecto</span></div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ============ 3. INDUSTRIAS ============ -->
+    <section class="cm-industries mw-bg-white">
+      <div class="container">
+        <p>Trabajo con empresas de</p>
+        <div class="mw-pills">
+          <span class="mw-pill">Minería e Industria</span>
+          <span class="mw-pill">Energía</span>
+          <span class="mw-pill">Ingeniería</span>
+          <span class="mw-pill">Tecnología TI</span>
+          <span class="mw-pill">Transporte y Logística</span>
+          <span class="mw-pill">Salud y Servicios</span>
+        </div>
+      </div>
+    </section>
 
-    <!-- CONTACTO -->
+    <!-- ============ 4. DOLORES ============ -->
+    <section class="mw-section mw-bg-durazno" id="problema">
+      <div class="container">
+        <div class="mw-split">
+          <div class="cm-left">
+            <span class="mw-tag">¿Te pasa esto?</span>
+            <h2 class="mw-title">Tu empresa es excelente, pero el mercado <span class="mw-accent">no lo ve.</span></h2>
+            <p class="mw-lead-left">Yo lo ordeno contigo: diagnóstico, propuesta y ejecución. Sin humo.</p>
+            <div class="mw-hero-actions" style="margin-top:28px">
+              <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Empezar</a>
+            </div>
+          </div>
+          <div class="cm-panel">
+            <div class="cm-pain">
+              <span class="mw-ico" aria-hidden="true">📭</span>
+              <div>
+                <h3>Tu web existe, pero nadie te escribe</h3>
+                <p>Tienes visitas, pero casi nadie te deja una consulta.</p>
+              </div>
+            </div>
+            <div class="cm-pain">
+              <span class="mw-ico" aria-hidden="true">🤷</span>
+              <div>
+                <h3>Tus clientes no entienden qué haces</h3>
+                <p>Tu oferta técnica suena igual que la de tu competencia.</p>
+              </div>
+            </div>
+            <div class="cm-pain">
+              <span class="mw-ico" aria-hidden="true">🗣️</span>
+              <div>
+                <h3>Dependes solo del boca a boca</h3>
+                <p>No puedes prever el próximo trimestre.</p>
+              </div>
+            </div>
+            <div class="cm-pain">
+              <span class="mw-ico" aria-hidden="true">🎨</span>
+              <div>
+                <h3>Tu imagen no refleja tu calidad</h3>
+                <p>Haces un trabajo excelente, pero tu marca se ve improvisada.</p>
+              </div>
+            </div>
+            <div class="cm-pain">
+              <span class="mw-ico" aria-hidden="true">💸</span>
+              <div>
+                <h3>Inviertes y no sabes el retorno</h3>
+                <p>Pagas web o Google Ads y no sabes qué te devuelven.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. SERVICIOS ============ -->
+    <section class="mw-section mw-bg-dark" id="servicios">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Qué hago</span>
+          <h2 class="mw-title">Tres servicios. Un solo objetivo: <span class="mw-accent">más consultas.</span></h2>
+        </div>
+        <div class="cm-bento">
+          <article class="cm-svc cm-svc-main">
+            <span class="mw-ico" aria-hidden="true">🎯</span>
+            <h3>Posicionamiento y Propuesta Comercial B2B</h3>
+            <p>Ordeno qué vendes, para quién y por qué elegirte. Incluye SEO + GEO, Google Ads y LinkedIn.</p>
+            <ul class="cm-tags">
+              <li>Propuesta de valor</li>
+              <li>SEO + GEO</li>
+              <li>Google Ads</li>
+              <li>LinkedIn</li>
+            </ul>
+            <p class="cm-result">Resultado: el cliente entiende en segundos por qué elegirte.</p>
+            <a href="servicios-marketing-b2b.html" class="mw-btn mw-btn-primary">Ver servicio</a>
+          </article>
+
+          <article class="cm-svc">
+            <span class="mw-ico" aria-hidden="true">💻</span>
+            <h3>Diseño Web B2B que genera consultas</h3>
+            <p>Landing, Sitio Corporativo o Catálogo en WordPress. Autoadministrable, rápido y con SEO + GEO desde el
+              inicio.</p>
+            <p class="cm-result">Resultado: una web que te contactan, no solo te visitan.</p>
+            <a href="servicios-diseno-web.html" class="mw-btn mw-btn-outline">Ver servicio</a>
+          </article>
+
+          <article class="cm-svc cm-svc-ley">
+            <div class="cm-svc-top">
+              <span class="mw-ico" aria-hidden="true">🛡️</span>
+              <span class="cm-badge">Vigente desde el 1 dic 2026</span>
+            </div>
+            <h3 id="ley">Adecuación Web Ley 21.719</h3>
+            <p>Consentimiento, cookies, formularios y canal ARCOP+. Con apoyo legal aliado + implementación técnica
+              mía.</p>
+            <p class="cm-result">Resultado: tu sitio conforme a la ley y con más confianza.</p>
+            <a href="servicios-ley-21719-proteccion-datos.html" class="mw-btn cm-btn-white">Ver servicio</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CASOS ============ -->
+    <section class="mw-section mw-bg-white" id="casos">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Casos reales</span>
+          <h2 class="mw-title">Marketing aplicado en <span class="mw-accent">empresas B2B.</span></h2>
+        </div>
+        <div class="cm-cases">
+          <article class="cm-case is-1">
+            <span class="cm-case-tag">Transporte</span>
+            <h3>Cikbus</h3>
+            <p>Dirección de marketing y programa de fidelización Muévete con Cikbus.</p>
+            <p class="cm-case-result">Fidelización + Web + SEO</p>
+          </article>
+          <article class="cm-case is-2">
+            <span class="cm-case-tag">Monitoreo hídrico</span>
+            <h3>Hidrosistemas</h3>
+            <p>Lanzamiento de la marca Soluciones Zeus para minería y energía, rediseño web y SEO On-Page.</p>
+            <p class="cm-case-result">Marca + Web + SEO</p>
+          </article>
+          <article class="cm-case is-3">
+            <span class="cm-case-tag">Ingeniería minera</span>
+            <h3>Emgesa</h3>
+            <p>Rediseño web con contenidos SEO + GEO para posicionar un nicho de alto ticket: flushing y truck shop
+              para minería.</p>
+            <p class="cm-case-result">B2B high ticket</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. TESTIMONIOS ============ -->
+    <section class="mw-section mw-bg-crema">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Testimonios</span>
+          <h2 class="mw-title">La confianza de quienes han <span class="mw-accent">trabajado conmigo.</span></h2>
+        </div>
+        <div class="cm-testis">
+          <figure class="cm-testi-main">
+            <blockquote>Recomiendo ampliamente a Christian como un publicista excepcional. Sus estrategias han sido
+              clave para fortalecer nuestra marca.</blockquote>
+            <figcaption class="cm-who">
+              <span class="cm-avatar" aria-hidden="true">JE</span>
+              <span><strong>Juan Carlos Espinoza</strong><small>Gerente General, Hidrosistemas Chile</small></span>
+            </figcaption>
+          </figure>
+          <figure class="cm-testi">
+            <blockquote>El trabajo de marketing que Christian realizó con nosotros fue siempre notable. Su dedicación
+              se tradujo en resultados de alta calidad.</blockquote>
+            <figcaption class="cm-who">
+              <span class="cm-avatar" aria-hidden="true">VC</span>
+              <span><strong>Vinko Cikutovic Madariaga</strong><small>Gerente General, Cikbus Elite</small></span>
+            </figcaption>
+          </figure>
+          <figure class="cm-testi">
+            <blockquote>Excelente profesional muy detallista y creativo. Su gran activo es la calidad de sus trabajos y
+              el compromiso que coloca en todo.</blockquote>
+            <figcaption class="cm-who">
+              <span class="cm-avatar" aria-hidden="true">EP</span>
+              <span><strong>Eduardo Peña M.</strong><small>Director Creativo, Agencia Bireal</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. PROCESO ============ -->
+    <section class="mw-section mw-bg-white" id="proceso">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Cómo trabajo</span>
+          <h2 class="mw-title">Un proceso claro y <span class="mw-accent">sin fricciones.</span></h2>
+        </div>
+        <div class="cm-steps">
+          <div class="mw-step">
+            <div class="mw-step-n">1</div>
+            <h3>Diagnóstico</h3>
+            <p>Reviso tu oferta, tu cliente ideal, tu web y tu posicionamiento.</p>
+          </div>
+          <div class="mw-step">
+            <div class="mw-step-n">2</div>
+            <h3>Propuesta</h3>
+            <p>Plan a tu medida, con entregables, plazos y precio transparente.</p>
+          </div>
+          <div class="mw-step">
+            <div class="mw-step-n">3</div>
+            <h3>Implementación</h3>
+            <p>Ejecuto estrategia, contenidos, campañas y web con rigor técnico.</p>
+          </div>
+          <div class="mw-step">
+            <div class="mw-step-n">4</div>
+            <h3>Medición</h3>
+            <p>Reporte de consultas, tráfico y posicionamiento para optimizar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. FRANJA NARANJA ============ -->
+    <section class="mw-band mw-bg-orange">
+      <div class="container">
+        <p>Tu web trabaja todos los días. Haz que cada visita pueda convertirse en una consulta.</p>
+        <a href="#contacto" class="mw-btn cm-btn-white mw-btn-lg" style="margin-top:32px">Agenda tu diagnóstico</a>
+      </div>
+    </section>
+
+    <!-- ============ 10. SOBRE MÍ ============ -->
+    <section id="trayectoria" class="mw-section mw-bg-dark cm-flush">
+      <div class="container">
+        <div class="row d-flex pb-5">
+          <div class="col-md-5">
+            <img src="img/christian-chacon-camisa-blanca-con-fondo.webp" alt="Christian Chacón, publicista y diseñador web" class="mw-img" loading="lazy">
+          </div>
+          <div class="cm-about-copy col-md-7 ">
+            <span class="mw-tag">Soy Christian Chacón Páez</span>
+            <h2 class="mw-title">Publicista, diseñador y <span class="mw-accent">consultor B2B.</span></h2>
+            <p class="mw-sub">Desde 1997 combino diseño, marketing y web para que empresas B2B se posicionen y vendan.
+              Soy un profesional que atiende, diagnostica e implementa.</p>
+            <ul class="cm-timeline">
+              <li><time>2014 – 2025</time><div><b>Cikbus</b> | Marketing Manager</div></li>
+              <li><time>2019 – 2026</time><div><b>Hidrosistemas Chile</b> | Consultor de Marketing</div></li>
+              <li><time>2020 – 2024</time><div><b>Agencia Bireal</b> | Diseñador Web Freelance</div></li>
+              <li><time>2007 – 2013</time><div><b>Casagráfica</b> | Marketing y Ventas</span></li>
+              <li><time>1997 – 2006</time><div><b>Johnson's</b> | Diseño Gráfico</div></li>
+            </ul>
+            <a href="christian-chacon.html" class="mw-btn mw-btn-outline">Conoce mi trayectoria</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. OFERTA 21 DÍAS ============ 
+    <section class="mw-section mw-bg-crema" id="oferta">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Oferta de entrada · Diseño Web B2B</span>
+          <h2 class="mw-title">Tu sitio web B2B listo en 21 días. <span class="mw-accent">Tú solo apruebas.</span></h2>
+          <p class="mw-sub">Para gerentes y dueños de empresas B2B en Santiago que no tienen tiempo para dirigir cada
+            píxel. Tú haces 3 cosas: una entrevista de 45 minutos, aprobar el prototipo y aprobar el sitio. Yo escribo,
+            diseño, programo y publico.</p>
+        </div>
+
+        <div class="mw-plans">
+          <article class="mw-plan">
+            <h3>Qué incluye</h3>
+            <p class="mw-plan-for">Lo que recibes al final.</p>
+            <ul class="mw-checks">
+              <li>Hasta 5–6 páginas en WordPress</li>
+              <li>Prototipo en Figma aprobado antes de programar</li>
+              <li>Textos redactados, SEO base y GEO (FAQs + datos estructurados)</li>
+              <li>Formulario calificador, banner de consentimiento y política de privacidad</li>
+              <li>Google Analytics, Search Console y 1 hora de capacitación</li>
+              <li>2 rondas de revisión y 30 días de soporte</li>
+            </ul>
+          </article>
+
+          <article class="mw-plan">
+            <h3>Cómo trabajamos</h3>
+            <p class="mw-plan-for">Tres pasos, un solo interlocutor.</p>
+            <ol class="cm-olist">
+              <li><strong>Entrevista (45 min):</strong> tu oferta, tu cliente y tu diferenciación.</li>
+              <li><strong>Prototipo:</strong> lo apruebas antes de programar.</li>
+              <li><strong>Sitio:</strong> lo apruebas y lo publicamos.</li>
+            </ol>
+            <p class="cm-olist-note"><strong>Condiciones claras:</strong> 50% de anticipo, 2 rondas de cambios, un solo
+              interlocutor. Si demoras tus insumos, el plazo se suspende.</p>
+          </article>
+
+          <article class="mw-plan is-featured">
+            <span class="mw-plan-badge">Solo 3 cupos al mes</span>
+            <h3>Inversión</h3>
+            <p class="mw-plan-for">Según el tipo de sitio.</p>
+            <div class="mw-plan-price">Desde USD 1.200<small>+ IVA · Sitio corporativo B2B</small></div>
+            <ul class="cm-prices" style="margin-top:24px">
+              <li><span>Landing de captación</span><b>USD 500–800</b></li>
+              <li><span>Sitio + catálogo + SEO/GEO</span><b>desde USD 2.500</b></li>
+            </ul>
+            <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-block">Solicitar mi revisión</a>
+          </article>
+        </div>
+
+        <h3 class="cm-subhead">Después de tu sitio: cuidado y crecimiento</h3>
+        <div class="mw-panels cm-panels">
+          <div class="mw-panel">
+            <h3>Web Care</h3>
+            <span class="mw-big">USD 60–120 <small>/ mes</small></span>
+            <p>Hosting, respaldos, actualizaciones, seguridad, velocidad, 2 horas de cambios al mes y reporte mensual
+              de consultas.</p>
+          </div>
+          <div class="mw-panel">
+            <h3>Web Crecimiento</h3>
+            <span class="mw-big">USD 250–500 <small>/ mes</small></span>
+            <p>Todo Web Care + contenidos SEO/GEO mensuales y optimización continua.</p>
+          </div>
+        </div>
+        <p class="mw-fine">Primer mes gratis o 2 meses de descuento si pagas el año completo. El plan se incluye en la
+          propuesta inicial.</p>
+      </div>
+    </section>
+-->
     
-<!-- FORMULARIO CALIFICADOR | Oferta Web B2B 21 dias -->
+    <!-- CONTACTO -->
+    <section id="contacto" class="section bg-orange">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <p class="eyebrow-white">Hablemos de tu proyecto</p>
+            <h2 class="section-title">Revisamos tu presencia digital sin costo?</h2>
+            <p class="lead">Conversación de 20 minutos, sin compromiso. Analizamos que esta frenando tus consultas y
+              definimos los primeros pasos.</p>
+            <p><strong>WhatsApp:</strong> +56 9 4783
+              9131<br><strong>Santiago de Chile</strong>  - atención remota a todo el país</p>
+          </div>
+          <div class="col-lg-6">
 
-<!-- OFERTA | Sitio Web B2B listo en 21 dias -->
-<section class="section" style="background:#FFF4EC"><div class="container">
-<p class="eyebrow">Oferta de entrada · Diseño Web B2B</p>
-<h2 class="section-title">Tu sitio web B2B listo en 21 días. Tú solo apruebas.</h2>
-<p class="lead">Para gerentes y dueños de empresas B2B en Santiago que no tienen tiempo para dirigir cada pixel. Tú haces 3 cosas: una entrevista de 45 minutos, aprobar el prototipo y aprobar el sitio. Yo escribo, diseño, programo y publico.</p>
-<div class="row g-4 mt-2">
-<div class="col-lg-4"><article class="service-card"><h3>Qué incluye</h3><ul><li>Hasta 5–6 páginas en WordPress</li><li>Prototipo en Figma aprobado antes de programar</li><li>Textos redactados, SEO base y GEO (FAQs + datos estructurados)</li><li>Formulario calificador, banner de consentimiento y política de privacidad</li><li>Google Analytics, Search Console y 1 hora de capacitación</li><li>2 rondas de revisión y 30 días de soporte</li></ul></article></div>
-<div class="col-lg-4"><article class="service-card"><h3>Cómo trabajamos</h3><ol><li><strong>Entrevista (45 min):</strong> tu oferta, tu cliente y tu diferenciación.</li><li><strong>Prototipo:</strong> lo apruebas antes de programar.</li><li><strong>Sitio:</strong> lo apruebas y lo publicamos.</li></ol><p><strong>Condiciones claras:</strong> 50% de anticipo, 2 rondas de cambios, un solo interlocutor. Si demoras tus insumos, el plazo se suspende.</p></article></div>
-<div class="col-lg-4"><article class="service-card" style="background:#111;color:#fff"><h3 style="color:#fff">Inversión</h3><p style="font-size:32px;font-weight:800">Desde USD 1.200 + IVA</p><p>Sitio corporativo B2B. Landing de captación: USD 500–800. Sitio + catálogo + SEO/GEO: desde USD 2.500.</p><p><strong>3 cupos al mes.</strong></p><a href="#contacto" class="btn btn-light btn-pill">Solicitar mi revisión</a></article></div>
-</div>
-<h3 class="mt-5">Después de tu sitio: cuidado y crecimiento</h3>
-<div class="row g-4"><div class="col-md-6"><article class="service-card"><h4>Web Care · USD 60–120 / mes</h4><p>Hosting, respaldos, actualizaciones, seguridad, velocidad, 2 horas de cambios al mes y reporte mensual de consultas.</p></article></div>
-<div class="col-md-6"><article class="service-card"><h4>Web Crecimiento · USD 250–500 / mes</h4><p>Todo Web Care + contenidos SEO/GEO mensuales y optimización continua.</p></article></div></div>
-<p class="mt-3"><small>Primer mes gratis o 2 meses de descuento si pagas el año completo. El plan se incluye en la propuesta inicial.</small></p>
-</div></section>
-<section id="contacto" class="section" style="background:#111;color:#fff">
-<div class="container"><div class="row g-5"><div class="col-lg-6">
-<p class="eyebrow-white">Hablemos de tu proyecto</p>
-<h2 class="section-title">¿Revisamos tu web sin costo?</h2>
-<p class="lead">Revisión de 20 minutos, sin compromiso. Analizamos qué está frenando tus consultas y definimos si tu proyecto califica para la oferta Sitio Web B2B listo en 21 días.</p>
-<p><strong>Solo 3 cupos al mes.</strong> Si tu proyecto no califica, te lo digo en esa misma llamada y te sugiero el siguiente paso.</p>
-<ul><li>Respuesta en 24 a 48 horas hábiles.</li><li>Sin compromiso y sin presión de venta.</li><li>Tus datos se tratan conforme a la Ley N° 21.719.</li></ul>
-</div><div class="col-lg-6"><form action="mailto:hola@chaconmarketing.cl" method="post" enctype="text/plain" style="background:#fff;color:#111;border-radius:16px;padding:28px">
-<label>Nombre y cargo *</label><input type="text" name="nombre-cargo" class="form-control" placeholder="Ej: Gerente General" required>
-<label class="mt-2">Empresa *</label><input type="text" name="empresa" class="form-control" placeholder="Nombre de tu empresa" required>
-<label class="mt-2">Web actual</label><input type="url" name="web-actual" class="form-control" placeholder="https://tuempresa.cl">
-<label class="mt-2">Correo corporativo *</label><input type="email" name="correo" class="form-control" placeholder="tu@empresa.cl" required>
-<label class="mt-2">Teléfono / WhatsApp *</label><input type="tel" name="telefono" class="form-control" placeholder="+56 9 4783 9131" required>
-<label class="mt-2">Tamaño del equipo *</label><select name="tamano-equipo" class="form-control" required><option value="">Selecciona</option><option>1 a 9 personas</option><option>10 a 49 personas</option><option>50 o más personas</option></select>
-<label class="mt-2">Plazo deseado *</label><select name="plazo" class="form-control" required><option value="">Selecciona</option><option>Lo antes posible (21 días)</option><option>En 1 a 2 meses</option><option>Solo estoy explorando</option></select>
-<label class="mt-2">Presupuesto para tu sitio web *</label><select name="presupuesto" class="form-control" required><option value="">Selecciona</option><option>Menos de USD 1.000</option><option>USD 1.000 a 2.500</option><option>Más de USD 2.500</option></select>
-<label class="mt-2">¿Qué necesita tu web hoy?</label><textarea name="mensaje" class="form-control" rows="3" placeholder="Cuéntame en 2 líneas qué debe lograr tu sitio."></textarea>
-<div class="form-check mt-3"><input class="form-check-input" type="checkbox" id="consentimiento" required><label class="form-check-label" for="consentimiento">Acepto que me contacten por este proyecto. No acepto recibir promociones salvo que lo solicite.</label></div>
-<button type="submit" class="btn btn-dark btn-pill w-100 mt-3">Solicitar mi revisión de 20 minutos</button>
-<p class="mt-2"><small>O escríbeme directo: <a href="mailto:hola@chaconmarketing.cl">hola@chaconmarketing.cl</a> · WhatsApp <a href="https://wa.me/56947839131">+56 9 4783 9131</a></small></p>
-</form></div></div></div></section>
+            <!-- Formulario -->
+            <form class="contact-form" id="form-contacto" action="javascript:void(0);" method="post"
+              onsubmit="return false;">
+              <label>Nombre *</label>
+              <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Tu nombre" required>
 
+              <label>Apellido *</label>
+              <input type="text" id="apellido" name="apellido" class="form-control" placeholder="Tu apellido" required>
+
+              <label>Teléfono *</label>
+              <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="+56 9 1234 5678"
+                required>
+
+              <label>Correo *</label>
+              <input type="email" id="correo" name="correo" class="form-control" placeholder="tu@empresa.cl" required>
+
+              <label>Web</label>
+              <input type="text" id="web" name="web" class="form-control" placeholder="tuempresa.cl" inputmode="url"
+                autocomplete="url">
+
+              <label>Qué te frena hoy?</label>
+              <select id="servicio" name="servicio" class="form-select">
+                <option>Mi web no genera consultas</option>
+                <option>Nadie entiende que hacemos</option>
+                <option>Dependemos del boca a boca</option>
+                <option>Necesito adecuar mi web a la Ley 21.719</option>
+                <option>Quiero cotizar una web nueva</option>
+              </select>
+
+              <style>
+                /* Checkbox más oscuro para que se vea sobre el fondo naranja */
+                #consentimiento {
+                  width: 20px;
+                  height: 20px;
+                  accent-color: #333333;
+                  border: 2px solid #333333;
+                  background-color: #ffffff;
+                  cursor: pointer;
+                }
+
+                #consentimiento:checked {
+                  background-color: #333333;
+                  border-color: #333333;
+                }
+              </style>
+
+              <div class="form-check mt-3">
+                <input class="form-check-input" type="checkbox" id="consentimiento" name="consentimiento">
+                <label class="form-check-label" for="consentimiento">
+                  Acepto que me contactes para responder a esta solicitud y enviarme información relacionada, conforme a
+                  la Ley N° 21.719.
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-dark btn-pill btn-lg w-100 mt-3">Solicitar mi diagnóstico</button>
+              <small>Te respondo en menos de 24 horas. Tus datos se tratan conforme a la Ley N° 21.719.</small>
+            </form>
+
+            <script>
+              document.getElementById("form-contacto").addEventListener("submit", async function (e) {
+                e.preventDefault();
+
+                // Detecta sola la página de donde viene la consulta
+                let pagina = window.location.pathname.split("/").pop();
+                if (!pagina) pagina = "index.html";
+
+                // Normaliza la web: si escribe chaconmarketing.cl, lo guarda como https://chaconmarketing.cl
+                let webValor = document.getElementById("web").value.trim();
+                if (webValor && !webValor.startsWith("http://") && !webValor.startsWith("https://")) {
+                  webValor = "https://" + webValor;
+                }
+
+                const datos = {
+                  nombre: document.getElementById("nombre").value.trim(),
+                  apellido: document.getElementById("apellido").value.trim(),
+                  telefono: document.getElementById("telefono").value.trim(),
+                  correo: document.getElementById("correo").value.trim(),
+                  web: webValor,
+                  servicio: document.getElementById("servicio").value,
+                  consentimiento: document.getElementById("consentimiento").checked ? "SÍ" : "NO",
+                  pagina: pagina
+                };
+
+                // Abrimos la pestaña al tiro, para que el navegador no la bloquee como popup
+                const pestanaCalendar = window.open("", "_blank");
+
+                try {
+                  // Se manda como formulario, que es lo que Apps Script lee mejor
+                  const formData = new URLSearchParams(datos);
+
+                  await fetch("https://script.google.com/macros/s/AKfycbwbhfEsL_R0wwYCIZD4l_mK0yb6z35tBL6QyH4bwdxMfsKtwuoIfczwz5lQcQSQLPLgmw/exec", {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                    body: formData.toString()
+                  });
+
+                  // Ya se guardó en Sheets, mandamos Calendar a la pestaña nueva
+                  if (pestanaCalendar) {
+                    pestanaCalendar.location.href = "https://calendar.app.google/Gyuwu4YgdzC3TCHa6";
+                  } else {
+                    window.location.href = "https://calendar.app.google/Gyuwu4YgdzC3TCHa6";
+                  }
+
+                  // Dejamos el formulario limpio y con mensaje en tu página
+                  e.target.reset();
+                  alert("¡Listo! Te abrimos Calendar en otra pestaña para que reserves tu hora.");
+
+                } catch (error) {
+                  if (pestanaCalendar) {
+                    pestanaCalendar.location.href = "https://calendar.app.google/Gyuwu4YgdzC3TCHa6";
+                  } else {
+                    window.location.href = "https://calendar.app.google/Gyuwu4YgdzC3TCHa6";
+                  }
+                }
+
+              });
+            </script>
+
+          </div>
+        </div>
+      </div>
+    </section>
 
   </main>
-
   <!-- FOOTER -->
   <footer style="background-color: #000000; color: #ffffff; padding: 60px 0 30px 0;">
     <div class="container">
@@ -416,12 +613,14 @@
             <a href="https://wa.me/56947839131" target="_blank"
               style="color: #ffffff; text-decoration: none; font-size: 14px;">+56 9 4783 9131</a>
           </p>
-          <p style="margin: 0; line-height: 1.6;">
-            <small style="color: #cccccc; letter-spacing: 1px;">EMAIL</small><br>
-            <a href="mailto:hola@chaconmarketing.cl"
-              style="color: #ffffff; text-decoration: none; word-break: break-all; font-size: 14px;">hola@chaconmarketing.cl</a>
-          </p>
+          <!--
+        <p style="margin: 0; line-height: 1.6;">
+          <small style="color: #cccccc; letter-spacing: 1px;">EMAIL</small><br>
+          <a href="mailto:hola@chaconmarketing.cl" style="color: #ffffff; text-decoration: none; word-break: break-all; font-size: 14px;">hola@chaconmarketing.cl</a>
+        </p>
+        -->
         </div>
+
 
         <!-- Redes -->
         <div class="col-md-3">
@@ -443,7 +642,21 @@
     </div>
   </footer>
 
+  <!-- Botón flotante: aparece al salir del hero y se esconde en el formulario -->
+  <a href="#contacto" id="stickyCta" class="mw-btn mw-btn-primary mw-btn-lg mw-sticky">Agenda tu diagnóstico gratis</a>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // BOTÓN FLOTANTE
+    (function () {
+      var sticky = document.getElementById('stickyCta'), hero = document.querySelector('.mw-hero'), cont = document.getElementById('contacto');
+      if (!sticky || !hero || !cont || !('IntersectionObserver' in window)) return;
+      var heroOut = false, contIn = false;
+      function update() { sticky.classList.toggle('is-visible', heroOut && !contIn); }
+      new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; update(); }).observe(hero);
+      new IntersectionObserver(function (e) { contIn = e[0].isIntersecting; update(); }).observe(cont);
+    })();
+  </script>
 </body>
 
 </html>
