@@ -567,3 +567,58 @@ html:has(body.mw-page){scroll-behavior:smooth}
 .mw-form{color:var(--negro)}
 .mw-bg-durazno .mw-tag{background:#fff}
 .mw-plan.is-featured .mw-plan-price{font-size:clamp(2.2rem,3vw,2.7rem)}
+
+
+/* =====================================================================
+   PÁGINA SERVICIOS DE MARKETING B2B · prefijo cm- (continuación)
+===================================================================== */
+
+/* Hero: tarjeta de recorrido del cliente */
+.cm-flow{position:relative;max-width:480px;margin:0 auto;width:100%}
+.cm-flow:before{content:"";position:absolute;inset:-6% -8% -8% 6%;border-radius:50%;background:radial-gradient(circle at 50% 45%,#fcd3bd 0%,#fde1d2 48%,rgba(253,225,210,0) 72%);z-index:0}
+.cm-flow-card{position:relative;z-index:1;background:#fff;border-radius:28px;padding:clamp(22px,3vw,32px);box-shadow:0 40px 70px -34px rgba(185,68,26,.5)}
+.cm-flow-title{font-size:.9rem;font-weight:700;color:var(--tinta-suave);margin:0 0 6px}
+.cm-flow-row{position:relative;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center;padding:14px 0}
+.cm-flow-row:not(:last-of-type):after{content:"";position:absolute;left:23px;top:62px;bottom:-14px;border-left:2px dashed #e8c7b6}
+.cm-flow-row p{margin:0;font-weight:600;line-height:1.35}
+.cm-flow-row .mw-ico{margin:0}
+.cm-flow-done{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin:-18px 0 0 auto;transform:translateX(12px);background:var(--naranja);color:#fff;font-weight:800;font-size:.95rem;padding:10px 18px;border-radius:999px;box-shadow:0 18px 30px -14px rgba(185,68,26,.7)}
+.cm-flow-end{display:flex;justify-content:flex-end;position:relative;z-index:2}
+
+/* Dolores en dos columnas */
+.cm-pains2{display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(32px,5vw,64px);max-width:1040px;margin:0 auto;background:#fff;border-radius:28px;padding:clamp(8px,2vw,20px) clamp(24px,4vw,48px);box-shadow:0 30px 60px -30px rgba(185,68,26,.4)}
+@media(max-width:767px){.cm-pains2{grid-template-columns:1fr}}
+.cm-pains2 .cm-pain{border-top:1px solid var(--borde)}
+.cm-pains2 .cm-pain:nth-child(-n+2){border-top:0}
+@media(max-width:767px){.cm-pains2 .cm-pain:nth-child(2){border-top:1px solid var(--borde)}}
+.cm-cta-bar{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;max-width:1040px;margin:28px auto 0;background:var(--negro);color:#fff;border-radius:28px;padding:clamp(24px,3.5vw,36px) clamp(24px,4vw,48px)}
+.cm-cta-bar p{margin:0;font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.cm-cta-bar p span{color:var(--naranja)}
+
+/* Servicios: 5 tarjetas con tamaños distintos */
+.cm-bento12{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;max-width:1120px;margin:0 auto}
+.cm-bento12>.cm-svc:nth-child(1){grid-column:span 7}
+.cm-bento12>.cm-svc:nth-child(2){grid-column:span 5}
+.cm-bento12>.cm-svc:nth-child(n+3){grid-column:span 4}
+@media(max-width:991px){.cm-bento12>.cm-svc:nth-child(n){grid-column:span 12}}
+.cm-svc-problem{color:#ffb59a!important;font-weight:600;margin:0 0 18px!important}
+.cm-svc-problem b{color:#fff}
+.cm-svc .mw-checks{color:#e7e2db;margin:0 0 26px;flex:0 0 auto}
+.cm-bento12 .cm-svc .cm-result{margin:auto 0 0}
+.cm-bento12>.cm-svc-main{grid-row:auto}
+.cm-bento12>.cm-svc:nth-child(2){background:radial-gradient(420px 260px at 0% 100%,rgba(232,93,42,.28),rgba(232,93,42,0) 70%),#1c1c1c}
+.cm-svc-note{max-width:1120px;margin:24px auto 0;display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;border:1px dashed #4a4a4a;border-radius:28px;padding:clamp(24px,3.5vw,36px) clamp(24px,4vw,48px)}
+.cm-svc-note h3{font-size:1.4rem;font-weight:800;margin:0 0 8px}
+.cm-svc-note p{margin:0;color:#c9c4bd;max-width:720px}
+
+/* Proceso sobre crema */
+.mw-bg-crema .cm-steps .mw-step-n{box-shadow:0 0 0 8px var(--crema)}
+.cm-step-card{text-align:center}
+
+/* FAQ en tarjeta */
+.cm-faqbox{max-width:860px;margin:0 auto;background:var(--crema);border-radius:28px;padding:clamp(8px,2vw,16px) clamp(20px,4vw,40px)}
+.cm-faqbox .mw-faq{max-width:none}
+.cm-faqbox .accordion-item:last-child{border-bottom:0}
+
+/* Evita barra horizontal en móvil (gutters g-5 del bloque de contacto/footer) */
+body.mw-page{overflow-x:clip}
