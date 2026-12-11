@@ -622,3 +622,92 @@ html:has(body.mw-page){scroll-behavior:smooth}
 
 /* Evita barra horizontal en móvil (gutters g-5 del bloque de contacto/footer) */
 body.mw-page{overflow-x:clip}
+
+
+/* =====================================================================
+   PÁGINA SERVICIOS DE DISEÑO WEB · prefijo cm- (continuación)
+===================================================================== */
+
+/* Hero: maqueta de sitio en una ventana de navegador */
+.cm-browser{position:relative;max-width:540px;margin:0 auto;width:100%}
+.cm-browser:before{content:"";position:absolute;inset:-8% -8% -8% 6%;border-radius:50%;background:radial-gradient(circle at 50% 45%,#fcd3bd 0%,#fde1d2 48%,rgba(253,225,210,0) 72%);z-index:0}
+.cm-win{position:relative;z-index:1;background:#fff;border:1px solid var(--borde);border-radius:22px;overflow:hidden;box-shadow:0 40px 70px -34px rgba(185,68,26,.5)}
+.cm-win-bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:var(--gris-claro);border-bottom:1px solid var(--borde)}
+.cm-win-bar i{width:10px;height:10px;border-radius:50%;background:#d8d2c9;display:block}
+.cm-win-bar span{margin-left:10px;flex:1;background:#fff;border-radius:999px;padding:3px 14px;font-size:.78rem;color:var(--tinta-suave)}
+.cm-win-body{padding:22px}
+.cm-m-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.cm-m-nav b{display:block;width:74px;height:10px;border-radius:6px;background:var(--negro)}
+.cm-m-nav span{display:flex;gap:10px}
+.cm-m-nav span i{display:block;width:30px;height:6px;border-radius:4px;background:#d8d2c9}
+.cm-m-hero{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:center}
+.cm-m-hero .l{display:block;border-radius:6px;background:var(--negro);height:14px;margin-bottom:9px}
+.cm-m-hero .l.s{background:var(--naranja);width:60%}
+.cm-m-hero .g{display:block;height:7px;border-radius:5px;background:#e3ddd4;margin-bottom:7px}
+.cm-m-hero .btn-m{display:block;width:96px;height:26px;border-radius:999px;background:var(--naranja);margin-top:16px}
+.cm-m-pic{aspect-ratio:1/1;border-radius:18px;background:radial-gradient(circle at 30% 30%,#fcd3bd,#f5a98a);position:relative}
+.cm-m-pic:after{content:"";position:absolute;inset:26% 22%;border-radius:12px;background:rgba(255,255,255,.75)}
+.cm-m-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.cm-m-cards div{border-radius:14px;background:var(--crema);border:1px solid var(--borde);padding:12px}
+.cm-m-cards div:before{content:"";display:block;width:22px;height:22px;border-radius:50%;background:var(--durazno);margin-bottom:10px}
+.cm-m-cards div i{display:block;height:6px;border-radius:4px;background:#e3ddd4;margin-bottom:6px}
+.cm-m-cards div i:last-child{width:60%;margin-bottom:0}
+.cm-float{position:absolute;z-index:2;background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;font-size:.9rem;box-shadow:0 18px 36px -16px rgba(17,17,17,.45);white-space:nowrap}
+.cm-float.a{top:-14px;right:-10px}
+.cm-float.b{left:-18px;bottom:96px;background:var(--naranja);color:#fff}
+.cm-float.c{right:18px;bottom:-16px}
+@media(max-width:575px){.cm-float.a{right:6px}.cm-float.b{left:6px}.cm-float.c{right:8px}}
+
+/* Frases que escucho (dolores) */
+.cm-says{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1120px;margin:0 auto}
+@media(max-width:991px){.cm-says{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:575px){.cm-says{grid-template-columns:1fr}}
+.cm-say{background:#fff;border-radius:28px 28px 28px 6px;padding:28px 28px 26px;box-shadow:0 24px 44px -30px rgba(185,68,26,.45)}
+@media(min-width:992px){.cm-say:nth-child(3n+2){margin-top:28px}}
+.cm-say .mw-ico{margin-bottom:16px}
+.cm-say h3{font-size:1.3rem;font-weight:800;line-height:1.25;margin:0 0 8px;letter-spacing:-.01em}
+.cm-say p{margin:0;color:var(--tinta-suave)}
+
+/* Base incluida */
+.cm-base{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,80px);align-items:center;max-width:1120px;margin:0 auto}
+@media(max-width:991px){.cm-base{grid-template-columns:1fr}}
+.cm-base-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:575px){.cm-base-grid{grid-template-columns:1fr}}
+.cm-base-grid .cm-svc h3{margin-top:16px}
+.cm-base-grid .cm-svc p{margin:0}
+.cm-base-grid .cm-svc:nth-child(1){background:radial-gradient(360px 220px at 100% 0%,rgba(232,93,42,.34),rgba(232,93,42,0) 70%),#1c1c1c}
+.cm-base-grid .cm-svc:nth-child(4){background:#c94e1e;border-color:#c94e1e}
+.cm-base-grid .cm-svc:nth-child(4) p{color:#fff}
+.cm-base-grid .cm-svc:nth-child(4) .mw-ico{background:rgba(255,255,255,.22)}
+
+/* Formatos */
+.cm-formats .mw-plan h3{font-size:1.7rem}
+.cm-formats .mw-plan-for{min-height:0;font-weight:600;color:var(--negro);margin-bottom:10px}
+.cm-formats .mw-plan.is-featured .mw-plan-for{color:#fff}
+.cm-formats .mw-plan>p:not(.mw-plan-for){color:var(--tinta-suave);margin:0 0 20px}
+.cm-formats .mw-plan.is-featured>p:not(.mw-plan-for){color:#c9c4bd}
+.cm-formats .mw-plan .mw-btn{align-self:flex-start}
+
+/* Portafolio
+   OJO: la imagen de fondo va en el style="background-image:url('img/portfolio/...')" de cada tarjeta (en el HTML),
+   porque una url() dentro de este CSS se resolvería respecto a /css/ y no encontraría las fotos. */
+.cm-works{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;max-width:1120px;margin:0 auto}
+.cm-work{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;grid-column:span 4;min-height:340px;border-radius:28px;padding:28px;color:#fff;text-decoration:none;background-color:#2a2a2a;background-size:cover;background-position:center;transition:transform .25s,box-shadow .25s}
+.cm-work:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(17,17,17,.12) 20%,rgba(17,17,17,.9) 100%)}
+.cm-work:hover{color:#fff;transform:translateY(-4px);box-shadow:0 30px 50px -28px rgba(17,17,17,.7)}
+.cm-work:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+.cm-work:nth-child(1){grid-column:span 7;min-height:440px}
+.cm-work:nth-child(2){grid-column:span 5;min-height:440px}
+.cm-work:nth-child(6){grid-column:span 5}
+.cm-work:nth-child(7){grid-column:span 7}
+@media(max-width:991px){.cm-work,.cm-work:nth-child(n){grid-column:span 6;min-height:320px}.cm-work:nth-child(7){grid-column:span 12}}
+@media(max-width:575px){.cm-work,.cm-work:nth-child(n){grid-column:span 12}}
+.cm-work-tag{align-self:flex-start;margin-bottom:auto;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:600}
+.cm-work h3{font-size:1.6rem;font-weight:900;letter-spacing:-.02em;margin:24px 0 6px;color:#fff}
+.cm-work:nth-child(-n+2) h3{font-size:2rem}
+.cm-work p{margin:0;color:#e7e2db}
+.cm-work-go{margin-top:14px;font-weight:700;color:#ffb59a}
+.cm-work:hover .cm-work-go{text-decoration:underline}
+
+/* FAQ sobre crema */
+.mw-bg-crema .cm-faqbox{background:#fff}
