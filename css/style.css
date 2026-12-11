@@ -768,3 +768,40 @@ body.mw-page{overflow-x:clip}
 /* Testimonios: 1 destacado + 3 */
 .cm-testis.is-4 .cm-testi-main{grid-row:span 3}
 .cm-persona h1 .mw-accent{font-size:.6em;line-height:1.12;letter-spacing:-.02em;margin-top:12px}
+
+
+/* =====================================================================
+   PÁGINA LEY 21.719 · prefijo cm- (continuación)
+===================================================================== */
+.cm-datebox{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid #f0c9b3;border-radius:22px;padding:18px 24px;margin:0 0 28px;max-width:560px;box-shadow:0 24px 44px -30px rgba(185,68,26,.5)}
+.cm-datebox .mw-ico{flex:none}
+.cm-datebox strong{display:block;font-size:1.25rem;font-weight:800;line-height:1.2}
+.cm-datebox span.n{display:block;color:var(--tinta-suave);font-size:.92rem;margin-top:4px}
+.cm-flow.is-list .cm-flow-row:not(:last-of-type):after{display:none}
+.cm-flow.is-list .cm-flow-row{padding:12px 0;border-top:1px solid var(--borde)}
+.cm-flow.is-list .cm-flow-row:first-of-type{border-top:0}
+
+.cm-legal{display:flex;align-items:flex-start;gap:20px;max-width:1120px;margin:0 auto 24px;border:1px dashed #4a4a4a;border-radius:28px;padding:clamp(22px,3.5vw,32px) clamp(24px,4vw,44px)}
+.cm-legal .mw-ico{flex:none;background:rgba(232,93,42,.2)}
+.cm-legal h3{font-size:1.25rem;font-weight:800;margin:0 0 6px}
+.cm-legal p{margin:0;color:#c9c4bd}
+.cm-mods{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1120px;margin:0 auto}
+@media(max-width:767px){.cm-mods{grid-template-columns:1fr}}
+.cm-mods>.cm-svc-main{grid-row:auto}
+.cm-mods .cm-svc h3{margin-top:4px}
+.cm-mods .cm-tl-date{margin-bottom:10px}
+.cm-subhead-w{text-align:center;color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.02em;margin:clamp(48px,7vw,80px) 0 28px}
+.cm-sanc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1120px;margin:0 auto}
+@media(max-width:767px){.cm-sanc{grid-template-columns:1fr}}
+.cm-sanc>div{border-radius:28px;padding:28px;color:var(--negro)}
+.cm-sanc .s1{background:#fbf4c2}
+.cm-sanc .s2{background:#f9c9ae}
+.cm-sanc .s3{background:#c94e1e;color:#fff}
+.cm-sanc .lvl{display:inline-block;background:rgba(255,255,255,.7);border-radius:999px;padding:4px 14px;font-weight:700;font-size:.85rem;margin-bottom:14px}
+.cm-sanc .s3 .lvl{background:rgba(255,255,255,.22);color:#fff}
+.cm-sanc b{display:block;font-size:clamp(1.9rem,3vw,2.5rem);font-weight:900;letter-spacing:-.03em;line-height:1;margin-bottom:12px}
+.cm-sanc p{margin:0;line-height:1.5}
+.cm-hero-ley h1{font-size:clamp(2.3rem,5vw,3.8rem)}
+.cm-hero-ley h1 .mw-accent{font-size:.74em;line-height:1.1;letter-spacing:-.02em;margin-top:10px}
+.cm-mods .cm-svc h3,.cm-mods .cm-svc-main h3{font-size:1.5rem;letter-spacing:normal;margin:4px 0 16px}
+.cm-mods .cm-svc,.cm-mods .cm-svc-main{padding:clamp(28px,4vw,40px)}
