@@ -711,3 +711,60 @@ body.mw-page{overflow-x:clip}
 
 /* FAQ sobre crema */
 .mw-bg-crema .cm-faqbox{background:#fff}
+
+
+/* =====================================================================
+   PÁGINA CHRISTIAN CHACÓN · prefijo cm- (continuación)
+   Las fotos de las tarjetas del portafolio van en el style="background-image:url('img/...')" del HTML.
+===================================================================== */
+
+/* Hero con retrato */
+.cm-persona{padding-bottom:0}
+.cm-persona .mw-split{align-items:end}
+.cm-persona-copy{padding-bottom:clamp(40px,6vw,88px)}
+.cm-persona h1{font-size:clamp(2.4rem,5vw,4.2rem)}
+.cm-persona-photo{position:relative;max-width:520px;width:100%;margin:0 auto;align-self:end}
+.cm-persona-photo:before{content:"";position:absolute;left:4%;right:-6%;bottom:0;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle at 50% 42%,#fcd3bd 0%,#fde1d2 58%,rgba(253,225,210,0) 72%);z-index:0}
+.cm-persona-photo img{position:relative;z-index:1;display:block;width:100%;height:auto}
+.cm-persona-chips{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.cm-persona-chips li{background:#fff;border:1px solid var(--borde);border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:600}
+.cm-strip{background:var(--negro);color:#fff}
+.cm-strip .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 32px;padding-top:28px;padding-bottom:28px}
+.cm-strip p{margin:0;font-size:1.1rem;font-weight:600}
+
+/* Acerca de mí */
+.cm-about2{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center;max-width:1120px;margin:0 auto}
+@media(max-width:991px){.cm-about2{grid-template-columns:1fr}}
+.cm-pillars{display:grid;gap:16px}
+.cm-pillar{display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:center;background:#fff;border-radius:24px;padding:22px 26px;box-shadow:0 24px 44px -30px rgba(185,68,26,.45)}
+@media(min-width:992px){.cm-pillar:nth-child(2){margin-left:36px}}
+.cm-pillar h3{font-size:1.25rem;font-weight:800;margin:0 0 4px}
+.cm-pillar p{margin:0;color:var(--tinta-suave)}
+.cm-edu-title{text-align:center;font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.02em;margin:clamp(48px,7vw,80px) 0 28px}
+.cm-edu{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1120px;margin:0 auto}
+@media(max-width:767px){.cm-edu{grid-template-columns:1fr}}
+.cm-edu>div{background:#fff;border-radius:24px;padding:26px;border-top:4px solid var(--naranja);box-shadow:0 24px 44px -30px rgba(185,68,26,.45)}
+.cm-edu b{display:block;font-size:2.2rem;font-weight:900;letter-spacing:-.03em;color:var(--naranja);line-height:1;margin-bottom:10px}
+.cm-edu strong{display:block;line-height:1.3;margin-bottom:4px}
+.cm-edu span{color:var(--tinta-suave);font-size:.95rem}
+
+/* Trayectoria (línea de tiempo) */
+.cm-tl{position:relative;max-width:980px;margin:0 auto;border-left:2px dashed #4a4a4a}
+.cm-tl-item{position:relative;padding:0 0 28px clamp(24px,4vw,44px)}
+.cm-tl-item:last-child{padding-bottom:0}
+.cm-tl-item:before{content:"";position:absolute;left:-9px;top:34px;width:16px;height:16px;border-radius:50%;background:var(--naranja);box-shadow:0 0 0 6px var(--negro)}
+.cm-tl-card{background:#1c1c1c;border:1px solid #333;border-radius:28px;padding:clamp(24px,3.5vw,36px)}
+.cm-tl-date{display:inline-block;background:rgba(232,93,42,.2);color:#ffb59a;font-weight:700;font-size:.88rem;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.cm-tl-card h3{font-size:1.4rem;font-weight:800;line-height:1.25;margin:0 0 4px}
+.cm-tl-card .co{display:block;color:#ffb59a;font-weight:600;margin-bottom:12px}
+.cm-tl-card p{margin:0;color:#c9c4bd}
+.cm-tl-card p+p{margin-top:12px}
+.cm-tl-feat{display:grid;grid-template-columns:1fr auto;gap:24px 40px;align-items:center;background:radial-gradient(520px 300px at 100% 0%,rgba(232,93,42,.42),rgba(232,93,42,0) 70%),#1c1c1c}
+@media(max-width:767px){.cm-tl-feat{grid-template-columns:1fr}}
+.cm-tl-stat{text-align:center;background:var(--naranja);color:#fff;border-radius:24px;padding:22px 30px}
+.cm-tl-stat b{display:block;font-size:3.4rem;font-weight:900;letter-spacing:-.03em;line-height:1}
+.cm-tl-stat span{display:block;margin-top:6px;font-weight:600;font-size:.95rem;max-width:150px}
+
+/* Testimonios: 1 destacado + 3 */
+.cm-testis.is-4 .cm-testi-main{grid-row:span 3}
+.cm-persona h1 .mw-accent{font-size:.6em;line-height:1.12;letter-spacing:-.02em;margin-top:12px}
