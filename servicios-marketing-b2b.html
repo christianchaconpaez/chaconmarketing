@@ -56,7 +56,7 @@
     rel="stylesheet">
 </head>
 
-<body>
+<body class="mw-page">
   <header class="header sticky-top">
     <nav class="navbar navbar-expand-lg">
       <div class="container">
@@ -79,243 +79,311 @@
   </header>
   <main>
 
-    <!--Hero Section-->
-    <section class="hero">
+    <!-- ============ 1. HERO ============ -->
+    <section class="mw-hero">
       <div class="container">
-        <p class="eyebrow">Marketing B2B</p>
-        <h1>Más consultas calificadas<br><span>para tu empresa.</span></h1>
-        <p class="lead hero-sub">Yo ordeno tu propuesta comercial, te posiciono en Google y en las IAs, y convierto tu
-          web en una fuente constante de oportunidades. Sin promociones masivas, sin humo. Marketing de empresa a
-          empresa, con ciclos largos y varios decisores.</p>
-        <div class="d-flex flex-wrap gap-3"><a href="#contacto" class="btn btn-dark btn-pill btn-lg">Quiero ordenar mi
-            oferta</a><a href="#casos" class="btn btn-outline-dark btn-pill btn-lg">Ver casos</a></div>
+        <div class="mw-split">
+          <div>
+            <span class="mw-tag">Marketing B2B</span>
+            <h1>Más consultas calificadas<span class="mw-accent">para tu empresa.</span></h1>
+            <p class="mw-hero-lead">Yo ordeno tu propuesta comercial, te posiciono en Google y en las IAs, y convierto tu
+              web en una fuente constante de oportunidades. Sin promociones masivas, sin humo. Marketing de empresa a
+              empresa, con ciclos largos y varios decisores.</p>
+            <div class="mw-hero-actions">
+              <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Quiero ordenar mi oferta</a>
+              <a href="#casos" class="mw-link">Ver casos</a>
+            </div>
+          </div>
+
+          <div class="cm-flow" aria-label="Recorrido de un cliente B2B hasta que te escribe">
+            <div class="cm-flow-card">
+              <p class="cm-flow-title">Cómo llega un cliente a escribirte</p>
+              <div class="cm-flow-row">
+                <span class="mw-ico" aria-hidden="true">🔎</span>
+                <p>Busca en Google o le pregunta a una IA</p>
+              </div>
+              <div class="cm-flow-row">
+                <span class="mw-ico" aria-hidden="true">💡</span>
+                <p>Entiende en segundos qué haces</p>
+              </div>
+              <div class="cm-flow-row">
+                <span class="mw-ico" aria-hidden="true">🤝</span>
+                <p>Te reconoce como referente antes de la primera reunión</p>
+              </div>
+              <div class="cm-flow-row">
+                <span class="mw-ico" aria-hidden="true">✉️</span>
+                <p>Te deja una consulta calificada</p>
+              </div>
+            </div>
+            <div class="cm-flow-end"><span class="cm-flow-done">✓ Consulta calificada</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- ============ 2. FRANJA DE DATOS ============ -->
+    <section class="mw-stats">
       <div class="container">
-        <p class="eyebrow">¿Te pasa esto?</p>
-        <h2 class="section-title">Tu empresa es excelente,<br>pero <span class="text-orange">el mercado no lo ve.</span></h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
+        <div class="mw-stats-box">
+          <div class="mw-stat"><b>+25 años</b><span>combinando diseño, marketing y web</span></div>
+          <div class="mw-stat"><b>5 servicios</b><span>por separado o como plan integrado</span></div>
+          <div class="mw-stat"><b>Todo Chile</b><span>atención remota con reportes periódicos</span></div>
+          <div class="mw-stat"><b>20 min</b><span>de diagnóstico sin costo ni compromiso</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. DOLORES ============ -->
+    <section class="mw-section mw-bg-durazno" id="problema">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">¿Te pasa esto?</span>
+          <h2 class="mw-title">Tu empresa es excelente, pero <span class="mw-accent">el mercado no lo ve.</span></h2>
+        </div>
+        <div class="cm-pains2">
+          <div class="cm-pain">
+            <span class="mw-ico" aria-hidden="true">🤫</span>
+            <div>
               <h3>Hacemos un trabajo excelente, pero nadie lo sabe</h3>
-              <p class="p-bottom">Fuera de tus clientes actuales, nadie conoce tu oferta.</p>
+              <p>Fuera de tus clientes actuales, nadie conoce tu oferta.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
+          <div class="cm-pain">
+            <span class="mw-ico" aria-hidden="true">🗣️</span>
+            <div>
               <h3>Vendemos solo por referidos</h3>
-              <p class="p-bottom">No puedes prever el próximo trimestre.</p>
+              <p>No puedes prever el próximo trimestre.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
+          <div class="cm-pain">
+            <span class="mw-ico" aria-hidden="true">📋</span>
+            <div>
               <h3>Nos piden cotizaciones, pero no de los clientes que queremos</h3>
-              <p class="p-bottom">Te llegan consultas que no califican.</p>
+              <p>Te llegan consultas que no califican.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
-              <h3>Nuestro servicio técnico se ve como uno mas</h3>
-              <p class="p-bottom">El mercado no distingue tu especialización.</p>
+          <div class="cm-pain">
+            <span class="mw-ico" aria-hidden="true">🧩</span>
+            <div>
+              <h3>Nuestro servicio técnico se ve como uno más</h3>
+              <p>El mercado no distingue tu especialización.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
+          <div class="cm-pain">
+            <span class="mw-ico" aria-hidden="true">💸</span>
+            <div>
               <h3>Invertimos en web o Ads y no sabemos el retorno</h3>
-              <p class="p-bottom">Sin medición, no hay decisión.</p>
+              <p>Sin medición, no hay decisión.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="card-dolor">
+          <div class="cm-pain">
+            <span class="mw-ico" aria-hidden="true">🏁</span>
+            <div>
               <h3>La competencia aparece primero</h3>
-              <p class="p-bottom">En Google y en las respuestas de IA, otros salen antes que tú.</p>
+              <p>En Google y en las respuestas de IA, otros salen antes que tú.</p>
             </div>
+          </div>
+        </div>
+        <div class="cm-cta-bar">
+          <p>Todo esto se puede ordenar. <span>Empecemos por un diagnóstico.</span></p>
+          <a href="#contacto" class="mw-btn mw-btn-primary mw-btn-lg">Quiero ordenar mi oferta</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. SERVICIOS ============ -->
+    <section id="servicios" class="mw-section mw-bg-dark">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Qué incluye</span>
+          <h2 class="mw-title">Cinco servicios. Cada uno <span class="mw-accent">resuelve</span> un problema.</h2>
+          <p class="mw-sub">Los contratas por separado o como un plan integrado, según el punto en que esté tu empresa.</p>
+        </div>
+
+        <div class="cm-bento12">
+          <article class="cm-svc cm-svc-main">
+            <span class="mw-ico" aria-hidden="true">🎯</span>
+            <h3>Posicionamiento y empaquetado de tu oferta</h3>
+            <p class="cm-svc-problem"><b>Problema:</b> tu oferta técnica no se entiende rápido.</p>
+            <ul class="mw-checks">
+              <li>Convierto tus capacidades en servicios comerciales claros.</li>
+              <li>Buyer persona y mensajes por industria.</li>
+              <li>Propuesta de valor y argumentario de venta.</li>
+            </ul>
+            <p class="cm-result">Resultado: el cliente entiende qué haces y por qué elegirte en segundos.</p>
+          </article>
+
+          <article class="cm-svc">
+            <span class="mw-ico" aria-hidden="true">🔎</span>
+            <h3>SEO + GEO: presencia en Google y las IAs</h3>
+            <p class="cm-svc-problem"><b>Problema:</b> cuando tu cliente busca, no apareces.</p>
+            <ul class="mw-checks">
+              <li>Investigación de intención de búsqueda B2B.</li>
+              <li>Arquitectura de contenidos y SEO técnico.</li>
+              <li>Datos estructurados, FAQs y páginas de respuesta para IAs.</li>
+            </ul>
+            <p class="cm-result">Resultado: más tráfico calificado y presencia en respuestas de IA.</p>
+          </article>
+
+          <article class="cm-svc">
+            <span class="mw-ico" aria-hidden="true">📈</span>
+            <h3>Google Ads por intención de compra</h3>
+            <p class="cm-svc-problem"><b>Problema:</b> pagas clics que no se convierten en ventas.</p>
+            <ul class="mw-checks">
+              <li>Campañas por intención y por servicio.</li>
+              <li>Landing pages enfocadas en conversión.</li>
+              <li>Medición de consultas y costo por oportunidad.</li>
+            </ul>
+            <p class="cm-result">Resultado: inversión trazable, orientada a leads y no a visitas.</p>
+          </article>
+
+          <article class="cm-svc">
+            <span class="mw-ico" aria-hidden="true">💼</span>
+            <h3>Autoridad en LinkedIn</h3>
+            <p class="cm-svc-problem"><b>Problema:</b> tus decisores no te ven como referente.</p>
+            <ul class="mw-checks">
+              <li>Posicionamiento del perfil de empresa y gerencia.</li>
+              <li>Línea editorial técnica y calendario.</li>
+              <li>Material para prospección y seguimiento.</li>
+            </ul>
+            <p class="cm-result">Resultado: credibilidad antes de la primera reunión.</p>
+          </article>
+
+          <article class="cm-svc">
+            <span class="mw-ico" aria-hidden="true">🎨</span>
+            <h3>Marca y material comercial</h3>
+            <p class="cm-svc-problem"><b>Problema:</b> tu imagen no refleja tu calidad.</p>
+            <ul class="mw-checks">
+              <li>Identidad visual y manual de marca.</li>
+              <li>Fichas técnicas y presentaciones comerciales.</li>
+              <li>Material para ferias y eventos.</li>
+            </ul>
+            <p class="cm-result">Resultado: confianza desde el primer contacto.</p>
+          </article>
+        </div>
+
+        <div class="cm-svc-note">
+          <div>
+            <h3>No es fidelización masiva</h3>
+            <p>Este servicio no vende programas de puntos ni promociones. Si tu empresa industrial necesita fidelizar o
+              retener, lo trabajamos desde la propuesta y la relación con el cliente. Las promociones son opcionales.</p>
+          </div>
+          <a href="christian-chacon.html" class="mw-btn mw-btn-outline">Ver mi trayectoria</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. CASOS ============ -->
+    <section id="casos" class="mw-section mw-bg-white">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Casos reales</span>
+          <h2 class="mw-title">Marketing aplicado en <span class="mw-accent">empresas B2B.</span></h2>
+        </div>
+        <div class="cm-cases">
+          <article class="cm-case is-1">
+            <span class="cm-case-tag">Transporte</span>
+            <h3>Cikbus</h3>
+            <p>Dirección de marketing y programa de fidelización Muévete con Cikbus.</p>
+            <p class="cm-case-result">Fidelización + Web + SEO</p>
+          </article>
+          <article class="cm-case is-2">
+            <span class="cm-case-tag">Monitoreo hídrico</span>
+            <h3>Hidrosistemas</h3>
+            <p>Lanzamiento de la marca Soluciones Zeus para minería y energía, rediseño web y SEO On-Page.</p>
+            <p class="cm-case-result">Marca + Web + SEO</p>
+          </article>
+          <article class="cm-case is-3">
+            <span class="cm-case-tag">Ingeniería minera</span>
+            <h3>Emgesa</h3>
+            <p>Rediseño web con contenidos SEO + GEO para posicionar un nicho de alto ticket: flushing y truck shop
+              para minería.</p>
+            <p class="cm-case-result">B2B high ticket</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CÓMO TRABAJO ============ -->
+    <section class="mw-section mw-bg-crema" id="proceso">
+      <div class="container">
+        <div class="mw-head">
+          <span class="mw-tag">Cómo trabajo</span>
+          <h2 class="mw-title">Proceso claro, con <span class="mw-accent">entregables y métricas.</span></h2>
+        </div>
+        <div class="cm-steps">
+          <div class="mw-step">
+            <div class="mw-step-n">1</div>
+            <h3>Diagnóstico</h3>
+            <p>Reviso tu oferta, cliente ideal, web y posicionamiento.</p>
+          </div>
+          <div class="mw-step">
+            <div class="mw-step-n">2</div>
+            <h3>Propuesta</h3>
+            <p>Plan a tu medida, con entregables, plazos, indicadores y precio transparente.</p>
+          </div>
+          <div class="mw-step">
+            <div class="mw-step-n">3</div>
+            <h3>Implementación</h3>
+            <p>Estrategia, contenidos, campañas y web, con rigor técnico.</p>
+          </div>
+          <div class="mw-step">
+            <div class="mw-step-n">4</div>
+            <h3>Medición</h3>
+            <p>Reporte de consultas, tráfico y posicionamiento.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!--Servicios-->
-    <section id="servicios" class="section section-dark">
+    <!-- ============ 7. PREGUNTAS FRECUENTES ============ -->
+    <section class="mw-section mw-bg-white" id="faq">
       <div class="container">
-        <p class="eyebrow eyebrow-light">Qué incluye</p>
-        <h2 class="section-title text-white">Cinco servicios.<br>Cada uno <span class="text-orange">resuelve</span> un problema.</h2>
-        <p class="text-white-50">Los contratas por separado o como un plan integrado, según el punto en que esté tu
-          empresa.</p>
-        <div class="row g-4 mt-2">
-          <div class="col-lg-4">
-            <article class="service-card"><span class="number">01</span>
-              <h3>Posicionamiento y Empaquetado de tu Oferta.</h3>
-              <p><strong>Problema:</strong> tu oferta técnica no se entiende rápido.</p>
-              <ul>
-                <li>Convierto tus capacidades en servicios comerciales claros.</li>
-                <li>Buyer persona y mensajes por industria.</li>
-                <li>Propuesta de valor y argumentario de venta.</li>
-              </ul>
-              <p class="result p-bottom"><strong>Resultado:</strong> el cliente entiende qué haces y por qué elegirte en
-                segundos.</p>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card"><span class="number">02</span>
-              <h3>SEO + GEO: Presencia en Google y las IAs.</h3>
-              <p><strong>Problema:</strong> cuando tu cliente busca, no apareces.</p>
-              <ul>
-                <li>Investigacion de intención de búsqueda B2B.</li>
-                <li>Arquitectura de contenidos y SEO técnico.</li>
-                <li>Datos estructurados, FAQs y paginas de respuesta para IAs.</li>
-              </ul>
-              <p class="result p-bottom"><strong>Resultado:</strong> más tráfico calificado y presencia en respuestas de IA.</p>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card"><span class="number">03</span>
-              <h3>Google Ads por intención de compra.</h3>
-              <p><strong>Problema:</strong> pagas clics que no se convierten en ventas.</p>
-              <ul>
-                <li>Campañas por intención y por servicio.</li>
-                <li>Landing pages enfocadas en conversión.</li>
-                <li>Medición de consultas y costo por oportunidad.</li>
-              </ul>
-              <p class="result p-bottom"><strong>Resultado:</strong> inversión trazable, orientada a leads y no a visitas.</p>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card"><span class="number">04</span>
-              <h3>Autoridad en LinkedIn.</h3>
-              <p><strong>Problema:</strong> tus decisores no te ven como referente.</p>
-              <ul>
-                <li>Posicionamiento del perfil de empresa y gerencia.</li>
-                <li>Línea editorial técnica y calendario.</li>
-                <li>Material para prospeccion y seguimiento.</li>
-              </ul>
-              <p class="result p-bottom"><strong>Resultado:</strong> credibilidad antes de la primera reunión.</p>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card"><span class="number">05</span>
-              <h3>Marca y material comercial.</h3>
-              <p><strong>Problema:</strong> tu imagen no refleja tu calidad.</p>
-              <ul>
-                <li>Identidad visual y manual de marca.</li>
-                <li>Fichas técnicas y presentaciones comerciales.</li>
-                <li>Material para ferias y eventos.</li>
-              </ul>
-              <p class="result p-bottom"><strong>Resultado:</strong> confianza desde el primer contacto.</p>
-            </article>
-          </div>
-          <div class="col-lg-4">
-            <article class="service-card"><span class="number">+</span>
-              <h3>No es fidelización masiva.</h3>
-              <p >Este servicio no vende programas de puntos ni promociones. Si tu empresa industrial necesita fidelizar o retener,
-                lo trabajamos desde la propuesta y la relación con el cliente. Las promociones son opcionales.</p><a href="christian-chacon.html"
-                class="btn btn-dark btn-pill">Ver mi trayectoria</a>
-            </article>
-          </div>
+        <div class="mw-head">
+          <span class="mw-tag">Preguntas frecuentes</span>
+          <h2 class="mw-title">Dudas que <span class="mw-accent">me preguntan</span> antes de empezar.</h2>
         </div>
-      </div>
-    </section>
-
-    <!-- CASOS REALES-->
-    <section id="casos" class="section">
-      <div class="container">
-        <p class="eyebrow">Casos reales</p>
-        <h2 class="section-title">Marketing aplicado<br>en <span class="text-orange">empresas B2B.</span></h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="case-card bg-celeste"><span class="tag">Transporte</span>
-              <h3>Cikbus</h3>
-              <p>Dirección de marketing y programa de fidelización Muévete con Cikbus.</p>
-              <p class="big-result p-bottom">Fidelización + Web + SEO</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="case-card bg-orange"><span class="tag">Monitoreo hídrico</span>
-              <h3>Hidrosistemas</h3>
-              <p>Lanzamiento de la marca Soluciones Zeus para minería y energía, rediseño web y SEO On-Page.</p>
-              <p class="big-result p-bottom">Marca + Web + SEO</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="case-card bg-amarillo"><span class="tag">Ingeniería minera</span>
-              <h3>Emgesa</h3>
-              <p>Rediseño web con contenidos SEO + GEO para posicionar un nicho de alto ticket: flushing y truck shop
-                para minería.</p>
-              <p class="big-result p-bottom">B2B high ticket</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--Cómo Trabajo-->
-    <section class="section section-light">
-      <div class="container">
-        <p class="eyebrow">Cómo trabajo</p>
-        <h2 class="section-title">Proceso claro,<br>con entregables y métricas.</h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>01</span>
-              <h3>Diagnóstico</h3>
-              <p class="p-bottom">Reviso tu oferta, cliente ideal, web y posicionamiento.</p>
+        <div class="cm-faqbox">
+          <div class="accordion mw-faq" id="faqMarketing">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+                  aria-expanded="true" aria-controls="faq1">¿Qué es GEO y por qué importa además del SEO?</button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqMarketing">
+                <div class="accordion-body">GEO busca que tu empresa sea encontrada y citada en respuestas de ChatGPT,
+                  Gemini y Google. Se logra con contenido claro, datos estructurados y hechos consistentes. No prometo
+                  que aparezcas siempre, aumento tu probabilidad de ser citado.</div>
+              </div>
             </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>02</span>
-              <h3>Propuesta</h3>
-              <p class="p-bottom">Plan a tu medida, con entregables, plazos, indicadores y precio transparente.</p>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Cuánto tarda el SEO?</button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqMarketing">
+                <div class="accordion-body">Mejoras técnicas en semanas, posicionamiento sostenido en meses. Google Ads
+                  genera consultas desde las primeras semanas pero si le quitas el dinero desapareces.</div>
+              </div>
             </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>03</span>
-              <h3>Implementación</h3>
-              <p class="p-bottom">Estrategia, contenidos, campañas y web, con rigor técnico.</p>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Trabajas fuera de Santiago?</button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqMarketing">
+                <div class="accordion-body">Sí. Atiendo remoto a todo Chile, con videollamada y reportes periódicos.</div>
+              </div>
             </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step"><span>04</span>
-              <h3>Medición</h3>
-              <p class="p-bottom">Reporte de consultas, tráfico y posicionamiento.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--Preguntas Frecuentes-->
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">Preguntas frecuentes</p>
-        <h2 class="section-title">Dudas que <span class="text-orange">me preguntan</span><br>antes de empezar.</h2>
-        <div class="row g-4">
-          <div class="col-lg-6">
-            <div class="card-dolor">
-              <h3>Qué es GEO y por qué importa además del SEO?</h3>
-              <p class="p-bottom">GEO busca que tu empresa sea encontrada y citada en respuestas de ChatGPT, Gemini y Google. Se logra
-                con contenido claro, datos estructurados y hechos consistentes. No prometo que aparezcas siempre,
-                aumento tu probabilidad de ser citado.</p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="card-dolor">
-              <h3>Cuánto tarda el SEO?</h3>
-              <p class="p-bottom">Mejoras técnicas en semanas, posicionamiento sostenido en meses. Google Ads genera consultas desde las
-                primeras semanas pero si le quitas el dinero desapareces.</p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="card-dolor">
-              <h3>Trabajas fuera de Santiago?</h3>
-              <p class="p-bottom">Sí. Atiendo remoto a todo Chile, con videollamada y reportes periódicos.</p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="card-dolor">
-              <h3>Cómo se miden los resultados?</h3>
-              <p class="p-bottom">Con indicadores acordados al inicio: consultas, calidad de leads, posicionamiento, costo por
-                oportunidad.</p>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">¿Cómo se miden los resultados?</button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqMarketing">
+                <div class="accordion-body">Con indicadores acordados al inicio: consultas, calidad de leads,
+                  posicionamiento, costo por oportunidad.</div>
+              </div>
             </div>
           </div>
         </div>
@@ -541,6 +609,18 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <a href="#contacto" id="stickyCta" class="mw-btn mw-btn-primary mw-btn-lg mw-sticky">Agenda tu diagnóstico gratis</a>
+  <script>
+    (function () {
+      var s = document.getElementById('stickyCta'), h = document.querySelector('.mw-hero'), c = document.getElementById('contacto');
+      if (!s || !h || !c || !('IntersectionObserver' in window)) return;
+      var ho = false, ci = false;
+      function u() { s.classList.toggle('is-visible', ho && !ci); }
+      new IntersectionObserver(function (e) { ho = !e[0].isIntersecting; u(); }).observe(h);
+      new IntersectionObserver(function (e) { ci = e[0].isIntersecting; u(); }).observe(c);
+    })();
+  </script>
 </body>
 
 </html>
